@@ -1,5 +1,5 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1100676,"translation_vi":"Jadis","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1100687,"translation_vi":"Di tích Amati đã đủ choáng ngợp rồi,\nvậy mà nơi này còn vượt xa cả nó nữa――","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1100687,"translation_vi":"Di tích Amati đã đủ choáng ngợp rồi,\nvậy mà nơi này còn vượt xa hơn nữa――","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1100763,"translation_vi":"Einsatz","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1100776,"translation_vi":"Đến mức này thì chuyện cổ tích không giải thích nổi nữa.\nKích thước thế này rõ ràng là di vật của nền văn minh người khổng lồ.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1100854,"translation_vi":"Forte","status":"draft_needs_context"}
@@ -81,9 +81,9 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1109097,"translation_vi":"Granada","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1109108,"translation_vi":"Cẩn thận, có thứ gì đó đang đến!<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1109138,"translation_vi":"Nào, hãy xuất hiện đi, kẻ bảo vệ!","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1109162,"translation_vi":"Và hãy dâng lên trước mặt ta\nchiếc chìa khóa ẩn sâu trong thân thể ngươi! <ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1109162,"translation_vi":"Chiếc chìa khóa ẩn sâu trong thân thể ngươi,\nhãy dâng nó ra trước mặt ta! <ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1112652,"translation_vi":"Granada","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1112663,"translation_vi":"Guardian đã biến thành\nchìa khóa[アポクリファ] sao!?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1112663,"translation_vi":"Guardian biến thành\nchìa khóa[アポクリファ] rồi sao!?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1112710,"translation_vi":"Einsatz","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1112723,"translation_vi":"Cái này! Chẳng lẽ giống với\nGuardian ở Amati!?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1112773,"translation_vi":"Adonis","status":"draft_needs_context"}
@@ -107,7 +107,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1113263,"translation_vi":"Millers","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1113272,"translation_vi":"N-này, <wc15>tân binh――","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1113299,"translation_vi":"Mình vừa――?","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1113319,"translation_vi":"Idea!?\nCô đã làm gì hắn vậy!? <ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1113319,"translation_vi":"Idea!?\nCậu đã làm gì tên đó!? <ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1117288,"translation_vi":"Forte","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1117297,"translation_vi":"Apocrypha lại đi vào cơ thể Idea rồi――! <ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1117339,"translation_vi":"Adonis","status":"draft_needs_context"}
@@ -195,4 +195,4 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1124414,"translation_vi":"Hả?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1124420,"translation_vi":"Thì cái tên lúc nãy bọn họ nhắc ấy――","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1124445,"translation_vi":"À.<wc30>\nMột vị thần ở dị giới từng tồn tại từ xa xưa.","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1124487,"translation_vi":"Những bức tượng đá ở tầng dưới này――<wc30>\nlà tộc người khổng lồ[ギギリオン],","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1124487,"translation_vi":"Những pho tượng đá ở tầng dưới――<wc30>\nchính là tộc người khổng lồ[ギギリオン].","status":"draft_needs_context"}

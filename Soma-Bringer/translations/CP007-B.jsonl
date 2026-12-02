@@ -1,4 +1,4 @@
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1124541,"translation_vi":"và vị thần ấy được cho là\nđấng mà tộc người khổng lồ từng thờ phụng.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1124541,"translation_vi":"Vị thần ấy được cho là\nđấng mà họ từng thờ phụng.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1124583,"translation_vi":"Cậu đúng là rành mấy chuyện này thật đấy.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1124620,"translation_vi":"Ông tôi rất am hiểu\nnhững truyền thuyết như thế này.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1124666,"translation_vi":"Hồi nhỏ, thư viện Giáo đình\ncũng là chỗ tôi thường đến chơi mà.","status":"draft_needs_context"}
@@ -7,7 +7,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1124793,"translation_vi":"Nghe nói sức mạnh của vị thần ấy\nlớn đến mức có thể xé toạc cả mặt đất.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1124849,"translation_vi":"Nhưng người thời cổ đã hợp sức chống lại vị thần ấy\nvà dùng sức mạnh Soma tiêu diệt ông ta.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1124925,"translation_vi":"Truyền thuyết kể rằng xác vị thần tan thành nhiều mảnh trên bầu trời,\ntừ đó sinh ra Visitor.","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1124995,"translation_vi":"Tóm lại――\ngiống kiểu trùm cuối của đám Visitor ấy à?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1124995,"translation_vi":"Tóm lại――\ngiống thủ lĩnh của đám Visitor ấy à?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1125038,"translation_vi":"Tôi cứ tưởng đó chỉ là\nmột truyền thuyết thường gặp thôi――","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1125086,"translation_vi":"nhưng xem ra không hẳn là thế.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1125119,"translation_vi":"Vị thần ấy và bọn chúng\ncó liên quan gì với nhau nhỉ?","status":"draft_needs_context"}
@@ -23,7 +23,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1125597,"translation_vi":"Chắc ngài ấy biết,\nnhưng tôi nghĩ ngài sẽ chẳng muốn bàn đến đâu.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1125643,"translation_vi":"Vì quyển sách tôi đọc\nviết về tà giáo, một đề tài bị cấm kỵ.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1125707,"translation_vi":"Sách như thế, cậu kiếm đâu ra?","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1125731,"translation_vi":"Nó sắp bị đem thiêu hủy[ふんしょ] trong kho,\nthế là tôi lén xin về luôn.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1125731,"translation_vi":"Quyển sách sắp bị thiêu hủy[ふんしょ] trong kho,\nthế là tôi lén xin về.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1125805,"translation_vi":"Cadenza, cậu đúng là――","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1125828,"translation_vi":"Bất kể nội dung là gì,\nđộc chiếm hay bóp nghẹt tri thức đều là tội lỗi.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1125886,"translation_vi":"Đúng không?","status":"draft_needs_context"}
@@ -88,7 +88,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1133056,"translation_vi":"Cadenza――<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1133075,"translation_vi":"Hiểu rồi.<wc30> Cậu cứ làm điều\nmà cậu muốn làm đi.<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1133137,"translation_vi":"Mà này, người tên Raban\nđã định bắt giữ Adonis ấy,","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1133193,"translation_vi":"có đúng là có thể chính là\nMaster Raban đó không?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1133193,"translation_vi":"có thật là rất có thể đó chính là\nMaster Raban mà chúng ta biết không?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1133254,"translation_vi":"Chuyện đó thì\ntôi vẫn chưa có bằng chứng chắc chắn.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1133298,"translation_vi":"Ừm, vậy sao――","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1133315,"translation_vi":"Có chuyện gì à?","status":"draft_needs_context"}
@@ -132,13 +132,13 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1134915,"translation_vi":"Hy vọng cuộc điều tra của Secundadei\nsẽ có tiến triển.<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1136032,"translation_vi":"Giáo chủ Sonas","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1136043,"translation_vi":"Ngươi vất vả rồi, Granada.","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1136070,"translation_vi":"Tiếp tục nằm vùng trong Pharzuph\nvà giám sát Cadenza cho ta.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1136070,"translation_vi":"Tiếp tục trà trộn vào Pharzuph\nvà giám sát Cadenza cho ta.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1136126,"translation_vi":"Granada","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1136146,"translation_vi":"Sao thế?\nCó vấn đề gì à?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1136183,"translation_vi":"Mạo muội, tôi xin được từ nhiệm.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1136222,"translation_vi":"Ngươi nói gì?\nÝ ngươi là sao?","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1136252,"translation_vi":"Tôi không muốn dõi theo ngài ấy với tư cách ứng viên Giáo chủ,","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1136277,"translation_vi":"mà muốn ở bên ngài Cadenza\nvới tư cách một thành viên Pharzuph.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1136252,"translation_vi":"Tôi không muốn dõi theo ngài ấy như một ứng viên Giáo chủ,","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1136277,"translation_vi":"mà muốn dõi theo ngài Cadenza\nvới tư cách một thành viên Pharzuph.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1136333,"translation_vi":"Khoan đã, Granada!\nTa không cho phép ngươi tự tiện đâu.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1136370,"translation_vi":"May thay,\nhiện tôi đã có công việc trong Pharzuph.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1136414,"translation_vi":"Vậy xin phép cáo lui.<ed>","status":"draft_needs_context"}
@@ -179,7 +179,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1141477,"translation_vi":"Tất nhiên rồi ạ! <ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1141497,"translation_vi":"Millers","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1141506,"translation_vi":"Nhìn cô thế thôi mà gan ghê đấy!","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1141540,"translation_vi":"Vậy thì, con tàu này sẽ hướng tới\n<c3>Đại Tuyết Sơn Zorya</c>.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1141540,"translation_vi":"Vậy thì, con tàu này sẽ hướng tới\n<c3>núi tuyết Zorya</c>.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1141594,"translation_vi":"Đã có báo cáo nhìn thấy vật thể bay.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1141623,"translation_vi":"Welt","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1141632,"translation_vi":"Zorya!?","status":"draft_needs_context"}

@@ -2,7 +2,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1148008,"translation_vi":"Reed","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1148015,"translation_vi":"Làn da bóng mịn của mình\nđ-đang sần sùi hết cả rồi!!<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1148069,"translation_vi":"Oái――\nTuyết bắt đầu rơi rồi kìa!\nBọn mình tiêu đời rồi――!!<ed>","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1148142,"translation_vi":"Hình như trời lại ấm lên rồi.\nThế là mình lại khỏe khoắn,\nđào hoa như trước. May quá, sống rồi!<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1148142,"translation_vi":"Hình như trời lại ấm lên rồi.\nThế là mình lại khỏe mạnh, được nhiều người mê\nnhư trước. May quá, sống rồi!<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1148280,"translation_vi":"Aulos","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1148289,"translation_vi":"Làng Zorya này là một ngôi làng ẩn mình.\nVài năm trước, làng đã cấm hoàn toàn\nviệc giao thiệp với các thành phố khác.<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1148408,"translation_vi":"Bandoneon","status":"draft_needs_context"}
@@ -45,7 +45,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1153944,"translation_vi":"Trưởng làng","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1153949,"translation_vi":"Không được lên <c5>núi</c>.\nTa đã <c3>phong tỏa</c> cả đường rồi.<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1154015,"translation_vi":"Ta cho phép các vị lên <c5>núi</c>.\nHãy tìm <c3>Nanon</c> giúp ta.<ed>","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1154087,"translation_vi":"Đỉnh phía tây nằm bên kia <c5>Belum Falls</c>,\nqua <c5>Ragra Megalith Bridge</c> là tới.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1154087,"translation_vi":"Qua <c5>Belum Falls</c> bằng cây cầu bắc ngang thác,\n<c5>Ragra Megalith Bridge</c>, là đến đỉnh phía tây.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1154167,"translation_vi":"Hãy đuổi đám người khả nghi khỏi <c5>núi</c> giúp ta.<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1154216,"translation_vi":"Có thể phá kết giới của Marcato\nbằng Snowflake Mirror.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1154264,"translation_vi":"Hãy ngâm Snowflake Mirror vào <c5>Gigil Spring</c>\nở sâu trong hang động phía tây nam cây cầu,\ncó lẽ sẽ khôi phục được sức mạnh của nó.<ed>","status":"draft_needs_context"}
@@ -72,7 +72,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1158196,"translation_vi":"nhưng vài năm trước trưởng làng ban lệnh cấm giao thiệp.\nTrạm Puckle dưới chân núi\ncũng bị đóng cửa luôn.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1158275,"translation_vi":"Thế nên giờ\nkhách đến làng ít hẳn đi rồi.<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1158736,"translation_vi":"Bayan","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1158743,"translation_vi":"Làm sao đây, làm sao đây――\nCó chuyện toang thật rồi!","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1158743,"translation_vi":"Làm sao đây, làm sao đây――\nCó chuyện lớn rồi!","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1158803,"translation_vi":"Hôm qua tớ quên khóa cửa kho,\nsáng nay ra xem thì\nthức ăn của Puckle biến mất sạch!","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1158898,"translation_vi":"Chúng nó uể oải như thế\nlà vì chưa được cho ăn đấy!","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1158952,"translation_vi":"Mùa này lại đúng lúc quái vật ở chỗ kiếm thức ăn\nhoạt động mạnh, chẳng đi hái được.","status":"draft_needs_context"}
@@ -84,7 +84,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1159240,"translation_vi":"<c3>Pejenta Fruit</c> chỉ hái được\nở <c5>Kirill Snow Cliff</c> phía bắc chỗ này,\ncứ cưỡi Puckle của tớ đến đó nhé.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1159355,"translation_vi":"Quái vật ở đó hung dữ lắm, cẩn thận nha!\nChuẩn bị xong thì nói chuyện với <c5>Puckle</c>.<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1159443,"translation_vi":"A, đúng rồi!\nChính là quả này!\nCảm ơn nha!","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1159486,"translation_vi":"May quá,\nthế là cho chúng ăn được rồi.\nCứu tớ một bàn thua trông thấy!","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1159486,"translation_vi":"May quá,\nthế là cho chúng ăn được rồi.\nCứu tớ rồi!","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1159545,"translation_vi":"Nhưng rốt cuộc ai\nđã lấy thức ăn trong kho nhỉ――","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1159595,"translation_vi":"Hửm? Nhắc mới nhớ, mấy con Puckle khác\nuể oải tới mức không bay nổi,\nsao mày lại bay được?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1159677,"translation_vi":"Mà khoan, này!\nSao trông mày béo hơn hôm qua vậy?\nK-k-không lẽ! Thủ phạm là mày à!","status":"draft_needs_context"}

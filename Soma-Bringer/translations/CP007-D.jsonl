@@ -160,7 +160,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1239543,"translation_vi":"Giờ đến lượt cô\nướt nhẹp chân nhé!","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1239586,"translation_vi":"Không đời nào!\nLây nấm chân mất!","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1239612,"translation_vi":"Tôi làm gì có nấm chân!","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1239638,"translation_vi":"Mà cô mang giày rồi đấy thôi,\nnấm chân cái gì chứ! <ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1239638,"translation_vi":"Mà cô đã mang giày rồi còn gì,\nnấm chân cái gì nữa! <ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1239683,"translation_vi":"Idea","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1239690,"translation_vi":"Hai người ấy lại bắt đầu rồi.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1239716,"translation_vi":"Welt","status":"draft_needs_context"}
@@ -187,7 +187,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1240502,"translation_vi":"Vì vậy thường thì cứ giao người bị thương cho đội cứu hộ,\ncòn mình tiếp tục làm nhiệm vụ.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1240570,"translation_vi":"Nhưng Millers lại bảo\nForte bị thương là lỗi của cô ấy!","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1240615,"translation_vi":"“Không thể đợi đến lúc đội cứu hộ tới được!”\nCô ấy nói vậy.","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1240661,"translation_vi":"Thế là bọn tôi bỏ cả nhiệm vụ, hai người\ncùng đưa Forte trên lưng quay về.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1240661,"translation_vi":"Thế là hai đứa tôi bỏ dở nhiệm vụ,\ncõng Forte quay về.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1240722,"translation_vi":"Vậy kỳ thi thì――","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1240739,"translation_vi":"Bình thường là trượt rồi.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1240758,"translation_vi":"Nhưng một trong những giám khảo lúc ấy\nchính là đội trưởng Einsatz.","status":"draft_needs_context"}

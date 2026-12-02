@@ -1,4 +1,4 @@
-# Soma Bringer — Ma trận nhân vật và ngôi xưng v0.3
+# Soma Bringer — Ma trận nhân vật và ngôi xưng v0.4
 Quy chuẩn biên tập, không phải mapping speaker từ bytecode. 8 tên chính theo Nintendo; cách xưng hô Việt là lựa chọn biên tập, cập nhật theo cảnh. Không suy tuổi hay tình cảm chưa xác nhận.
 
 | JP | EN | Vai trò và giọng | Xưng hô |
@@ -75,3 +75,9 @@ Nếu speaker/listener/nhánh chưa rõ, giữ needs_context, ghi khóa và cả
 - Granada gọi Cadenza 様 trong cảnh công vụ/độc thoại (1052384, 1057070), dùng 'ngài Cadenza' ở những câu có kính ngữ này. Không áp dụng ngài/tôi cho mọi cảnh vô điều kiện, không suy quan hệ chủ tớ hoặc tình yêu.
 - Sonas: Giáo chủ, ta/ngươi với Cadenza và cấp dưới; đội trưởng dùng tôi/ngài khi trao đổi chính trị. Roche xưng hô kính cẩn. Raban: Master, ta/con với Idea khi dùng そなた; ta/cô với Ishtar; giọng điềm tĩnh, có ẩn ý; không tiết lộ thông tin chưa xuất hiện trong cảnh.
 - Idea: chính thức gia nhập Pharzuph ở 1050886–1050959. Nói với Einsatz giữ tôi/đội trưởng, với Welt có thể dùng tớ/cậu khi thân thiết; không tự chuyển anh/em. Ishtar giữ tôi trong công vụ ngay cả khi Millers gọi chị.
+
+## Điều chỉnh CP007: Quint Temple / Zorya
+- Millers, Forte và Cadenza cùng khóa tại trung tâm huấn luyện Pharzuph; tốt nghiệp và gia nhập Đại đội 7 khoảng ba năm trước. Khi Forte đỡ đòn cứu Millers rồi ngã xuống vách núi, Millers và Cadenza bỏ dở bài thi để đưa cô về; Einsatz là một trong các giám khảo (1239888–1241041). Giữ tôi/cô hoặc tôi/cậu trong lời trêu chọc, thể hiện tình bạn, không biến thành thù địch. Không tự gán tình cảm.
+- Granada từ chối nhiệm vụ giám sát Cadenza của Giáo chủ Sonas (1136032–1136414). Duy trì 'ngài Cadenza' khi nguyên văn dùng 様, nhưng không mặc định quan hệ tình cảm. Granada nói với Sonas tôi/ngài, Sonas ta/ngươi.
+- Welt quê làng Zorya. Diana là mẹ Welt (1246137–1248856, 1166856–1166915); Welt con/mẹ khi nói riêng, em/đội trưởng với đồng đội. Nanon là cậu bé con nhà Angi, gọi anh Welt; Welt anh/em; Idea chị/em khi an ủi Nanon (1249225–1249915). Trưởng làng giọng cổ kính, ta/cháu hoặc ta/các vị tùy người nghe. Không thêm tuổi cụ thể.
+- Adonis dùng tôi/cậu với Idea ở đoạn riêng tư thân quen hoặc ta/ngươi khi đối đầu; không biến mọi câu thành lăng mạ. Fedelta dùng tôi/cậu với đồng bọn, ta/ngươi với đối thủ; Goode nói ngắn, đôi lúc kéo âm như trẻ con; Viola giọng trang trọng, giữ ta và lời nói về cân bằng. Raban–Angst: lịch sự lạnh lùng (tôi/ngài) đối lập lời đe dọa của Angst.
