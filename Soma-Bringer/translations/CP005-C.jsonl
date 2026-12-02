@@ -272,6 +272,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":891637,"translation_vi":"Đại tá Mission.<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":891656,"translation_vi":"Tôi hiểu rồi.<wc30>\nTôi sẽ cho phép dừng lõi pháo đài[コア].","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":891714,"translation_vi":"Cảm ơn quyết định sáng suốt của anh.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":891743,"translation_vi":"Vậy, cái lõi pháo đài[コア] đó\nphải làm thế nào mới dừng được?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":891809,"translation_vi":"Cần nhập mã dừng\ntại phòng điều khiển bên trong pháo đài.<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":891877,"translation_vi":"Đội công binh đảm nhận nhiệm vụ\nđã sẵn sàng xuất kích.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":891923,"translation_vi":"Tôi muốn nhờ các vị đi cùng đội công binh,\nhộ tống họ đến phòng điều khiển.","status":"draft_needs_context"}
