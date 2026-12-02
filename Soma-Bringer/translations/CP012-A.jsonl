@@ -20,7 +20,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":429493,"translation_vi":"Muốn vậy,\nchúng ta phải thay đổi cách nhìn\nvề sức mạnh Soma.<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":429568,"translation_vi":"Tôi có một người bạn thân ở Giáo quốc.\nKhông biết cậu ấy có khỏe không nhỉ?<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":429622,"translation_vi":"Eleos――\nCậu ấy nói sẽ đến Benes điều tra, đi một mình liệu có ổn không――<ed>","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":429698,"translation_vi":"Rốt cuộc Eleos đã gặp chuyện gì――\nÀ, cảm ơn nhé. Tôi không sao đâu.\nNhất định tôi sẽ giành Eleos trở lại――!<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":429698,"translation_vi":"Rốt cuộc Eleos đã gặp chuyện gì――\nÀ, cảm ơn nhé. Tôi không sao đâu.\nNhất định tôi sẽ đưa Eleos trở về――!<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":429803,"translation_vi":"Bên kia bầu trời――\nLiệu Eleos cũng ở đó không nhỉ――<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":429851,"translation_vi":"Cremona từng là một thành phố đẹp đến vậy nhỉ.\nNhưng tại sao chứ?\nTôi cứ thấy bồn chồn――<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":430164,"translation_vi":"Millers","status":"draft_needs_context"}
@@ -64,7 +64,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":433480,"translation_vi":"Đã đọc tuần san Pharzuph số 12 chưa!?\nĐội phó Jadis, bất ngờ chưa――","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":433544,"translation_vi":"đã lọt vào bảng xếp hạng các anh không hợp với tuyết,\nđứng hạng 67 đấy!<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":433608,"translation_vi":"Đã đọc tuần san Pharzuph số 13 chưa!?\nChị Granada, bất ngờ chưa――","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":433672,"translation_vi":"đã lọt vào bảng xếp hạng những cô nàng mà người ta muốn được đá,\nđứng hạng 12 đấy!<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":433672,"translation_vi":"đã lọt vào bảng xếp hạng các cô nàng mà người ta muốn được họ đá,\nđứng hạng 12 đấy!<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":433732,"translation_vi":"Đã đọc tuần san Pharzuph số 14 chưa!?\nCậu Welt, bất ngờ chưa――","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":433794,"translation_vi":"đã lọt vào bảng xếp hạng các anh hợp đeo băng trán,\nđứng hạng 1278 đấy!<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":433862,"translation_vi":"Đã đọc tuần san Pharzuph số 15 chưa!?\nĐội trưởng Einsatz, bất ngờ chưa――","status":"draft_needs_context"}
