@@ -1,0 +1,46 @@
+{
+  "source_sha256": "7921aec2a8c4b2851a81ce1defb0826c4870cd181441550c0f38621392b5826b",
+  "prior_overlay_sha256": "56ded55cf18ae324d99b8333b7c22fb7aaaad0821dac381857e3f3372801149f",
+  "new": 543,
+  "distinct_new_source": 352,
+  "source_segments_examined": 923,
+  "retained_not_translated": 380,
+  "deferred": 0,
+  "old_revised": 0,
+  "total_draft_translated": 6798,
+  "total_segments": 31208,
+  "by_resource": {
+    "fm01_10_00.msd": {
+      "source_segments": 923,
+      "new": 543,
+      "retained": 380,
+      "deferred": 0
+    }
+  },
+  "checks": [
+    "exact source and prior hashes",
+    "compound ID uniqueness",
+    "no overlap with CP001-006",
+    "source and metadata unchanged",
+    "NFC",
+    "selected token sequence, digits, line breaks, arrows, parentheses, trailing spaces",
+    "prior overlay preserved byte-equivalent rows"
+  ],
+  "runtime_tested": false,
+  "context_limits": [
+    "scene and adjacent-record text review only; runtime branch triggers and font remain unverified",
+    "Each tournament invitation, outcome, reward, and retry branch reviewed in context; Georg and Maid retain different speech; explicit per-ID rows without automatic source matching",
+    "Source ordinal 42 says Northern Sword for Gustav despite Eastern Sword in glossary; preserved literal name and flagged; ordinal 193 Your Highness localized as be ha because next segment identifies king",
+    "Nanaida Seer, Flying Dagger, Flying Hammer and tournament names preserved as written",
+    "CP002 1922 map/gimmick rows awaiting mechanic review; CP003 15 hint rows needs-context; 24 prior Japanese rows deferred"
+  ],
+  "sha256": {
+    "CP007_combined_overlay.jsonl": "bcfb0ac5ed77532594bbb0dc2dab62ff8944e288debff8a3d28fcc66ed32ad82",
+    "CP007_deferred.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "CP007_new.jsonl": "f53b4a115e057afe7d4d3375288478324bdb60ec9d01eb114b4defb4c8d26a54",
+    "CP007_patch.jsonl": "0cc8fecd83fbfbbeb699103f8ddc0014517a35fd02c0278b5472b8ed3102ae15",
+    "CP007_retained.jsonl": "213ec21ed8d3d972d389b80731ff77ca54639717e4bfcb63db78080cfdba865d",
+    "CP007_review_ledger.jsonl": "a3f1b3da74e2f71c7f847f35a3a1443660ad80332045af3bc49278a3adde06b3",
+    "CP007_patch.jsonl.xz.b64": "1462eaa25661dafcbee606aab6a8a31ca63517025c43ae8348d43b4b84539ab1"
+  }
+}
