@@ -1,0 +1,66 @@
+# Soma Bringer — Ma trận nhân vật và ngôi xưng v0.1
+Quy chuẩn biên tập, không phải mapping speaker từ bytecode. 8 tên chính theo Nintendo; cách xưng hô Việt là lựa chọn biên tập, cập nhật theo cảnh. Không suy tuổi hay tình cảm chưa xác nhận.
+
+| JP | EN | Vai trò và giọng | Xưng hô |
+|---|---|---|---|
+| ヴェルト | Welt | Tân binh chính trực, nhiệt tình, non kinh nghiệm | em với tiền bối; tớ với Idea khi thân |
+| イデア | Idea | Cô gái mất trí nhớ, chưa rõ tuổi, dịu dàng và tò mò | tôi lúc mới gặp; tớ với Welt khi thân |
+| アインザッツ | Einsatz | Đội trưởng Đại đội 7; bình tĩnh, quyết đoán, quan tâm cấp dưới | tôi – cậu/cô; chúng ta trong lệnh tập thể |
+| ジャディス | Jadis | Đội phó bộc trực, dũng cảm | tôi – cậu/cô/các cậu; gọi tên |
+| ミラーズ | Millers | Nữ quân nhân nóng nảy nhưng quan tâm đồng đội | chị – em/cậu với Welt; tôi với đồng đội; cà khịa đúng cảnh |
+| カデンツァ | Cadenza | Nam quân nhân hòa nhã, lịch sự, tò mò; quen Granada từ trước | tôi – cậu/cô/tên; nói mềm |
+| フォルテ | Forte | Nữ quân nhân vui tính, thường chí chóe với Millers | tôi – cô/cậu; trêu Millers có duyên |
+| グラナーダ | Granada | Nữ quân nhân ít lời, lý trí, nguyên tắc | tôi – cậu/cô/tên; câu ngắn |
+
+## Ma trận có hướng
+Hàng = người nói; cột = người nghe; mỗi ô tự xưng / cách gọi. E=em, T=tôi, t=tớ, C=chị, A=anh, c=cậu, k=cô, dt=đội trưởng, dp=đội phó, n=tên. (*) khi thân, trước đó tôi/tên; (?) vai vế cần xác minh, ưu tiên tôi/tên. Lược đại từ hoặc gọi tên nếu hợp câu.
+
+| Nói → nghe | Welt | Idea | Einsatz | Jadis | Millers | Cadenza | Forte | Granada |
+|---|---|---|---|---|---|---|---|---|
+| Welt | — | t/c* | E/dt | E/dp | E/C | E/A? | E/C? | E/C? |
+| Idea | t/c* | — | T/dt | T/dp | T/n | T/n | T/n | T/n |
+| Einsatz | T/c | T/k | — | T/n | T/n | T/n | T/n | T/n |
+| Jadis | T/c | T/k | T/dt | — | T/n | T/n | T/n | T/n |
+| Millers | C/E | T/k | T/dt | T/dp | — | T/c | T/k | T/k |
+| Cadenza | T/c | T/k | T/dt | T/dp | T/k | — | T/k | T/n |
+| Forte | T/c | T/k | T/dt | T/dp | T/k | T/c | — | T/k |
+| Granada | T/c | T/k | T/dt | T/dp | T/k | T/n | T/k | — |
+
+Jadis–Einsatz có thể gọi tên/tôi-cậu khi riêng tư nếu thoại có bằng chứng; trước đội gọi chức vụ. Welt–Idea không mặc định anh/em hoặc người yêu. Forte–Millers ưu tiên tôi/cô, lược chủ ngữ khi chí chóe; không tự thêm mày/tao. Cadenza–Granada không suy tình cảm chỉ vì quen biết. Cấp trên dùng lệnh rõ, không bắt buộc có chủ ngữ.
+
+## Nhân vật phụ (13)
+| JP | EN tham chiếu | Vai trò/điểm tựa và cách xưng |
+|---|---|---|
+| マートル | Myrtle | Hướng dẫn, tiếp tế; mình/các bạn, giọng vui; chưa map speaker |
+| モニカ | Monica | Thủy thủ đoàn; tôi/tên/chức vụ; tên EN tạm |
+| ブリキ | Blik | Robot xưởng; lược chủ ngữ hoặc tôi/bạn; guide EN |
+| ニー | Nie | Chủ shop; tôi/bạn; guide EN |
+| イシュタル | Ishtar | Giám sát viên; tôi/tên/chức vụ; có quan hệ chị em với Millers, chưa xác định cách gọi theo vai vế |
+| アドニス | Adonis | Nhân vật bí ẩn liên quan Apocrypha; tôi/tên, ta/ngươi chỉ khi sắc thái gốc yêu cầu |
+| フェデルタ | Fedelta | Nhóm Adonis; tôi/tên, chưa khóa giọng |
+| アンビシオン | Ambicon | Nhóm Adonis; tôi/tên, alias tra cứu Ambition/Ambicion |
+| グード | Goode | Nhóm Adonis; tôi/tên, chưa khóa giọng |
+| オルフェウス | Orpheus | Tên trong scenario/dictionary; tôi/tên, tạm |
+| ヴィオラ | Viola | Tên trong scenario/dictionary; tôi/tên, tạm |
+| ラバン | Raban | Master Raban; tôi/tên/chức vụ, tạm |
+| エレオス | Eleos | Tên trong scenario/dictionary; tôi/tên/chức vụ, tạm |
+
+Tên phụ chưa đối chiếu bản patch EN cuối gắn provisional hoặc guide/community. NPC chưa rõ tuổi/giới tính dùng tên hoặc lược đại từ; dân thường tôi/bạn, bác/cháu/anh/em khi quan hệ rõ. Địch không mặc định mày/tao. Narrator giữ giọng kể; không tự gọi player Welt nếu nhân vật tùy chọn. Không tiết lộ lore tương lai.
+
+## Bằng chứng nguồn Nhật
+Các offset decimal thuộc data/cf/scda.sd, chỉ là ứng viên cạnh nhau, chưa có parser speaker.
+- 510680–511032: Welt/Millers, tân binh ngủ quên; Welt dùng さん, Millers dùng あんた và わたしゃ. Cơ sở lựa chọn em/chị.
+- 513384–513845: Jadis quở trách, Forte trêu, Cadenza hòa giải.
+- 515706–515949: Einsatz và lệnh tác chiến, cần giữ giọng nghiêm.
+- 448819–449537: Idea nói về mất ký ức và đồng đội, giữ dịu dàng.
+- 456071: câu nhắc Millers–Ishtar là chị em; chưa khóa ai là chị.
+- 477930–503145: tutorial, HP/SP/EXP, CP/AP và Break.
+
+## Nguồn đối chiếu
+- Nintendo https://www.nintendo.co.jp/ds/ybsj/characters/index.html (index1–8: Welt, Idea, Einsatz, Jadis, Millers, Cadenza, Forte, Granada)
+- Nintendo Adonis https://www.nintendo.co.jp/ds/ybsj/keywords/index9.html
+- Party names https://wiki.gbatemp.net/wiki/Soma_Bringer_Translation_A
+- Guide NPC https://www.neoseeker.com/soma-bringer/faqs/192515-walkthrough.html
+- JP glossary https://w.atwiki.jp/somabri/pages/119.html
+- Tên phụ tham khảo https://nintendo.fandom.com/wiki/Category:Characters_in_Soma_Bringer
+Nếu speaker/listener/nhánh chưa rõ, giữ needs_context, ghi khóa và cảnh; không khóa bản dịch tạm.

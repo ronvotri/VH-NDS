@@ -1,0 +1,133 @@
+source_ja	preferred	category	status
+ヴェルト	Welt	character	nintendo
+イデア	Idea	character	nintendo
+アインザッツ	Einsatz	character	nintendo
+ジャディス	Jadis	character	nintendo
+ミラーズ	Millers	character	nintendo
+カデンツァ	Cadenza	character	nintendo
+フォルテ	Forte	character	nintendo
+グラナーダ	Granada	character	nintendo
+マートル	Myrtle	character	guide
+ブリキ	Blik	character	guide
+ニー	Nie	character	guide
+アドニス	Adonis	character	community
+フェデルタ	Fedelta	character	community
+アンビシオン	Ambicon	character	community
+グード	Goode	character	community
+モニカ	Monica	character	provisional
+イシュタル	Ishtar	character	provisional
+オルフェウス	Orpheus	character	provisional
+ヴィオラ	Viola	character	provisional
+ラバン	Raban	character	provisional
+エレオス	Eleos	character	provisional
+バトラス	Battlers	class	community
+コーアス	Corps	class	community
+ダークス	Darks	class	community
+ガンナス	Gunners	class	community
+カンプス	Kampfs	class	community
+ソーマス	Somas	class	community
+ソーマ	Soma	lore	project
+第七中隊	Đại đội 7	lore	project
+ファルズフ	Pharzuph	lore	guide
+ビジター	Visitor	lore	guide
+アポクリファ	Apocrypha	lore	guide
+シルトクレーテ	Schildkrote	lore	guide
+ジュネル大森林	Junel Forest	lore	guide
+古都アマティー	Ancient City Amati	lore	guide
+セクンダディ	Secundadei	lore	provisional
+ソーマケイジ	Soma Cage	lore	provisional
+ソーマリアクター	Soma Reactor	lore	provisional
+マスターケイジ	Master Cage	lore	provisional
+ウンブラス	Umbras	lore	provisional
+クレモナ	Cremona	lore	provisional
+隊長	đội trưởng	rank	project
+副隊長	đội phó	rank	project
+副長	đội phó	rank	project
+監理官	giám sát viên	rank	project
+大佐	đại tá	rank	project
+元帥	nguyên soái	rank	project
+アビリティ	kỹ năng	mechanic	project
+オートアビリティ	kỹ năng tự động	mechanic	project
+アビリティポイント	Ability Points (AP)	mechanic	project
+キャラクターポイント	Character Points (CP)	mechanic	project
+ヒットポイント	HP	mechanic	project
+ソーマポイント	SP	mechanic	project
+経験値	EXP	mechanic	project
+クラスランク	Rank của class	mechanic	project
+ブレイク	Break	mechanic	project
+Sブレイク	S Break	mechanic	project
+バーストヒット	Burst Hit	mechanic	project
+ガード	Đỡ đòn	mechanic	project
+ブロック	Chặn đòn	mechanic	project
+戦闘不能	Không thể chiến đấu	mechanic	project
+ノックバック	đẩy lùi	effect	project
+打ち上げ	hất tung	effect	project
+叩きつけ	đập xuống	effect	project
+気絶	choáng	effect	project
+麻痺	tê liệt	effect	project
+凍結	đóng băng	effect	project
+石化	hóa đá	effect	project
+毒	trúng độc	effect	project
+衰弱	suy yếu	effect	project
+スロウ	làm chậm	effect	project
+スネア	trói chân	effect	project
+耐性	kháng	stat	project
+腕力	Sức mạnh	stat	project
+魔力	Ma lực	stat	project
+体力	Thể lực	stat	project
+器用さ	Khéo léo	stat	project
+攻撃力	Công	stat	project
+防御力	Thủ	stat	project
+魔法攻撃力	Công phép	stat	project
+命中	Chính xác	stat	project
+回避	Né tránh	stat	project
+会心率	Tỉ lệ chí mạng	stat	project
+アビリティ修得	Học kỹ năng	ui	project
+アビリティ登録	Gán kỹ năng	ui	project
+アビリティセット	Bộ kỹ năng	ui	project
+アイテム	Vật phẩm	ui	project
+装備	Trang bị	ui	project
+バッグ	Túi đồ	ui	project
+倉庫	Kho	ui	project
+ボックス	Hòm	ui	project
+トレード	Trao đổi	ui	project
+ポケット	Pocket	ui	project
+ポケットモード	Chế độ Pocket	ui	project
+バトルモード	Chế độ chiến đấu	ui	project
+ボタン登録	Gán nút	ui	project
+能力アップ	Tăng chỉ số	ui	project
+メニュー・トップ	Menu chính	ui	project
+シナリオログ	Nhật ký cốt truyện	ui	project
+クエストログ	Nhật ký nhiệm vụ	ui	project
+用語解説	Từ điển	ui	project
+エリアマップ	Bản đồ khu vực	ui	project
+レーダーマップ	Bản đồ radar	ui	project
+セーブ/設定	Lưu/Cài đặt	ui	project
+セーブ	Lưu	ui	project
+戻る	Quay lại	ui	project
+決定	Xác nhận	ui	project
+解除	Bỏ gán	ui	project
+部隊編成	Đội hình	ui	project
+メンバー変更	Đổi thành viên	ui	project
+作戦	Chiến thuật	ui	project
+戦闘スタイル	Phong cách chiến đấu	ui	project
+フォームタイプ	Form	ui	project
+治療	Điều trị	ui	project
+所持金	Tiền hiện có	ui	project
+オーブ	Orb	item_type	guide
+ダークボルト	Dark Bolt	skill	guide
+ポイズンガス	Poison Gas	skill	guide
+ナイトメア	Nightmare	skill	guide
+ダークヒール	Dark Heal	skill	guide
+ロックボルト	Rock Bolt	skill	provisional
+アースクエイク	Earthquake	skill	provisional
+ファイアボルト	Fire Bolt	skill	provisional
+ウィンドボルト	Wind Bolt	skill	provisional
+ホーリーボルト	Holy Bolt	skill	provisional
+ブラックホール	Black Hole	skill	provisional
+サンクチュアリ	Sanctuary	skill	provisional
+アポカリプス	Apocalypse	skill	provisional
+アイアンロック	Iron Rock	skill	provisional
+サンドマグネット	Sand Magnet	skill	provisional
+ジャンプアタック	Jump Attack	skill	provisional
+ヘビーアタック	Heavy Attack	skill	provisional
