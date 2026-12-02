@@ -1,0 +1,9 @@
+# CP006 — Ghi chú ngôn ngữ
+
+- fm01_09: Dorothea ta–ngươi khi ra lệnh, giọng ân cần với Guri Guri; Rempo tớ–cậu và nói bộc trực, không chọc cười lúc con mèo nguy kịch. Giữ Code Scan, Wound Code (WUND), LGHT, HOPE và danh hiệu "vitality" như nguồn; cần kiểm tra cơ chế đổi danh hiệu khi chạy game.
+- Sylphy tôi–cậu khi thách đấu, hẹn hò; giữ sự kiêu kỳ Elf, không ép xưng ta–ngươi ở các cảnh đã gần gũi. Rex tớ–cậu; mối lo về giai cấp không meme hóa. Heath tôi–cậu, gọi Valdo bằng hoàng tử/ngài; phân biệt lúc kể lịch sử, dạy võ và độc thoại nhánh nữ.
+- Giữ Four Great Schools, Great Spear, Judgment Battle, Judgment Link Battle, Elixir, Metalize, General Sword, Zeno-9 và Brute. Chosen One là Người Được Chọn trong cốt truyện; "you're the one" trong tư vấn tình yêu của Vis không phải danh hiệu này.
+- fm01_12: Vis tôi–cậu, giọng hài hước, khoe khoang; vai diễn tán tỉnh giữ riêng các nhãn Vis/Vis (as lady). Đã đọc từng nhánh tư vấn tình cảm của 10 NPC và 4 nhóm nguyên tố, phân biệt mức tình cảm và đại từ chỉ người được nhắc đến. Các câu lặp có cùng speaker và chức năng đã được đối chiếu từng ID, lưu bản dịch cụ thể, không dùng quy tắc tự động mở rộng.
+- Ordinal 135 (ID 112450) ghi "Nana" trong nguyên bản, trong khi nhóm khác gọi Fana. Giữ Nana, đánh dấu cần xác minh runtime; không sửa nguồn theo phỏng đoán. "fire/forest/ice/lightning things" là lối nói gián tiếp, giữ ý chỉ nhóm nguyên tố thay vì tự tiết lộ tên Spirit.
+- Tên Item Herb, Grass và địa điểm Eastern Big Tree, Crossroads of the World giữ tiếng Anh. Giữ đúng điều kiện quà tặng (tặng lặp có thể phản tác dụng; qua một thời gian có thể được nhận lại).
+- Ba đoạn tiếng Nhật: fm01_09 ordinal 481 và fm01_12 ordinals 53,56 giữ nguyên chờ xác minh nhánh script. Chưa kiểm thử font, runtime, bề rộng dòng hoặc importer/rebuild. Không khẳng định mọi nhãn speaker/nhánh đã khớp runtime.

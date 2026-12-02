@@ -1,0 +1,53 @@
+{
+  "source_sha256": "7921aec2a8c4b2851a81ce1defb0826c4870cd181441550c0f38621392b5826b",
+  "prior_overlay_sha256": "b9d46b0d904da47a95d29395d752ea9f1eaa40730fc63466a2fd85ba7f5a7cec",
+  "new": 902,
+  "distinct_new_source": 659,
+  "source_segments_examined": 1172,
+  "retained_not_translated": 267,
+  "deferred": 3,
+  "old_revised": 0,
+  "total_draft_translated": 6255,
+  "total_segments": 31208,
+  "by_resource": {
+    "fm01_09_00.msd": {
+      "source_segments": 656,
+      "new": 445,
+      "retained": 210,
+      "deferred": 1
+    },
+    "fm01_12_00.msd": {
+      "source_segments": 516,
+      "new": 457,
+      "retained": 57,
+      "deferred": 2
+    }
+  },
+  "checks": [
+    "exact source and prior hashes",
+    "compound ID uniqueness",
+    "no overlap with CP001-005",
+    "source and metadata unchanged",
+    "NFC",
+    "selected token sequence, digits, line breaks, arrows, parentheses, trailing spaces",
+    "prior overlay preserved byte-equivalent rows"
+  ],
+  "runtime_tested": false,
+  "context_limits": [
+    "scene and adjacent-record text review; runtime branch triggers, font and width remain unverified",
+    "Vis affinity advice compared across individual NPC and elemental branches in fm01_12, same speaker and same functional context; explicit per-ID rows, no automatic duplication",
+    "Nana in fm01_12 ordinal 135 is preserved as written; possible source name inconsistency, needs runtime verification",
+    "Three Japanese rows deferred (fm01_09 ordinal 481, fm01_12 ordinals 53 and 56); 21 earlier Japanese rows remain deferred",
+    "CP002 1922 map/gimmick rows still awaiting mechanic review; CP003 15 hint rows needs-context",
+    "fm01_10 not translated this checkpoint"
+  ],
+  "sha256": {
+    "CP006_combined_overlay.jsonl": "56ded55cf18ae324d99b8333b7c22fb7aaaad0821dac381857e3f3372801149f",
+    "CP006_deferred.jsonl": "702c669714f466167c0d0303752039d3a487c635278c7982b84e9d3ec37df8f6",
+    "CP006_new.jsonl": "7d3eeacd89765d83aa7d6f3f0e4915f98aff2a75e87ebc5d9ae0fa0385d41bbf",
+    "CP006_patch.jsonl": "5ecfcd25557a13f929d2587180fd886e6aa84ccecb97e1a0415b72d27ba1520f",
+    "CP006_retained.jsonl": "3f08b195da83e3a09b4f2ba3eea47e991479e9d17343acaae50771a7e7e4a3f3",
+    "CP006_review_ledger.jsonl": "27f6d8b78fe3439973b0cb0f16dd297757b6ad413147d9d69ef70dbc394cf52e",
+    "CP006_patch.jsonl.xz.b64": "182e8015bba8e1b70b8dca97f3bc2d7c5835a434248b1e4070f204b1d2669036"
+  }
+}
