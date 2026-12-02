@@ -1,0 +1,298 @@
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1056811,"translation_vi":"Cadenza?\nLà cậu à?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1056837,"translation_vi":"Ừ, lần này tôi tới với tư cách thành viên Pharzuph.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1056870,"translation_vi":"Forte","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1056879,"translation_vi":"Bạn của cậu à?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1056895,"translation_vi":"Ừ, đây là Eleos.\nĐội trưởng tiểu đội tăng binh đầy triển vọng của Giáo đình.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1056945,"translation_vi":"Thôi đi.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1056954,"translation_vi":"Cậu mới là người\nđược vào một trong những đội tinh nhuệ nhất Pharzuph đấy chứ?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1057005,"translation_vi":"Granada","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1057016,"translation_vi":"Ngài Eleos, xin lỗi vì phải ngắt lời,\nnhưng tình hình đang rất cấp bách.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1057070,"translation_vi":"Việc hàn huyên với ngài Cadenza\nxin hãy để sau.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1057112,"translation_vi":"Xin lỗi.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1057121,"translation_vi":"Eleos,\ncậu nói có cách dập tắt bão Soma à?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1057166,"translation_vi":"Ừ, về lý thuyết, đạn trung hòa của pháo Soma\ndo chúng tôi phát triển có thể dập tắt nó.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1057234,"translation_vi":"Nhưng\n<c3>Giáo chủ Sonas</c> chưa cho phép sử dụng.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1057284,"translation_vi":"Bên đó vẫn chẳng thay đổi gì nhỉ――","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1057311,"translation_vi":"Vậy là\nchỉ cần được cho phép thì dùng được, đúng không?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1057355,"translation_vi":"Ừ.<p>\nCó điều, cơn bão lớn đến mức ấy.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1057394,"translation_vi":"Chất xúc tác cho phản ứng dây chuyền của đạn trung hòa\nlà <c3>Crimson Thornstone</c>[こうぎょくせき],","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1057464,"translation_vi":"Có khả năng không đủ.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1057487,"translation_vi":"Tôi muốn mau đi lấy thêm,","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1057520,"translation_vi":"nhưng phải ở gần cơn bão Soma\nđể theo dõi diễn biến tiếp theo――","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1057570,"translation_vi":"Crimson Thornstone à――","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1057583,"translation_vi":"Đó là vật liệu lấy từ loài sống trong <c5>Quell Quicksand Cave</c>\ngọi là <c3>Actaeon</c> nhỉ.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1057655,"translation_vi":"Hiểu rồi.\nViệc lấy nguyên liệu cứ giao cho chúng tôi.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1057695,"translation_vi":"Xin lỗi đã làm phiền cậu, Cadenza.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1057722,"translation_vi":"Einsatz","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1057735,"translation_vi":"Khẩu pháo Soma ấy có an toàn không?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1057761,"translation_vi":"Đã được kiểm chứng với bão Soma quy mô nhỏ rồi.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1057794,"translation_vi":"Tôi hiểu rồi.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1057805,"translation_vi":"Chúng tôi sẽ thay mặt đội điều tra của các vị\nxin phép sử dụng,","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1057851,"translation_vi":"sau đó đi lấy Crimson Thornstone.\nTrước tiên hãy đến <c5>Giáo đình</c>.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1057919,"translation_vi":"Vậy chúng tôi sẽ đi trước\nđến điểm quan trắc bão Soma.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1057969,"translation_vi":"Nơi phát sinh cơn bão ở phía đông bắc chỗ này.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1058002,"translation_vi":"Lấy được Crimson Thornstone thì hãy mau đến nhé.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1058089,"translation_vi":"Điểm hội quân của đội quan trắc bão Soma","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1059548,"translation_vi":"Spitze","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1059561,"translation_vi":"Quý vị có giấy thông hành không?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1059589,"translation_vi":"Einsatz","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1059602,"translation_vi":"Chúng tôi được trụ sở Secundadei cử đến\ntheo yêu cầu của Giáo đình.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1059656,"translation_vi":"Tôi sẽ kiểm tra ngay.\nXin chờ ở đó.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1059698,"translation_vi":"Millers","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1059707,"translation_vi":"Canh gác nghiêm ngặt ghê.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1059740,"translation_vi":"Cadenza","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1059751,"translation_vi":"Chào anh, chúng tôi có việc gấp.\nCho chúng tôi vào nhé?<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1059804,"translation_vi":"A――<wc30> X-xin mời!<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1059837,"translation_vi":"N-này, tự dưng sao thế?\nThái độ khác hẳn ban nãy luôn vậy!?<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1059904,"translation_vi":"Nào, đi gặp Giáo chủ thôi.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1059933,"translation_vi":"Forte","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1059942,"translation_vi":"Cadenza này,\ncậu là người của Giáo đình sao?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1059987,"translation_vi":"Ừm.\nChắc gọi là người ở nhờ thì đúng hơn――<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1061032,"translation_vi":"Montagnana","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1061047,"translation_vi":"Vị vừa rồi chính là ngài Cadenza sao.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1061084,"translation_vi":"Ra vậy, đúng như đội trưởng vẫn thường kể,\nngài ấy có vẻ là người rất tốt bụng.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1061144,"translation_vi":"Eleos","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1061153,"translation_vi":"Không chỉ tốt bụng.\nCậu ấy còn rất thông minh.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1061187,"translation_vi":"Hơn tôi nhiều――<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1061257,"translation_vi":"Điểm quan trắc bão Soma","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1062388,"translation_vi":"Eleos","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1062397,"translation_vi":"Khoan đã, Cadenza.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1062416,"translation_vi":"Cậu nghiêm túc đấy à?\nChuyện gia nhập Secundadei ấy.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1062455,"translation_vi":"Cadenza","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1062466,"translation_vi":"Ừ.\nTôi đã quyết định từ lâu rồi.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1062504,"translation_vi":"Thế còn Giáo đình thì sao?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1062528,"translation_vi":"Chẳng phải cậu\nđến đây vì chuyện đó sao?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1062581,"translation_vi":"Vậy mà cậu lại\nđi gia nhập Secundadei cơ đấy.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1062637,"translation_vi":"Chính vì thế.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1062648,"translation_vi":"Quan hệ giữa Giáo đình và Secundadei\nkhông tốt đẹp như vẻ bề ngoài.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1062702,"translation_vi":"Nếu gia nhập tổ chức ở phía đối diện,\ncó lẽ tôi sẽ nhìn ra được những điều khác.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1062782,"translation_vi":"Hơn nữa, Giáo đình hiện giờ cần\nnhững người như cậu hơn tôi.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1062850,"translation_vi":"Cậu có thể sử dụng Soma\nmà chẳng cần dựa vào bất cứ thứ gì cơ mà.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1062902,"translation_vi":"Cậu muốn tôi dùng sức mạnh này\nđể kiềm chế Secundadei sao?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1062958,"translation_vi":"Chẳng phải như thế hoàn toàn trái ngược\nvới Giáo đình lý tưởng mà cậu mong muốn sao?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1063026,"translation_vi":"Ừm, <wc15>đúng vậy.<wc30>\nNhưng bản thân sức mạnh đâu có xấu?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1063083,"translation_vi":"Rất nhiều người nương tựa vào sức mạnh ấy.\nVậy phần còn lại tùy thuộc vào tâm ý người sử dụng.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1063153,"translation_vi":"Cậu có thể làm được điều đó.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1063174,"translation_vi":"Nhưng tôi không biết\nSecundadei sẽ nhìn nhận chuyện ấy thế nào.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1063226,"translation_vi":"Vì vậy, ở Secundadei,\ntôi muốn làm hết những gì có thể.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1063290,"translation_vi":"Vì lợi ích của cả hai bên.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1063309,"translation_vi":"Cadenza, cậu――","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1063332,"translation_vi":"Vả lại, dù chỉ là họ hàng xa, tôi cũng không ủng hộ việc cha truyền con nối.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1064360,"translation_vi":"Montagnana","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1064375,"translation_vi":"Ngài Cadenza đã nghĩ xa đến thế sao――","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1064402,"translation_vi":"Eleos","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1064411,"translation_vi":"Giáo đình hiện tại chỉ nghĩ đến quyền thế,\nlàm sao nghĩ được như vậy.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1064465,"translation_vi":"Tôi cũng chỉ là người có sức mạnh mà thôi.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1064490,"translation_vi":"Chính vì thế, khi một ngày cậu ấy\nquyết tâm thực hiện điều đó,","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1064538,"translation_vi":"tôi muốn có thể đứng bên cạnh\nủng hộ lý tưởng của cậu ấy,","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1064584,"translation_vi":"muốn thay đổi tổ chức này thành một nơi như thế.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1064621,"translation_vi":"Không, tôi nhất định sẽ thay đổi nó――<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1066628,"translation_vi":"Giáo chủ Sonas","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1066639,"translation_vi":"Ngươi―― Cadenza đó sao?\nVẫn còn mặt mũi trở về đây cơ à.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1066705,"translation_vi":"Cadenza","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1066716,"translation_vi":"Đã lâu không gặp ngài.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1066733,"translation_vi":"Xin cảm ơn ngài đã cho phép tôi\ngia nhập Pharzuph.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1066785,"translation_vi":"Không ngờ người được cử đến lại là ngươi――","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1066816,"translation_vi":"Ta muốn nói riêng về chuyện bão Soma.\nBảo những người kia lui ra đi.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1066886,"translation_vi":"Vì sao ạ?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1066900,"translation_vi":"Nếu là yêu cầu gửi tới Secundadei,\nxin ngài hãy thông qua cấp trên của tôi.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1066960,"translation_vi":"Ngươi không hiểu sao,\nGiáo đình cũng có lập trường của mình.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1067008,"translation_vi":"Bây giờ đâu phải lúc bàn chuyện đó.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1067033,"translation_vi":"Tôi nghe Eleos nói có loại đạn trung hòa\ncó thể dập tắt bão Soma.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1067089,"translation_vi":"Xin ngài lập tức cho phép\nsử dụng pháo Soma.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1067133,"translation_vi":"Eleos à――\nTên ngỗ nghịch đó, lại lắm chuyện.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1067179,"translation_vi":"Einsatz","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1067192,"translation_vi":"Đây cũng là đề nghị từ phía Secundadei.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1067227,"translation_vi":"Cơn bão Soma được làm suy yếu càng sớm\nthì càng tốt.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1067275,"translation_vi":"Đó là Eleos tự ý hành động.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1067306,"translation_vi":"Giáo đình\nkhông tự nghiên cứu công nghệ điều khiển Soma.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1067354,"translation_vi":"Jadis","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1067365,"translation_vi":"Vậy tức là\ncó nghiên cứu không chính thức, đúng không?<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1067421,"translation_vi":"Audital cũng thế,\nđâu đâu tình hình cũng giống nhau cả――","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1067475,"translation_vi":"Việc cần làm hiện giờ\nlà hạn chế thiệt hại do bão Soma.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1067519,"translation_vi":"Chẳng ai muốn truy xét\nđã dùng công cụ gì để làm việc đó đâu.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1067575,"translation_vi":"Được rồi―― Ta sẽ cho phép Eleos\nsử dụng pháo Soma.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1067630,"translation_vi":"Nhưng tuyệt đối không được tiết lộ chuyện này.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1067661,"translation_vi":"Xin cảm ơn ngài!<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1067688,"translation_vi":"Granada","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1067712,"translation_vi":"Đội trưởng, tiếp theo là <c5>Quell Quicksand Cave</c>,\nnơi có Actaeon nhỉ.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1067766,"translation_vi":"Lối vào Quell Quicksand Cave\nnằm tại <c5>West Adel Desert</c>.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1067828,"translation_vi":"Sau khi lấy được <c3>Crimson Thornstone</c> từ Actaeon\nmột cách an toàn,","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1067989,"translation_vi":"Ban công Giáo đình","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1068956,"translation_vi":"Cadenza","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1068967,"translation_vi":"Tốt rồi!\nChúng ta đã lấy được Crimson Thornstone an toàn,","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1069008,"translation_vi":"Mau đến <c5>điểm quan trắc bão Soma</c>\nhội quân với nhóm Eleos thôi.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1070516,"translation_vi":"Roche","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1070525,"translation_vi":"Thưa Giáo chủ, liệu như vậy có ổn không?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1070552,"translation_vi":"Pháo Soma là bí mật tuyệt mật.\nDù là ngài Cadenza đi nữa,","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1070610,"translation_vi":"nếu người của Secundadei được tận mắt thấy\nkhẩu pháo Soma thì――","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1070660,"translation_vi":"Giáo chủ Sonas","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1070671,"translation_vi":"Ý ngươi là trụ sở Secundadei khi biết chuyện\nsẽ không chịu ngồi yên?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1070721,"translation_vi":"Vâng.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1070728,"translation_vi":"Mọi quyền hạn liên quan đến năng lượng Soma\nđều nằm trong tay phía họ.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1070788,"translation_vi":"Cadenza sẽ không tiết lộ đâu.\nTa cũng luôn cử người “giám sát” nó mà.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1070856,"translation_vi":"Cho dù bị lộ, trong sự việc lần này\ncũng không có dịp sử dụng Soma Cage.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1070922,"translation_vi":"Thứ được dùng là “năng lực” của Eleos.\nKhông để Secundadei xen vào được.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1070986,"translation_vi":"Secundadei――","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1071003,"translation_vi":"Vốn chỉ là một đoàn tăng binh\ncủa Giáo đình mà thôi,","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1071049,"translation_vi":"nhưng vì sự tồn tại của Visitor\nmà chúng đã có quá nhiều quyền lực.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1071099,"translation_vi":"Giờ chúng cứ làm như mình là luật pháp vậy.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1071138,"translation_vi":"Nhiều người cũng cho rằng đó là luật hà khắc.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1071177,"translation_vi":"Nhưng sức mạnh chính là luật pháp――<wc30>\nĐó là lẽ thường của thế gian.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1071233,"translation_vi":"Vậy thì hãy đưa cái lẽ ấy\ntrở lại dưới quyền Giáo đình.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1071275,"translation_vi":"Chẳng phải đó là điều hợp đạo lý sao?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1071300,"translation_vi":"Ngài nói rất phải.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1071327,"translation_vi":"Hơn hết, trong Secundadei\ncó một kẻ không thể xem thường.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1071383,"translation_vi":"Raban Lemuel――<wc30>\nphải không ạ?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1071428,"translation_vi":"Tên đó cứ như hiện thân của dã tâm vậy.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1071453,"translation_vi":"Về thân thế của Raban,\nEleos cũng tỏ ra quan tâm.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1071507,"translation_vi":"Rồi có thể để nó đi dò xét xem sao.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1071573,"translation_vi":"Ban công Giáo đình","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1073316,"translation_vi":"Cadenza","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1073327,"translation_vi":"Eleos, đã được phép dùng pháo Soma rồi.\nMau bắn đạn trung hòa đi!","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1073392,"translation_vi":"Eleos","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1073401,"translation_vi":"Giáo chủ mà tôi thuyết phục mãi\nkhông chịu đồng ý ấy sao?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1073443,"translation_vi":"Đúng là Pharzuph có khác!<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1073468,"translation_vi":"Millers","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1073477,"translation_vi":"Này, Cadenza.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1073496,"translation_vi":"Cậu nói chuyện ngang hàng với Giáo chủ luôn đó hả?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1073535,"translation_vi":"Vậy à?\nTôi vẫn thường nói như thế mà.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1073572,"translation_vi":"Forte","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1073581,"translation_vi":"Nhắc mới nhớ,\nmấy anh lính gác cổng cũng có vẻ luống cuống lắm.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1073633,"translation_vi":"Cadenza là ứng viên kế nhiệm Giáo chủ đấy.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1073672,"translation_vi":"Hả?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1073679,"translation_vi":"Einsatz","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1073692,"translation_vi":"Giáo quốc Maran Atha\ncó chế độ coi trọng huyết thống rất nghiêm ngặt.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1073744,"translation_vi":"Tôi chỉ là hậu duệ một gia tộc cổ\nđã chuyển đến làng núi xa xôi từ khi Giáo đình mới thành lập.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1073810,"translation_vi":"Sau khi Giáo chủ tiền nhiệm qua đời,\nGiáo đình đến tìm người kế nhiệm Giáo chủ hiện tại.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1073884,"translation_vi":"Bất ngờ thật đấy.\nThiếu gia vùng núi cơ à.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1073924,"translation_vi":"Vớ vẩn thật.<p>\nChẳng cần phải cố chấp với huyết thống,","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1073973,"translation_vi":"khi ngay bên cạnh\ncó biết bao người tài giỏi như Eleos.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1074035,"translation_vi":"Nào, nói chuyện thế đủ rồi,\nchúng ta dập tắt cơn bão Soma thôi.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1075308,"translation_vi":"Eleos","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1075317,"translation_vi":"Nạp đạn trung hòa vào pháo Soma!\nXác nhận vị trí nguồn nhiệt của cơn bão.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1075370,"translation_vi":"Jadis","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1075381,"translation_vi":"N-này.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1075392,"translation_vi":"Dùng một khẩu pháo kiểu cũ thế này\nthật sự ổn chứ?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1075435,"translation_vi":"Ngược lại, dùng loại này mới tốt.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1075464,"translation_vi":"Pháo bằng sắt\nrất phù hợp để dẫn truyền Soma.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1075512,"translation_vi":"C-cậu ta――\nđiều khiển Soma mà không cần Soma Cage sao?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1075559,"translation_vi":"Forte","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1075568,"translation_vi":"Anh Eleos cũng lập giao ước với Guardian Soma\ngiống Idea sao?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1075641,"translation_vi":"Cadenza","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1075652,"translation_vi":"Không.\nEleos không cần đến sức mạnh của Cage","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1075692,"translation_vi":"vẫn điều khiển được Soma,\nlà một trong số ít người như vậy trong Giáo đình.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1075752,"translation_vi":"Ồ, đáng nể thật.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1075777,"translation_vi":"Chức đội trưởng tiểu đội tăng binh\nđâu phải chỉ để làm cảnh.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1075827,"translation_vi":"Dragonetti","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1075842,"translation_vi":"Đã sẵn sàng khai hỏa!","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1075864,"translation_vi":"Tốt!\nPháo Soma, khai hỏa!!<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1076820,"translation_vi":"Welt","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1076829,"translation_vi":"Cơn bão Soma đang nổi điên!\nĐạn không có tác dụng sao?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1076871,"translation_vi":"Eleos","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1076880,"translation_vi":"Không thể nào!?\nĐó không phải chuyển động của bão Soma!","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1076924,"translation_vi":"Granada","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1076935,"translation_vi":"Chuyển động đó cứ như một sinh vật sống――","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1076966,"translation_vi":"Millers","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1076975,"translation_vi":"Mọi người!\nNhìn chân cơn bão Soma kìa!!","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1077011,"translation_vi":"Có thứ gì đó đang chuyển động!?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1077035,"translation_vi":"Idea","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1077042,"translation_vi":"Dao động Soma này――\ncứ như Visitor vậy.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1077088,"translation_vi":"Einsatz","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1077101,"translation_vi":"Trong tâm cơn bão Soma\ncó một Visitor ẩn náu sao――","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1077153,"translation_vi":"Vậy thì đến lượt Pharzuph chúng ta rồi.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1078520,"translation_vi":"Einsatz","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1078533,"translation_vi":"Ngài Eleos, xin hãy chuẩn bị\nphát đạn trung hòa thứ hai.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1078587,"translation_vi":"Chúng tôi sẽ tấn công thứ bên trong bão Soma.\nXin ngài yểm trợ.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1079448,"translation_vi":"Welt","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1079457,"translation_vi":"Cơn bão cát lớn quá――!","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1079486,"translation_vi":"Cadenza","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1079497,"translation_vi":"Eleos sẽ bắn phát thứ hai\nđể làm suy yếu cơn bão Soma.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1079551,"translation_vi":"Khi thấy được hình dạng thật của Visitor thì tấn công.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1079625,"translation_vi":"Diminu Dunes – Gần chân bão Soma","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1080764,"translation_vi":"Idea","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1080771,"translation_vi":"Kia là―― thứ gì vậy?<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1080794,"translation_vi":"Millers","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1080803,"translation_vi":"Đúng là Visitor rồi!","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1080833,"translation_vi":"Orpheus","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1080846,"translation_vi":"(Idea, hãy cẩn thận. Ta cảm nhận được\n　ý đồ hành động rất rõ ràng từ Visitor đó.)","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1080916,"translation_vi":"(Có lẽ nó đang bị ai đó điều khiển.)","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1080953,"translation_vi":"(Có người đang điều khiển Visitor đó\n　sao? <wc15>Không lẽ――)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1081022,"translation_vi":"Nó phát hiện ra chúng ta rồi!\nNó đang lao tới đấy!<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1082852,"translation_vi":"Einsatz","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1082865,"translation_vi":"Có vẻ cơn bão cũng đã lắng xuống rồi.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1082898,"translation_vi":"Welt","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1082907,"translation_vi":"Đội trưởng.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1082918,"translation_vi":"Xa tít phía bên kia――\nem thấy thứ gì đó giống một công trình.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1082985,"translation_vi":"Phía trước chẳng lẽ là――\n<c3>Agbaba Mausoleum</c>[れいびょう]?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1083044,"translation_vi":"Forte","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1083053,"translation_vi":"Agbaba Mausoleum?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1083069,"translation_vi":"Mà mắt cậu tinh thật đấy.\nTôi chỉ thấy hơi nóng bốc lên từ sa mạc thôi――<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1083143,"translation_vi":"Em lớn lên ở vùng núi mà.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1083168,"translation_vi":"Idea","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1083184,"translation_vi":"Cậu lại cảm nhận được điều gì sao?<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1083218,"translation_vi":"Hả? <wc30>Ừ――\nmột chút thôi――","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1083251,"translation_vi":"Chẳng lẽ có liên quan đến Visitor vừa hạ sao?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1083287,"translation_vi":"Tôi không rõ đến mức đó――\nnhưng――","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1083321,"translation_vi":"Hừm―― Nếu Idea\ncảm nhận được gì đó,","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1083372,"translation_vi":"phải chăng nơi này có “thứ gì đó” liên quan đến\nApocrypha――<wc30> Hay là――","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1083447,"translation_vi":"Jadis","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1083458,"translation_vi":"Đội trưởng?\nGiờ làm sao đây?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1083480,"translation_vi":"Giờ tôi muốn trở về <c5>Maran Atha</c>,\nưu tiên báo cáo tình hình với <c3>Giáo chủ Sonas</c>.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1083558,"translation_vi":"Việc điều tra phía trước để sau.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1083585,"translation_vi":"Rõ.\nMọi người, về <c5>Maran Atha</c> thôi.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1085796,"translation_vi":"Giáo chủ Sonas","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1085807,"translation_vi":"Hừm, hóa ra nguyên nhân cơn bão Soma\nlà một Visitor khổng lồ――","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1085861,"translation_vi":"Cadenza","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1085872,"translation_vi":"Vâng.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1085879,"translation_vi":"Ngài có biết vì sao\nmột Visitor khổng lồ như thế lại xuất hiện không?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1085957,"translation_vi":"Millers","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1085966,"translation_vi":"Nhìn mặt là biết “có” rồi.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1085987,"translation_vi":"Einsatz","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1086000,"translation_vi":"Trước đây ngài nói\nEleos đã tự ý hành động,","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1086048,"translation_vi":"nhưng chính ngài\nđã cho phép nghiên cứu vũ khí từ đầu, đúng không?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1086093,"translation_vi":"Tôi không nghĩ hai chuyện này chẳng liên quan gì.\nRốt cuộc ngài đã làm gì?<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1086162,"translation_vi":"Cadenza,\nngươi biết Agbaba Mausoleum chứ?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1086205,"translation_vi":"Vâng.\nVùng đất được bảo vệ bởi kết giới vững chắc từ xa xưa.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1086245,"translation_vi":"Tôi nghe nói đó là một vùng đất thuộc dị giới\nchưa từng có dấu chân người.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1086287,"translation_vi":"Ba ngày trước,\nkết giới đó đột nhiên suy yếu.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1086330,"translation_vi":"Ta đã cử Eleos\nđến Agbaba Mausoleum điều tra.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1086382,"translation_vi":"Idea","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1086389,"translation_vi":"(Ba ngày trước――?<wc30> Khi chúng ta\n　còn ở trong pháo đài Grave.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1086457,"translation_vi":"Chẳng lẽ ngài nói cơn bão là do Eleos\nbước chân vào Agbaba Mausoleum sao?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1086528,"translation_vi":"Ta không biết.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1086545,"translation_vi":"Nhưng theo lời Eleos,\nngay khi nó bước vào Agbaba Mausoleum,","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1086603,"translation_vi":"cơn bão Soma ấy đã ập tới.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1086636,"translation_vi":"Cứ như đang bảo vệ vùng đất đó\nkhỏi kẻ xâm nhập vậy.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1086678,"translation_vi":"Trước đó\nchưa từng xảy ra chuyện tương tự, đúng chứ?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1086729,"translation_vi":"Ừ.\nTừng có những cơn bão Soma nhỏ,","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1086767,"translation_vi":"nhưng chúng đều do\ndao động thường thấy của trường Soma.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1086815,"translation_vi":"Chưa từng có trường hợp nào\ndo Visitor gây ra.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1086873,"translation_vi":"Jadis","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1086884,"translation_vi":"Hừm.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1086893,"translation_vi":"Theo những gì ngài kể, có vẻ vì cái kết giới ấy\nkhông còn nữa,","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1086947,"translation_vi":"nên Visitor khổng lồ kia\nmới xuất hiện.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1086993,"translation_vi":"Hoặc là vô tình đánh thức\nthứ đang ngủ yên ở đó.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1087047,"translation_vi":"Ngài vừa nói như thể nó đang bảo vệ vùng đất\nkhỏi kẻ xâm nhập, đúng không?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1087092,"translation_vi":"Vùng đất ấy có gì?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1087112,"translation_vi":"Theo lời Eleos, ở sâu trong Agbaba Mausoleum\ncó một công trình khổng lồ.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1087186,"translation_vi":"Một công trình――!?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1087202,"translation_vi":"Chẳng lẽ là thứ\ntân binh nhìn thấy ấy hả?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1087245,"translation_vi":"Thưa Giáo chủ, xin hãy cho chúng tôi đến <c5>Agbaba Mausoleum</c>\nđiều tra.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1087309,"translation_vi":"Nguyên nhân sự việc lần này\ncó thể nằm trong công trình khổng lồ ở sâu bên trong.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1087375,"translation_vi":"Ta biết tính ngươi.\nCó ngăn lại thì ngươi vẫn đi, đúng không?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1087422,"translation_vi":"Vâng!","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1087430,"translation_vi":"Trả lời chẳng chút do dự.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1087455,"translation_vi":"Được rồi,\nta cho phép các ngươi tiến vào <c5>Agbaba Mausoleum</c>.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1087509,"translation_vi":"Nhưng chuyện này cũng không được tiết lộ.\nNhất định phải khắc ghi điều đó.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1087561,"translation_vi":"Xin cảm ơn Giáo chủ!<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1088740,"translation_vi":"Millers","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1088749,"translation_vi":"K-kia là――!?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1088769,"translation_vi":"Cadenza","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1088780,"translation_vi":"Một di tích từ rất xa xưa. Không ngờ sâu trong Agbaba Mausoleum\nlại có di tích như thế này.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1088846,"translation_vi":"Welt","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1088855,"translation_vi":"Ánh sáng đó――<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1088872,"translation_vi":"Idea?\nCậu đi đâu thế!?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1088902,"translation_vi":"Idea","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1088922,"translation_vi":"Idea, đừng tự ý đi như vậy!","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1088954,"translation_vi":"Einsatz","status":"draft_needs_context"}
