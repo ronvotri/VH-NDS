@@ -1,19 +1,18 @@
-# CP004 — 02/12/2026 | Rhoan
+# CP005 — 02/12/2026 | Rhoan, hoa và các tuyến tình cảm
 
-Đọc AGENTS.md gốc và games/avalon-code/AGENTS.md, CHARACTERS.md, GLOSSARY.md. Tuân thủ sáu luật chung. CP003 đã đồng bộ commit 165746ea69c85f06c4969f703fba4a6a140a1e72.
+Đọc AGENTS.md cấp repo, games/avalon-code/AGENTS.md, CHARACTERS.md, GLOSSARY.md và ghi chú từng checkpoint. CP004 đã đồng bộ 4664813a6f8655cb650b06e8eea722ca0f4683d9. Tuân thủ sáu luật chung, không tự động nhân bản hội thoại, không ép quota.
 
-- CP004: 1.015 đoạn mới, 822 source khác nhau; đọc 1.532 đoạn trong tám resource fm01_00,01,04,05,06,11,13,14 (hậu tố _00.msd). 516 đoạn giữ nguyên nhãn/tên/ký hiệu/tiếng kêu; 1 đoạn Nhật test tại fm01_00_00.msd ordinal 270 chờ xác minh. 0 sửa bản cũ, không đè CP001–003.
-- Tổng 4.446/31.208 đoạn có bản dịch (14,25%), chưa phải tỷ lệ hoàn thiện. Dịch từng ordinal, không tự động nhân bản thoại; đối chiếu các cảnh lặp, speaker, lựa chọn và biến thể. Meenya giữ tự xưng tên, Rex anh–em với Meenya, tớ–cậu với người chơi; Anwar tôi–cậu, giữ cô ấy/cô khi nguồn xác định giới tính. Georg ta–cháu và cha–con với Sylphy; Helen bà–cháu. Cảnh mất mát giữ cảm xúc, không ép Gen Z.
-- Bổ sung quy ước thuật ngữ theo docs/CP004_LANGUAGE_NOTES.md. Cần test font và nhánh thoại; câu Rempo về trách nhiệm của “her” sau lời thú nhận Nanai giữ tham chiếu nguồn, không tự gán tên.
-- CP002 còn 1.922 bản map/gimmick chờ rà cơ chế. CP003 còn 10 đoạn Nhật và 15 hint needs-context. CP004 chưa rà lại backlog này; không xem kiểm định cấu trúc là QA runtime.
+- CP005 dịch 907 đoạn mới, 712 source khác nhau, đọc 1.309 đoạn trong fm01_03_00.msd (806 nguồn, 578 dịch) và fm01_08_00.msd (503 nguồn, 329 dịch); 392 giữ nguyên nhãn/tên/ký hiệu, 10 tiếng Nhật chờ xác minh. Không sửa 4.446 bản dịch CP001–004.
+- Tổng 5.353/31.208 đoạn có bản dịch (17,15%); không coi là tỷ lệ hoàn thiện runtime. Dịch theo ordinal/khóa ghép, đọc toàn bộ hai resource; đối chiếu thủ công lời Rex về giàu nghèo với fm01_05 CP004. Đã dịch các ý nghĩa 30 loài hoa, nhiệm vụ mua bán và các phân cảnh tình cảm. Xem docs/CP005_LANGUAGE_NOTES.md.
+- Đã kiểm tra hash template và overlay CP004, tính duy nhất khóa ghép, không chồng ID, NFC, token/số/LF/ngoặc/ký hiệu đã biết. Tái tạo overlay bằng merge_cp005.py và cmp khớp byte. Chưa test font, runtime, importer/rebuild.
+- Backlog: 1.922 map/gimmick CP002 chưa rà cơ chế; 15 hint CP003 needs-context; 21 đoạn Nhật cộng dồn chờ xác minh. Không tính bản giữ nguyên hoặc QA cũ thành dịch mới.
 
 ## Tái tạo
-Nguồn SHA-256 7921aec2a8c4b2851a81ce1defb0826c4870cd181441550c0f38621392b5826b. Tái tạo CP003 bằng công cụ cũ, hoặc lấy CP003_combined_overlay.jsonl trong ZIP CP003 đúng SHA-256 4bdd424a0c47dbba463609119a71fc88015114cc5782990e9524bf5a91c4c42d.
-
+Template SHA-256 7921aec2a8c4b2851a81ce1defb0826c4870cd181441550c0f38621392b5826b; CP004 overlay SHA-256 ec97994b76c27dbf31ac00e01733ac4c2826b0143feccc6d3dbd25969af0717d.
 ```sh
-python tools/merge_cp004.py SOURCE CP003_combined_overlay.jsonl translations/CP004_patch.jsonl.xz.b64 out/CP004_combined_overlay.jsonl
+python tools/merge_cp005.py SOURCE CP004_combined_overlay.jsonl translations/CP005_patch.jsonl.xz.b64 out/CP005_combined_overlay.jsonl
 ```
-Patch là 1.015 hàng explicit [basename, ordinal, record_index, message_id, segment_index, translation_vi], SHA-256 raw de96de0ee19f96d7af17e2f135025d85c3c5afc5d4ab5ba08c00184a388c0612. Output 4.446 dòng SHA-256 ec97994b76c27dbf31ac00e01733ac4c2826b0143feccc6d3dbd25969af0717d. Script được chạy cục bộ và so sánh byte với overlay tạo từ bản dịch. Thêm --full để xuất toàn bộ template gốc kèm bản dịch. ZIP CP004 chứa bản dịch mới, bản tích lũy, ledger, báo cáo, công cụ; không chứa ROM. Chưa có font Việt, importer/rebuild hoặc runtime test.
+Patch 907 hàng [basename, ordinal, record_index, message_id, segment_index, translation_vi], hash raw 8f29cd8de9415a476025d936a372504681a7bfe6f5ed8df2089813f2861650c0. Output 5.353 dòng SHA-256 b9d46b0d904da47a95d29395d752ea9f1eaa40730fc63466a2fd85ba7f5a7cec. Thêm --full để xuất template đầy đủ. ZIP CP005 có overlay tích lũy, dữ liệu mới, ledger, báo cáo và công cụ. Không chứa ROM.
 
-## CP005
-Tiếp fm01_03_00.msd (806 đoạn nguồn, đọc cả resource), sau đó fm01_08,09,10,12; làm theo scene, không áp quota. Tiếp tục QA map/gimmick CP002 theo cơ chế và rà hint 350xxxx/341xxxx. Không dịch lại 4.446 khóa đã có. Cần Codex pilot font/importer đúng ROM trước tích hợp.
+## CP006
+Tiếp fm01_09_00.msd (656 đoạn nguồn), sau đó fm01_10_00.msd (923) và fm01_12_00.msd (516) theo cảnh; 5.353 khóa đã dịch không dịch lại. Ưu tiên rà map/gimmick CP002 và hint 350xxxx/341xxxx khi có căn cứ, không tuyên bố PASS runtime. Codex cần ROM đúng hash và pilot font/importer theo PROMPT_CLOUD.md.

@@ -1,0 +1,52 @@
+{
+  "source_sha256": "7921aec2a8c4b2851a81ce1defb0826c4870cd181441550c0f38621392b5826b",
+  "prior_overlay_sha256": "ec97994b76c27dbf31ac00e01733ac4c2826b0143feccc6d3dbd25969af0717d",
+  "new": 907,
+  "distinct_new_source": 712,
+  "source_segments_examined": 1309,
+  "retained_not_translated": 392,
+  "deferred": 10,
+  "old_revised": 0,
+  "total_draft_translated": 5353,
+  "total_segments": 31208,
+  "by_resource": {
+    "fm01_03_00.msd": {
+      "source_segments": 806,
+      "new": 578,
+      "retained": 224,
+      "deferred": 4
+    },
+    "fm01_08_00.msd": {
+      "source_segments": 503,
+      "new": 329,
+      "retained": 168,
+      "deferred": 6
+    }
+  },
+  "checks": [
+    "exact source and prior hashes",
+    "compound ID uniqueness",
+    "no overlap with CP001-004",
+    "source and metadata unchanged",
+    "NFC",
+    "selected token sequence, digits, line breaks, arrows, parentheses, trailing spaces",
+    "prior overlay preserved byte-equivalent rows"
+  ],
+  "runtime_tested": false,
+  "context_limits": [
+    "scene and adjacent-record text review; runtime branch triggers, font and width remain unverified",
+    "Rex shared introduction manually compared with fm01_05 CP004; explicit per-ID translation, no automatic replication",
+    "Fana Japanese alternatives and Romaioni Japanese greeting preserved (10 new deferred); 11 earlier Japanese rows remain deferred",
+    "CP002 1922 map/gimmick rows still awaiting mechanic review; CP003 15 hint rows needs-context",
+    "Vis mister/miss greetings remain separate; romance gender-specific lines follow original"
+  ],
+  "sha256": {
+    "CP005_combined_overlay.jsonl": "b9d46b0d904da47a95d29395d752ea9f1eaa40730fc63466a2fd85ba7f5a7cec",
+    "CP005_deferred.jsonl": "aa51eaeff2bf3c527ae1eb2e7538d18f999182cd17d5f7659ffd800202db233e",
+    "CP005_new.jsonl": "74ed66b5b08c8e09f0a296fd6e5bf93e96907d1ce22a0003ca73ebab83c73d09",
+    "CP005_patch.jsonl": "8f29cd8de9415a476025d936a372504681a7bfe6f5ed8df2089813f2861650c0",
+    "CP005_retained.jsonl": "8cb4fb228886c71c7656026e159efbb7240e8e2afbcf9bd41d413b1ea3123b74",
+    "CP005_review_ledger.jsonl": "e8cab443d3ee9da5d9d5db84c43e2ec9e406eb6a0741b488bb815ab4dc595954",
+    "CP005_patch.jsonl.xz.b64": "69822f7d606db4c725d9cc3d669c86eaa3a4e6655d097327e16fde36a319f4fd"
+  }
+}
