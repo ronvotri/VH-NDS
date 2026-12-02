@@ -1,0 +1,57 @@
+{
+  "source_sha256": "7921aec2a8c4b2851a81ce1defb0826c4870cd181441550c0f38621392b5826b",
+  "prior_overlay_sha256": "bcfb0ac5ed77532594bbb0dc2dab62ff8944e288debff8a3d28fcc66ed32ad82",
+  "new": 618,
+  "distinct_new_source": 402,
+  "source_segments_examined": 1362,
+  "retained_not_translated": 744,
+  "retained_by_reason": {
+    "speaker_label": 480,
+    "punctuation_or_player_placeholder_only": 73,
+    "blank": 190,
+    "unchanged_laughter": 1
+  },
+  "deferred": 0,
+  "old_revised": 0,
+  "total_draft_translated": 7416,
+  "total_segments": 31208,
+  "by_resource": {
+    "fm02_00_00.msd": {
+      "source_segments": 1362,
+      "new": 618,
+      "retained": 744,
+      "deferred": 0
+    }
+  },
+  "checks": [
+    "exact source/prior hashes",
+    "compound ID uniqueness",
+    "no overlap with CP001-007",
+    "all source/metadata unchanged",
+    "NFC",
+    "known tokens, numeric strings, LF/CR, fullwidth symbols and outer parentheses",
+    "prior rows unchanged"
+  ],
+  "runtime_tested": false,
+  "needs_runtime_ordinals": {
+    "39": "Creation Door source label differs from Creation World in final menu; preserve source, confirm in game",
+    "55": "Creation Door source label differs from Creation World in final menu; preserve source, confirm in game",
+    "91": "Rex betrayal; scene text does not identify precise possession/agency state",
+    "144": "Rex betrayal romance branch; same limitation on precise agency",
+    "1080": "Original says I want to stay with me and immediately corrects it; preserve apparent verbal slip",
+    "1081": "Correction of preceding verbal slip"
+  },
+  "context_limits": [
+    "Read full fm02_00_00 resource and compare matching scene variants; explicit per-ID translations, no source-based automatic expansion. Runtime triggers and precise speaker assignment not independently verified.",
+    "CP002 1922 map/gimmick rows, CP003 15 hint rows, 24 earlier Japanese rows remain pending."
+  ],
+  "sha256": {
+    "CP008_combined_overlay.jsonl": "16bb6c8044600fced1a54ddba8cdabe022e7974700b4c38dd2bd5bce581ce067",
+    "CP008_deferred.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "CP008_new.jsonl": "16c1ab7b1c1d18f37da51ef09db03d808dfb2a313271389e07b176b9ea1d117f",
+    "CP008_patch.jsonl": "97af0d99276950617e6c2660b10c1660dd78fd0a4a82030e5db24187ae60a52e",
+    "CP008_retained.jsonl": "cfe38e87357c884fea0801ffce950eb502892f91fac8cd1b949cc76aba585442",
+    "CP008_review_ledger.jsonl": "a25c66a59f93e81c8abbfad3dc2d42253f3ceb56fd752a0a73a2efcdb19b8ba6",
+    "CP008_patch.jsonl.xz.b64": "317c72ef59971daec456e62a555bc66271b21592f8e3a18d679830c1a4e1881f"
+  }
+}
