@@ -33,7 +33,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1313140,"translation_vi":"À, đúng rồi, cơ thể này\nhồi trước có cái tên như thế.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1313186,"translation_vi":"Cơ thể? <wc30>\nTừng có tên――?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1313218,"translation_vi":"Viola","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1313227,"translation_vi":"Kết cục của những con người bị Soma nuốt chửng linh hồn\nchính là “<c3>Umbras</c>”.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1313227,"translation_vi":"Những con người bị Soma nuốt chửng linh hồn\ncuối cùng sẽ trở thành “<c3>Umbras</c>”.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1313295,"translation_vi":"Giờ đây, họ chỉ còn là vật chứa Soma.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1313345,"translation_vi":"Cách đây không lâu, ở Benes Cocoon,\nta bắt được hắn lúc hắn đang lang thang một mình.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1313413,"translation_vi":"Vì――<wc30>\nBọn ta cũng muốn có thêm đồng đội mà?","status":"draft_needs_context"}
@@ -122,7 +122,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1321865,"translation_vi":"Đó là chuyện thằng bé tự quyết định.\nTôi muốn nó đi khắp thế giới rồi tự suy ngẫm.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1321933,"translation_vi":"Vả lại, tôi cũng hiểu cảm giác\nngưỡng mộ Pharzuph mà. Ngầu lắm chứ bộ.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1322001,"translation_vi":"Vậy sao.<wc30>\nNếu thế, tôi sẽ rèn luyện Welt","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1322041,"translation_vi":"thành một thành viên Pharzuph\nxứng đáng với tên tuổi Diana Shepherd.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1322041,"translation_vi":"thành một thành viên Pharzuph\nkhông hổ danh Diana Shepherd.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1322103,"translation_vi":"Thằng bé thừa hưởng tính liều lĩnh của bố nó, một nhà thám hiểm,\nnên anh nhớ để mắt đến nó nhé.<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1322177,"translation_vi":"Welt","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1322186,"translation_vi":"(Mẹ với đội trưởng đang nói gì vậy nhỉ?)<ed>","status":"draft_needs_context"}
@@ -142,7 +142,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1324281,"translation_vi":"đó đều là những điều\ntớ luôn ao ước.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1324325,"translation_vi":"Welt――","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1324338,"translation_vi":"Hơn nữa, tớ không giống anh Eleos,\nnếu không có Soma Cage","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1324396,"translation_vi":"thì chẳng dùng được Soma đâu.\nTớ không có tài năng, nên không sao cả.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1324396,"translation_vi":"thì chẳng điều khiển nổi Soma.\nTớ không có tài năng ấy, nên không sao đâu.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1324446,"translation_vi":"Granada","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1324457,"translation_vi":"Cậu lạc quan thật đấy. Tính cách ấy\nsẽ trở thành sức mạnh giúp cậu đối mặt với khó khăn.<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1324513,"translation_vi":"Mà nói đi cũng phải nói lại,\nUmbras rốt cuộc là gì nhỉ?","status":"draft_needs_context"}

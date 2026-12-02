@@ -1,4 +1,4 @@
-# Soma Bringer — Ma trận nhân vật và ngôi xưng v0.4
+# Soma Bringer — Ma trận nhân vật và ngôi xưng v0.5
 Quy chuẩn biên tập, không phải mapping speaker từ bytecode. 8 tên chính theo Nintendo; cách xưng hô Việt là lựa chọn biên tập, cập nhật theo cảnh. Không suy tuổi hay tình cảm chưa xác nhận.
 
 | JP | EN | Vai trò và giọng | Xưng hô |
@@ -81,3 +81,9 @@ Nếu speaker/listener/nhánh chưa rõ, giữ needs_context, ghi khóa và cả
 - Granada từ chối nhiệm vụ giám sát Cadenza của Giáo chủ Sonas (1136032–1136414). Duy trì 'ngài Cadenza' khi nguyên văn dùng 様, nhưng không mặc định quan hệ tình cảm. Granada nói với Sonas tôi/ngài, Sonas ta/ngươi.
 - Welt quê làng Zorya. Diana là mẹ Welt (1246137–1248856, 1166856–1166915); Welt con/mẹ khi nói riêng, em/đội trưởng với đồng đội. Nanon là cậu bé con nhà Angi, gọi anh Welt; Welt anh/em; Idea chị/em khi an ủi Nanon (1249225–1249915). Trưởng làng giọng cổ kính, ta/cháu hoặc ta/các vị tùy người nghe. Không thêm tuổi cụ thể.
 - Adonis dùng tôi/cậu với Idea ở đoạn riêng tư thân quen hoặc ta/ngươi khi đối đầu; không biến mọi câu thành lăng mạ. Fedelta dùng tôi/cậu với đồng bọn, ta/ngươi với đối thủ; Goode nói ngắn, đôi lúc kéo âm như trẻ con; Viola giọng trang trọng, giữ ta và lời nói về cân bằng. Raban–Angst: lịch sự lạnh lùng (tôi/ngài) đối lập lời đe dọa của Angst.
+
+## Điều chỉnh CP008: Zorya / Ring Tower
+- Diana từng là Pharzuph tinh nhuệ, họ thời con gái là Diana Shepherd, giải ngũ ngay trước khi nhậm chức đại đội trưởng; Welt có bố là nhà thám hiểm. Einsatz nhận ra bà từ tranh chân dung (1321428–1322103). Diana–Einsatz lịch sự tôi/anh, tôi/bà; Diana–Welt mẹ/con. Không suy ra cha là nhân vật nào.
+- Cảnh riêng Einsatz–Jadis (1412004–1418987) xác nhận nỗi mất mát em gái フェージュ (Feju, tên EN tạm), theo mạch thoại là em của Einsatz. Giữ tôi/anh/cậu và gọi chức vụ khi phù hợp; nỗi day dứt là động lực gia nhập Secundadei, không áp tiếng lóng vào cảnh này. Tuổi 17–18 chỉ là phỏng đoán ngoại hình Idea trong thoại, không ghi thành tuổi chính thức.
+- Eleos sau khi bị Soma nuốt linh hồn trở thành Umbras; lời nói của thực thể trong thân xác Eleos không dùng giọng lịch sự của Eleos trước đây (1313069–1313915, 1407721–1408453). Cadenza gọi Eleos tôi/cậu, giữ cảm xúc mất mát. Không suy diễn rằng Idea đã cố tình điều khiển Welt; đây là lời cáo buộc của Adonis.
+- Idea và Welt thân thiết hơn; ở cảnh riêng xin lỗi, dùng tớ/cậu (1324109–1324396), với đội trưởng vẫn tôi/đội trưởng. Trong lời tuyên bố bảo vệ Idea trước Einsatz, Welt em/đội trưởng (1417534–1418681).

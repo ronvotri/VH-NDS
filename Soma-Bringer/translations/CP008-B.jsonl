@@ -11,10 +11,10 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1282394,"translation_vi":"V-vậy trận động đất ban nãy là do nó sao――<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1282431,"translation_vi":"Idea không sợ à?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1282453,"translation_vi":"Ừ, chẳng sợ chút nào.","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1282466,"translation_vi":"Tớ cũng đâu có sợ――","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1282466,"translation_vi":"Tôi cũng đâu có sợ gì――","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1282495,"translation_vi":"Vậy thì đi thôi.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1282512,"translation_vi":"Khoan――<wc15>\nĐội trưởng ơi!<ed>","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1282585,"translation_vi":"Nơi cư trú của Gigirion","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1282585,"translation_vi":"Gigirion's Dwelling","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1284520,"translation_vi":"Jadis","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1284531,"translation_vi":"Này.\nNhìn tường và trần nhà xem.<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1284565,"translation_vi":"Cadenza","status":"draft_needs_context"}
@@ -25,6 +25,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1284722,"translation_vi":"đều là di tích cổ đại.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1284751,"translation_vi":"Forte","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1284760,"translation_vi":"Nhắc mới nhớ, đại tá từng nói\nApocrypha ở Grave Fortress","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1284806,"translation_vi":"đại tá từng nói vốn nó được khai quật\nở một di tích cổ đấy.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1284866,"translation_vi":"Millers","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1284875,"translation_vi":"――Thế tức là\nở đây cũng có Apocrypha à?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1284915,"translation_vi":"Ừ.<wc30>\nKhả năng đó rất cao.<ed>","status":"draft_needs_context"}
@@ -37,7 +38,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1285110,"translation_vi":"Năng lượng từ các mạch đất trên khắp thế giới\nđang chảy về nơi này.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1285156,"translation_vi":"Xem ra không chỉ Idea,\ncác ngươi cũng cảm nhận được sự hiện diện của nó.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1285214,"translation_vi":"Nhắc mới nhớ, vùng này trên bản đồ\nđược gọi là rốn của thế giới nhỉ.","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1285282,"translation_vi":"Năng lượng―― <wc15>ý ngươi là Soma sao?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1285282,"translation_vi":"Năng lượng―― <wc15>tức là Soma sao?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1285325,"translation_vi":"Cũng có thể gọi như vậy.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1285338,"translation_vi":"Vậy sức mạnh của Sunstone\nquả nhiên là Soma sao?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1285386,"translation_vi":"Phải cẩn thận mới được.\nCó vẻ ở đây cũng nhiều Visitor lắm.<ed>","status":"draft_needs_context"}
@@ -50,7 +51,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1286898,"translation_vi":"Jadis","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1286909,"translation_vi":"Một mỏ quặng năng lượng à.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1286928,"translation_vi":"Ở đây có nhiều đến thế,\nvậy mà trong làng chỉ có một viên,","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1286978,"translation_vi":"có lẽ chuyện vào núi rồi không trở về được\nlà sự thật nhỉ.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1286978,"translation_vi":"có lẽ chuyện đã vào núi thì không trở về được\nlà sự thật nhỉ.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1287030,"translation_vi":"Einsatz","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1287043,"translation_vi":"Tức là――","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1287054,"translation_vi":"Trong suốt lịch sử ngôi làng ấy,\nchỉ có duy nhất một lần lấy đá thành công từ rất lâu rồi.","status":"draft_needs_context"}
@@ -129,7 +130,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1297805,"translation_vi":"Nhìn kìa! \nLuồng sáng đang tấn công người khổng lồ!! <ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1299520,"translation_vi":"Viola","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1299529,"translation_vi":"(Tên của thực thể ấy là Chernobog――)","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1299560,"translation_vi":"(<c3>Cremona</c> đã dùng sức mạnh phong ấn hắn,\n　Gigirion cuối cùng còn sót lại.)","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1299560,"translation_vi":"(Hắn bị sức mạnh của <c3>Cremona</c> phong ấn,\n　là Gigirion cuối cùng.)","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1299622,"translation_vi":"(Thu thập năng lượng Soma không ngừng,\n　rồi truyền vào Enjambre――)","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1299690,"translation_vi":"(Đó chính là nhiệm vụ của hắn.)","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1299721,"translation_vi":"(Và lúc này, người đang vận hành Enjambre\n　chính là Adonis――)","status":"draft_needs_context"}
@@ -185,7 +186,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1309343,"translation_vi":"Hỏi để làm gì nào, cô bé?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1309375,"translation_vi":"Muốn đi cùng bọn ta và thay Adonis làm nhiệm vụ à?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1309414,"translation_vi":"Ambicon","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1309427,"translation_vi":"Ngươi nói nhiều quá đấy, Adonis.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1309427,"translation_vi":"Cậu nói nhiều quá đấy, Adonis.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1309460,"translation_vi":"Các người――","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1309473,"translation_vi":"Ôi, đùa chút thôi mà.\nĐừng có làm mặt đáng sợ thế.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1309513,"translation_vi":"Người đảm nhận vai trò vật chứa[よりしろ] của Arethia\nchính là tôi.","status":"draft_needs_context"}

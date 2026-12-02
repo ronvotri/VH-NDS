@@ -30,7 +30,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1337453,"translation_vi":"Cảm ơn các vị rất nhiều!!","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1337478,"translation_vi":"<c3>Crimson Dragon Egg</c>,\nhay chỉ cần <c3>Burning Egg Fragment</c> cũng được!","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1337544,"translation_vi":"Tìm được rồi thì\nmang về đây giúp tôi nhé!<ed>","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1337592,"translation_vi":"C-cái này!\nMảnh trứng rực lửa này――\nđúng là của con rồng đỏ thẫm――<wc5> Á, nóng quá!","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1337592,"translation_vi":"C-cái này!\nMảnh trứng đang cháy này――\nĐúng là của con rồng đỏ thẫm――<wc5> Á, nóng quá!","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1337673,"translation_vi":"T-tuyệt vời!\nThế là có bằng chứng rồi!","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1337711,"translation_vi":"Để đáp lễ,\ntôi tặng các vị chiếc vòng cổ\nmới khai quật được ở một nơi nọ―― Ơ kìa.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1337807,"translation_vi":"<c4>Túi đồ</c> hình như đầy rồi.\nPhiền các vị dọn bớt đồ\nrồi quay lại gặp tôi nhé.<ed>","status":"draft_needs_context"}
@@ -196,5 +196,5 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1407553,"translation_vi":"Ta vẫn biết rồi cũng sẽ có ngày này.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1407588,"translation_vi":"Ta không thể\nẩn mình ở đây mãi được.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1407650,"translation_vi":"Thưa Master!","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1407662,"translation_vi":"Không cần lo.<wc30>\n――Quả nhiên, không phải Adonis.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1407662,"translation_vi":"Không cần lo.<wc30>\n――Quả nhiên, chẳng phải Adonis đây sao.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1407712,"translation_vi":"Eleos","status":"draft_needs_context"}

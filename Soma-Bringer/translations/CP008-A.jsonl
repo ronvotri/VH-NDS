@@ -14,7 +14,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1263737,"translation_vi":"Ngày xưa từng lên núi―― <wc15>vậy là\ncậu cũng phạm điều cấm thật à? <ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1263797,"translation_vi":"Ừ-ừ―― <wc30>\nChắc cũng có thể nói thế―― <wc15>nhỉ?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1263860,"translation_vi":"Jadis","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1263871,"translation_vi":"Cũng có thể―― <wc15>nhỉ? <wc15>Cậu hay thật!\nBảo sao dân làng lạnh nhạt với bọn tôi.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1263871,"translation_vi":"Cũng có thể―― <wc15>nhỉ? <wc15>Thì ra là thế.\nBảo sao dân làng lạnh nhạt với bọn tôi.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1263943,"translation_vi":"Einsatz","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1263956,"translation_vi":"Hừm.\nHóa ra hồi nhỏ cậu nghịch ngợm ra phết.<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1263998,"translation_vi":"Cadenza","status":"draft_needs_context"}
@@ -86,7 +86,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1270492,"translation_vi":"Trông con khỏe mạnh quá!","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1270506,"translation_vi":"Cuộc sống ở bên đó thế nào?\nKhông nản chí đấy chứ?<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1270553,"translation_vi":"Con làm gì có nản chí――","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1270574,"translation_vi":"Bà là mẹ của Welt sao?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1270574,"translation_vi":"Bà là mẹ của Welt phải không?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1270604,"translation_vi":"Xin chào.\nAnh chính là vị đội trưởng tài ba ấy nhỉ?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1270647,"translation_vi":"Tôi đã nghe Welt kể qua thư rồi.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1270682,"translation_vi":"Thật vinh hạnh.<wc30>\n――<wc30>Chẳng lẽ bà là――?","status":"draft_needs_context"}
@@ -142,7 +142,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1275685,"translation_vi":"Vấn đề gì ạ?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1275707,"translation_vi":"Sức mạnh tích tụ trong chiếc gương","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1275734,"translation_vi":"đã bị thằng bé Nanon dùng hết\nđể giải kết giới ở hang động rồi.","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1275788,"translation_vi":"Muốn tích tụ lại sức mạnh, phải ngâm vào <c5>Gigil Spring</c>\nchiếc Snowflake Mirror ấy.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1275788,"translation_vi":"Muốn tích tụ lại sức mạnh, phải đến <c5>Gigil Spring</c>\nngâm Snowflake Mirror vào nước suối.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1275862,"translation_vi":"Vậy Gigil Spring nằm ở đâu ạ?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1275902,"translation_vi":"Ở sâu trong hang động\nphía tây nam Ragra Megalith Bridge.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1275944,"translation_vi":"Hang ấy là <c5>lãnh địa Marcato</c>,\ncũng là sào huyệt của chúng.<ed>","status":"draft_needs_context"}
