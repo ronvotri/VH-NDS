@@ -1,0 +1,88 @@
+{
+  "source_sha256": "7921aec2a8c4b2851a81ce1defb0826c4870cd181441550c0f38621392b5826b",
+  "prior_overlay_sha256": "4bdd424a0c47dbba463609119a71fc88015114cc5782990e9524bf5a91c4c42d",
+  "new": 1015,
+  "distinct_new_source": 822,
+  "source_segments_examined": 1532,
+  "retained_not_translated": 516,
+  "deferred": 1,
+  "old_revised": 0,
+  "total_draft_translated": 4446,
+  "total_segments": 31208,
+  "by_resource": {
+    "fm01_00_00.msd": {
+      "source_segments": 338,
+      "new": 210,
+      "retained": 127,
+      "deferred": 1
+    },
+    "fm01_01_00.msd": {
+      "source_segments": 185,
+      "new": 125,
+      "retained": 60,
+      "deferred": 0
+    },
+    "fm01_04_00.msd": {
+      "source_segments": 87,
+      "new": 66,
+      "retained": 21,
+      "deferred": 0
+    },
+    "fm01_05_00.msd": {
+      "source_segments": 341,
+      "new": 221,
+      "retained": 120,
+      "deferred": 0
+    },
+    "fm01_06_00.msd": {
+      "source_segments": 249,
+      "new": 155,
+      "retained": 94,
+      "deferred": 0
+    },
+    "fm01_11_00.msd": {
+      "source_segments": 21,
+      "new": 15,
+      "retained": 6,
+      "deferred": 0
+    },
+    "fm01_13_00.msd": {
+      "source_segments": 112,
+      "new": 80,
+      "retained": 32,
+      "deferred": 0
+    },
+    "fm01_14_00.msd": {
+      "source_segments": 199,
+      "new": 143,
+      "retained": 56,
+      "deferred": 0
+    }
+  },
+  "checks": [
+    "exact source and prior hashes",
+    "compound ID uniqueness",
+    "no overlap with CP001-003",
+    "source and metadata unchanged",
+    "NFC",
+    "selected token sequence, digits, line breaks, arrows, parentheses, trailing spaces",
+    "prior overlay preserved byte-equivalent rows"
+  ],
+  "runtime_tested": false,
+  "context_limits": [
+    "scene-level and adjacent-record text review only; branch triggers, room state and font width not confirmed",
+    "Meenya and Anwar gender-specific lines follow source; shared scenes neutral",
+    "pronoun reference in Nanai confession remains source-relative",
+    "CP002 1922 map/gimmick rows still awaiting review",
+    "10 Japanese CP003 rows and 1 Japanese CP004 test message remain deferred"
+  ],
+  "sha256": {
+    "CP004_combined_overlay.jsonl": "ec97994b76c27dbf31ac00e01733ac4c2826b0143feccc6d3dbd25969af0717d",
+    "CP004_deferred.jsonl": "f30405cf3ab311f72c90e8ed96929f6c7d3bbb27c892938aa68d7a7a19e30b28",
+    "CP004_new.jsonl": "a40d390e557634296c4e26719174cd704d712ac397553b87178864b23a92c5b7",
+    "CP004_patch.jsonl": "de96de0ee19f96d7af17e2f135025d85c3c5afc5d4ab5ba08c00184a388c0612",
+    "CP004_retained.jsonl": "b42791fb8bb640aaf0827522b3643b50de332e89227a4cc298e59c1cca9f065b",
+    "CP004_review_ledger.jsonl": "517fa4ecb14668ebb3451bf93be3ede6dd81251c7904251247366b79518a4044",
+    "CP004_patch.jsonl.xz.b64": "1e8b8bf5cbb463dc2e02141098b64a20710489c8d3599ee17dbba6463ed117db"
+  }
+}
