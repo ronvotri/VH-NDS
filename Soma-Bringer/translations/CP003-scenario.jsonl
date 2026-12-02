@@ -1,0 +1,416 @@
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":557164,"translation_vi":"Arco","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":557171,"translation_vi":"Dạo này lính Audital đến đây đấy.\nCứ lén lút lục lọi khắp thành phố, thấy ghét.\nMong họ biến đi cho rồi.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":557308,"translation_vi":"Grassl","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":557319,"translation_vi":"Hừ hừ!\nSức mạnh quân sự của thành phố này cũng chẳng ra gì.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":557404,"translation_vi":"Hoyer","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":557413,"translation_vi":"Tôi không chấp nhận chuyện chỉ riêng Secundadei\nđộc quyền công nghệ điều khiển Soma.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":557580,"translation_vi":"Divisi","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":557591,"translation_vi":"Bọn tôi đang tu sửa nền móng cổ ở đây.\nMuốn đến <c5>ngôi đền</c> thì cứ đi tiếp\nrồi leo cầu thang phía trước nhé.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":557692,"translation_vi":"Hả?\nNếu tìm <c3>Groma</c> thì giờ anh ấy không có ở đây đâu.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":557734,"translation_vi":"<c5>Palma Cave</c> ấy, hình như anh ấy bảo sẽ đến đó\ntìm đá để tu sửa.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":557798,"translation_vi":"Đá lấy từ dưới lòng đất quanh đây\nchất lượng cực tốt đấy.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":557900,"translation_vi":"Unison","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":557909,"translation_vi":"Hôm trước có trận động đất to lắm,\nđất trên đồng bằng nứt toác cả ra.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":557979,"translation_vi":"Nghĩ lại thì Visitor cũng bắt đầu xuất hiện nhiều\ntừ lúc đó nhỉ. Ghê thật.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":558092,"translation_vi":"Rosin","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":558099,"translation_vi":"Chào mừng!\nĐồ gì không cần cứ đem tới đây, tôi thu mua hết.\nCứ thoải mái nhặt về nhé.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":558220,"translation_vi":"Varnish","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":558225,"translation_vi":"Chào mừng quý khách!\nSoma Gate và bình tăng tốc độ di chuyển\ntiện lắm cho việc đi lại đấy.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":561660,"translation_vi":"Thông tin","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":561679,"translation_vi":"Đã mở khóa chức năng trong menu chơi đơn\n[Đội hình]!\nHãy nói chuyện với Myrtle để sử dụng.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":561868,"translation_vi":"Linh mục","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":561873,"translation_vi":"<c5>Di tích</c> nằm ở phía bắc Amati.\nĐi xuyên qua <c5>Gabon Cavern</c> là tới.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":561957,"translation_vi":"Hy vọng những dân quân bị mắc kẹt\ntrong di tích vẫn bình an.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":562019,"translation_vi":"Xin hãy tiếp tục\nđiều tra bảo vật đã biến mất.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":562069,"translation_vi":"Xin chân thành cảm ơn.\nNhững việc còn lại, người dân thành phố sẽ lo liệu.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":562188,"translation_vi":"Holton","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":562197,"translation_vi":"Cáp treo đang được kiểm tra định kỳ đấy.\nHỏng thì bọn tôi cũng khổ,\nnên mới đặc biệt giúp kiểm tra cho họ.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":562286,"translation_vi":"Cáp treo được kiểm tra xong rồi đấy.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":562396,"translation_vi":"Core","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":562403,"translation_vi":"Dùng thang nâng này\nlà có thể xuống <c5>Downtown</c>,","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":562459,"translation_vi":"nhưng giờ đang kiểm tra định kỳ.\nXin lỗi, tạm thời chưa dùng được.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":562525,"translation_vi":"Có vẻ thang nâng cũng được kiểm tra xong rồi.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":562604,"translation_vi":"Flageolet","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":562619,"translation_vi":"<c5>Rinel Temple</c> này\nđược xây dựng bằng cách cải tạo\ndi tích bên trong ngọn đồi đấy.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":562748,"translation_vi":"Gut","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":562755,"translation_vi":"Vị linh mục của đền này\nđược giáo quốc cử đến,\nđã sống ở đây lâu lắm rồi.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":562846,"translation_vi":"Giáo đình giữ trung lập về chính trị,\nnhưng mọi người đều tin cậy linh mục,\nnên ông ấy gần như là thị trưởng vậy.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":563004,"translation_vi":"Tine","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":563011,"translation_vi":"Gia đình tôi sống ở thành phố này\ntừ rất lâu trước khi Audital\nđến Barnea.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":563098,"translation_vi":"Nên dù tôi là người Naval,\ntôi chẳng liên quan gì đến Audital đâu.\nChuyện này phải nói cho rõ mới được――<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":563420,"translation_vi":"Leste","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":563427,"translation_vi":"À, bạn đấy à.\nThật ra tôi đang có chuyện khó xử――","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":563551,"translation_vi":"nhưng khi kiểm tra xem bên trong có bất thường không,\ntôi bất ngờ bị quái vật tấn công.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":563617,"translation_vi":"Lúc đó, tôi đánh rơi\n<c3>tấm ảnh quý</c> mà bố tặng cho mình.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":563689,"translation_vi":"Một mình tôi không đủ sức quay lại lấy――\nXin đấy, bạn lấy giúp tôi được không?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":563750,"translation_vi":"Nhận nhiệm vụ?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":563773,"translation_vi":"Có\nKhông","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":563785,"translation_vi":"Nhờ bạn cả đấy.\nGabon Cavern nằm\n<c5>về phía bắc Rota Plains</c> nhé.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":563870,"translation_vi":"Ôi trời!\nAda yêu dấu của tôi!!\nCứ tưởng chẳng còn được gặp em nữa chứ.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":563929,"translation_vi":"Cảm ơn bạn thật nhiều.\nTôi tặng bạn chiếc vòng cổ này làm quà nhé.\n――Ơ, <c4>Túi đồ</c> đầy rồi à?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":564022,"translation_vi":"Dọn túi xong thì lại nói chuyện với tôi nhé.\nTôi sẽ chờ ở đây.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":564092,"translation_vi":"Cảm ơn bạn thật nhiều.\nTôi tặng bạn chiếc vòng cổ này làm quà nhé.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":564152,"translation_vi":"Chuyện tấm ảnh này\nđừng để thợ đá ở Downtown biết nhé.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":564269,"translation_vi":"Đến trạm cáp treo?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":564302,"translation_vi":"Có\nKhông","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":564365,"translation_vi":"Đến Downtown?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":564392,"translation_vi":"Có\nKhông","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":566272,"translation_vi":"Silky","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":566281,"translation_vi":"Nhìn kìa, hôm nay\nvòng sáng trên bầu trời đẹp quá.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":566368,"translation_vi":"Surupon","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":566377,"translation_vi":"Kéc, kéc.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":566704,"translation_vi":"Fidel","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":566715,"translation_vi":"Xin hãy nghe em nói!\nMẹ em đang bị bệnh.\nNhưng bác sĩ cũng bó tay rồi――","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":566800,"translation_vi":"Em nghe được từ một nguồn tin rằng\ncó thứ nước gọi là <c3>Porul Water</c>\nchữa được bách bệnh.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":566883,"translation_vi":"Nghe nói dòng suối có thứ nước ấy\nrất hiếm khi phát sáng,\nchỉ vào những ngày có gió nhẹ như hôm nay.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":566964,"translation_vi":"Em từng đứng trên cây cổ thụ này và thấy một lần――\nkìa, ở <c5>khu vực di tích đằng kia</c>,\ncó thứ gì đó phát sáng!","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":567060,"translation_vi":"Nhưng nghe nói di tích dưới lòng đất ấy\ngiờ đã trở thành\nhang ổ của lũ quái vật rồi――","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":567135,"translation_vi":"Anh chị mạnh lắm, đúng không ạ?\nEm nhìn là biết ngay!","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":567179,"translation_vi":"Em xin đấy!\nCó thể thay em\nlấy <c3>nước suối</c> về được không?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":567249,"translation_vi":"Nhận nhiệm vụ?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":567272,"translation_vi":"Có\nKhông","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":567284,"translation_vi":"Cảm ơn nhiều lắm!!","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":567299,"translation_vi":"Nơi ánh sáng chỉ vị trí dòng suối\nlà một chỗ bình thường không thể tới được.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":567357,"translation_vi":"Chắc phải đi từ <c5>bên trong di tích dưới lòng đất</c>\nmới tới được――<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":567413,"translation_vi":"Đây là Porul Water!\nCảm ơn thật nhiều!!","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":567455,"translation_vi":"Em muốn hậu tạ lắm, nhưng――\nKhổ rồi, em chẳng có gì cả――","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":567507,"translation_vi":"À, em chia một ít nước này nhé.\n――Ơ, <c4>Túi đồ</c> đầy rồi ạ.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":567583,"translation_vi":"Dọn túi xong\nthì quay lại gặp em được không ạ?<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":567635,"translation_vi":"À, em chia một ít nước này nhé.\nXin hãy nhận lấy.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":567689,"translation_vi":"Mẹ em đã khỏe hẳn rồi ạ.\nEm thật sự cảm ơn rất nhiều!<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":570836,"translation_vi":"Ada","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":570917,"translation_vi":"Downtown chẳng có tiền đâu――\nNăng lượng Soma dùng ở đây\nlà phần dư được chuyển từ khu phố xuống đấy.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":571076,"translation_vi":"Tony","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":571083,"translation_vi":"Ở đây cấm người ngoài vào nhé?<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":571116,"translation_vi":"Thông tin ở đây phải giữ bí mật với người khác,\nhứa một tiếng đi nhé.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":571220,"translation_vi":"Groma","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":571227,"translation_vi":"Có vẻ bạn đã gặp bọn trộm rồi nhỉ.\nBản chất họ không xấu,\nnhưng cứ phá di tích khắp nơi thì đau đầu thật.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":571318,"translation_vi":"Giá mà Downtown khá giả hơn một chút,\ncó lẽ vài người trong số họ\nđã không phải làm cái nghề ấy――<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":571460,"translation_vi":"Nicola","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":571469,"translation_vi":"Giá mà Downtown cũng được lắp\nSoma Cage thì\nviệc khai khoáng sẽ thuận lợi biết bao.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":571588,"translation_vi":"Pitz","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":571595,"translation_vi":"Sau này lớn lên,\nem cũng sẽ tới thành phố\ngiống chị Millers.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":571664,"translation_vi":"Rồi thì――\nem sẽ được sống tốt hơn bây giờ, đúng không?<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":572148,"translation_vi":"Chim-B","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":572157,"translation_vi":"Tôi thuộc tộc Chimpani.\nTrong khu phố của thành phố này\nlính Audital đang lảng vảng khắp nơi.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":572241,"translation_vi":"Bạn muốn nghe gợi ý nào?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":572266,"translation_vi":"Khi thiếu tiền\nRage\nVisitor\nThanh HP\nHóa đá và đóng băng\nNhiệm vụ\nHủy","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":572333,"translation_vi":"Khi HP giảm, địch đôi khi sẽ nổi <c4>Rage</c>.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":572380,"translation_vi":"Địch đang <c4>Rage</c> sẽ chuyển sang màu đỏ,\ntăng Công, tốc độ đánh và di chuyển,\nđồng thời không còn bị Break.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":572479,"translation_vi":"Trong thời gian này, kháng của địch giảm,\nnên cũng có thể chấp nhận chịu sát thương,\ndồn đòn hạ chúng thật nhanh.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":572564,"translation_vi":"Cho đến khi <c4>Rage</c> của địch kết thúc,\ntạm thời rút lui cũng là một chiến thuật.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":572633,"translation_vi":"Địch bị <c4>Visitor</c> ký sinh và điều khiển\nsẽ được cường hóa năng lực,\nnên khó đối phó hơn bình thường.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":572738,"translation_vi":"Không thể gây sát thương lên <c4>Visitor</c>\nkhi chúng đang ký sinh,","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":572796,"translation_vi":"vậy nên hãy chờ lúc chúng rời vật chủ,\nhoặc tiêu diệt hết những mục tiêu\nmà chúng có thể ký sinh.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":572869,"translation_vi":"Nhìn <c4>thanh HP</c>, bạn có thể biết Rank của địch,\nchúng có bị Visitor ký sinh hay không,\nvà nhiều thông tin khác.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":572976,"translation_vi":"Ngay cả cùng một loại địch,\nsức mạnh cũng khác hẳn tùy Rank.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":573024,"translation_vi":"Hãy xem <c4>thanh HP</c> của địch trước khi đánh,\nvà phối hợp cùng đồng đội\nđối phó những kẻ địch mạnh.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":573115,"translation_vi":"Khi bị <c4>hóa đá hoặc đóng băng</c>,\nbạn sẽ không thể thực hiện bất kỳ hành động nào.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":573179,"translation_vi":"Nhưng nguy hiểm hơn cả\nlà cơ thể có thể bị đánh vỡ khi trúng đòn.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":573241,"translation_vi":"Nếu bị đánh vỡ,\nbạn sẽ chết ngay bất kể còn bao nhiêu HP,","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":573293,"translation_vi":"vậy nên để đảm bảo an toàn,\nhãy tăng kháng nước và đất nhé.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":573351,"translation_vi":"Khi có món đồ rất muốn mua\nmà không đủ <c4>tiền</c>,","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":573417,"translation_vi":"cách kiếm tiền nhanh và đơn giản nhất\nlà bán đồ không cần dùng.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":573465,"translation_vi":"Tuy nhiên, bán rồi\nthì không thể mua lại được,","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":573513,"translation_vi":"nên nhớ kiểm tra kỹ trước khi bán nhé.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":573550,"translation_vi":"Người dân trong thành phố có đủ loại phiền muộn.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":573589,"translation_vi":"Bạn có thể nhận yêu cầu từ những người có dấu <c3>?</c>\ntrên đầu,\nhãy thử nói chuyện với họ.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":573674,"translation_vi":"Hoàn thành việc được nhờ rồi,\nđừng quên quay lại gặp người giao nhiệm vụ\nđể nhận thưởng nhé.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":573763,"translation_vi":"Có thể xem yêu cầu trong Nhật ký nhiệm vụ.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":574004,"translation_vi":"Purfling","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":574017,"translation_vi":"Đang làm thì máy móc hỏng mất.\nNếu đến <c5>Palma Cave</c>,\ncó thể nhặt được <c3>linh kiện</c> bỏ đi ở đó――","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":574126,"translation_vi":"Nhưng dạo gần đây,\nnghe đồn khu vực ấy\nxuất hiện cả đống Visitor.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":574187,"translation_vi":"Tôi chẳng muốn tới chỗ ghê rợn như thế đâu.\nHaizz, giá có ai\nđi lấy giúp mình nhỉ――","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":574273,"translation_vi":"Nhận nhiệm vụ?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":574296,"translation_vi":"Có\nKhông","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":574308,"translation_vi":"Bạn làm giúp thật à!\nMay quá, cứu tôi rồi.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":574348,"translation_vi":"Có thể nhặt <c3>Machine Repair Parts</c>\nở <c5>Palma Cave</c> nhé.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":574410,"translation_vi":"Ồ, quý hóa quá.\nTôi nhận được rồi.\nĐây, phần thưởng của bạn.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":574479,"translation_vi":"――Ơ, Túi đồ đầy rồi kìa.\nDọn xong thì quay lại gặp tôi nhé.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":574553,"translation_vi":"Tuy là đồ cũ dùng lâu rồi,\nnhưng đem bán chắc cũng được ít tiền đấy.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":574613,"translation_vi":"Cảm ơn nhé.\nNhờ bạn mà tôi làm việc tiếp được rồi.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":574709,"translation_vi":"Đến Rinel Temple?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":574734,"translation_vi":"Có\nKhông","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":575985,"translation_vi":"Bạn muốn đi đâu?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":576006,"translation_vi":"Đài chỉ huy\nHành lang trung tâm\nHủy","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":578780,"translation_vi":"Welt","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":578789,"translation_vi":"(Phải đến <c5>Rinel Temple ở Amati</c>\n　thôi.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":578843,"translation_vi":"Idea","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":578850,"translation_vi":"(Mình phải đến <c5>Rinel Temple ở Amati</c>\n　mới được.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":578906,"translation_vi":"Millers","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":578915,"translation_vi":"(Phải đến <c5>Rinel Temple ở Amati</c>\n　nhỉ.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":578971,"translation_vi":"Cadenza","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":578982,"translation_vi":"Jadis","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":578993,"translation_vi":"(Phải tới <c5>Rinel Temple ở Amati</c>\n　thôi.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":579049,"translation_vi":"Einsatz","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":579062,"translation_vi":"Forte","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":579071,"translation_vi":"Granada","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":579082,"translation_vi":"(Đường này không dẫn tới <c5>di tích</c>.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":579121,"translation_vi":"(Có vẻ <c5>di tích</c> không ở hướng này nhỉ.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":579162,"translation_vi":"(Không phải đường đến <c5>di tích</c> rồi.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":579201,"translation_vi":"(<c5>Di tích</c> không nằm ở hướng này.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":579240,"translation_vi":"(Quay về <c5>Amati</c> gặp <c3>linh mục</c></c>\n　một lần đã.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":579308,"translation_vi":"(Mình nên quay về <c5>Amati</c> gặp <c3>linh mục</c></c>\n　trước đã.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":579382,"translation_vi":"(Về <c5>Amati</c> gặp <c3>linh mục</c></c>\n　một chuyến thôi nhỉ.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":579452,"translation_vi":"(Quay về <c5>Amati</c> gặp <c3>linh mục</c></c>\n　trước vậy.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":579520,"translation_vi":"(Đến <c5>Downtown của Amati</c>\n　tìm <c3>người thông thạo khu vực</c> thôi.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":579596,"translation_vi":"(Đến <c5>Downtown của Amati</c>\n　tìm <c3>người thông thạo khu vực</c> thôi.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":579678,"translation_vi":"(Tới <c5>Downtown của Amati</c>\n　gặp <c3>người thông thạo khu vực</c> nào.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":579762,"translation_vi":"(Đến <c5>Downtown của Amati</c>\n　tìm <c3>người rành khu này</c> thôi.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":579840,"translation_vi":"(Đến <c5>Downtown của Amati</c>\n　tìm <c3>người thông thạo khu vực</c> vậy.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":581968,"translation_vi":"Người đàn ông hoảng hốt","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":581983,"translation_vi":"P-ph-phía trước có\n<c3>Vi-Vi-Vi-Visitor</c> kìa!!<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":582041,"translation_vi":"Groma","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":582048,"translation_vi":"Từ đây đi về phía đông một đoạn\nsẽ đến <c5>Palma River</c>.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":582106,"translation_vi":"Đi tiếp sẽ thấy <c5>trại của\nbọn trộm</c> đấy.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":582304,"translation_vi":"Welt","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":582313,"translation_vi":"(Người ở đó là <c3>anh Groma</c> chăng?)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":582358,"translation_vi":"Idea","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":582365,"translation_vi":"(Không biết người ở đó có phải <c3>Groma</c> không nhỉ?)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":582412,"translation_vi":"Millers","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":582421,"translation_vi":"(Người ở đó là <c3>Groma</c> à?)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":582462,"translation_vi":"Cadenza","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":582473,"translation_vi":"Jadis","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":582484,"translation_vi":"(Người kia là <c3>Groma</c> sao?)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":582523,"translation_vi":"Einsatz","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":582536,"translation_vi":"Forte","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":582545,"translation_vi":"Granada","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":586228,"translation_vi":"Talon","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":586235,"translation_vi":"Nếu ở <c5>phía trước</c>, các người dọn sạch\nđám <c3>Thunderbird</c> đang xuất hiện hàng loạt,","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":586313,"translation_vi":"tôi sẽ cho các người biết\nthông tin mình đang cần.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":586361,"translation_vi":"Quả nhiên là Pharzuph.\nKhá đấy chứ.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":586399,"translation_vi":"Ở lối vào hang đá vôi thuộc <c5>Downtown</c>\ncó đồng bọn tôi tên <c3>Tony</c>,\nđưa thư giới thiệu cho hắn nhé.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":586502,"translation_vi":"Quả nhiên là Pharzuph.\nKhá đấy chứ.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":586596,"translation_vi":"Tora","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":586601,"translation_vi":"Bọn bây là ai?\nĐây là địa bàn của tụi tao!<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":586649,"translation_vi":"Đồng bọn tao đi làm việc hết rồi.\nBọn bây cũng đừng có\ncản trở công việc của tụi tao đấy!<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":587172,"translation_vi":"Chim-E","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":587181,"translation_vi":"Tôi thuộc tộc Chimpani.\nLàm nghề trộm cướp cũng vất vả hơn tưởng tượng đấy.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":587232,"translation_vi":"Bạn muốn nghe gợi ý nào?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":587257,"translation_vi":"Bia mộ\nKhi thoát game\nHòm có sẵn và hòm rơi\nMagic Item\nMàu hòm báu vật\nEXP\nHủy","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":587486,"translation_vi":"Tách ra chiến đấu với đồng đội\ncũng làm phân tán lực lượng,\nkhông phải kế hay cho lắm.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":587571,"translation_vi":"Hãy luôn chú ý kiểm tra\nđồng đội đang ở đâu nhé.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":587631,"translation_vi":"<c4>Hòm báu vật</c> có 3 loại <c4>【gỗ, bạc, vàng】</c>,\nnhìn màu <c4>hòm báu vật</c>\nlà biết Rank trang bị bên trong.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":587753,"translation_vi":"Riêng <c4>hòm báu vật</c> do địch đánh rơi,\nnếu bên trong chỉ có vật phẩm thì\nsẽ thành <c4>túi đồ rơi</c>.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":587848,"translation_vi":"<c4>Hòm báu vật</c> đặt sẵn trên bản đồ chỉ có một,\nnên ai nhanh tay thì được.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":587919,"translation_vi":"Còn <c4>hòm báu vật</c> do địch đánh rơi\nthì mỗi người đều nhận được một hòm,\nkhông cần cuống lên đâu.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":587997,"translation_vi":"Ngoài ra, nếu còn 20 <c4>hòm báu vật</c>\ndo địch đánh rơi trên bản đồ,\nmà địch lại đánh rơi thêm <c4>hòm báu vật</c>,","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":588086,"translation_vi":"thì các <c4>hòm báu vật</c> sẽ biến mất từ hòm cũ nhất,\nhãy chú ý nhé.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":588144,"translation_vi":"Trang bị có nhiều hiệu ứng thưởng\n(Item Ability)","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":588190,"translation_vi":"được gọi là\n<c4>Magic Item</c>.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":588242,"translation_vi":"Loại hiệu ứng thưởng được quyết định khi nhận đồ,\nnên cùng một trang bị cũng có thể có hiệu ứng khác nhau.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":588322,"translation_vi":"Khi bị địch hạ, bạn mất EXP,\nnhưng nếu thu hồi <c4>bia mộ</c> để lại,","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":588389,"translation_vi":"bạn có thể lấy lại\nmột phần EXP đã mất.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":588434,"translation_vi":"Ngoài ra, nếu <c4>bia mộ</c> cũ vẫn còn\nmà bạn lại bị hạ lần nữa,","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":588486,"translation_vi":"<c4>Bia mộ</c> trước đó sẽ biến mất,\nnên hãy cẩn thận.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":588546,"translation_vi":"Khi thoát game\nhoặc chuyển sang Act khác,","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":588589,"translation_vi":"<c4>【Hòm rơi, bia mộ, Soma Gate】</c>\nsẽ biến mất,","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":588645,"translation_vi":"còn <c4>【địch, hòm đặt sẵn, miếu cổ】</c>\nsẽ được bố trí lại.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":588699,"translation_vi":"Tất cả kẻ địch sẽ hồi sinh\nvới HP đầy đủ.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":588741,"translation_vi":"Để khỏi phải cày lại cùng một đoạn đường,","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":588780,"translation_vi":"đừng quên\nkích hoạt Gate nhé.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":588948,"translation_vi":"Sekobai","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":588957,"translation_vi":"Chỗ này mà cũng có khách à?\nNày, cái bình xinh đẹp này thì sao?\nTôi bán giá hữu nghị luôn!","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":589040,"translation_vi":"――Ơ, gì đây.\nHóa ra không phải khách à.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":589080,"translation_vi":"Đồng bọn tôi toàn những người gia cảnh nghèo khó\nhoặc gặp đủ loại chuyện nên mới tụ tập ở đây.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":589156,"translation_vi":"Còn tôi ấy mà, đơn giản là\nlười làm ăn đàng hoàng thôi.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":589222,"translation_vi":"Bọn tôi phá di tích, thợ đá tu sửa.\nThợ đá nhận tiền sửa chữa từ linh mục――\ntức là từ giáo đình.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":589306,"translation_vi":"He he―― thấy sao?\nDowntown của Amati\nnhờ bọn tôi với thợ đá mà làm ăn ổn cả, đúng không?<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":589540,"translation_vi":"Welt","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":589549,"translation_vi":"(Phải tìm <c3>bọn trộm</c> thôi.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":589584,"translation_vi":"Idea","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":589591,"translation_vi":"(Mình phải tìm <c3>bọn trộm</c> mới được.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":589628,"translation_vi":"Millers","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":589637,"translation_vi":"(Phải đi tìm <c3>bọn trộm</c> nhỉ.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":589674,"translation_vi":"Cadenza","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":589685,"translation_vi":"Jadis","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":589696,"translation_vi":"(Đi tìm <c3>bọn trộm</c> thôi.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":589733,"translation_vi":"Einsatz","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":589746,"translation_vi":"Forte","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":589755,"translation_vi":"Granada","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":591480,"translation_vi":"Đã hạ toàn bộ!","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":592097,"translation_vi":"Hạ Giant Imp!!","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":592160,"translation_vi":"Saltando","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":592171,"translation_vi":"Hạ con <c3>Giant Imp</c> đằng kia\ngiúp tôi với――<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":592272,"translation_vi":"Hieronymus","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":592285,"translation_vi":"Ư――<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":592336,"translation_vi":"Girolamo","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":592347,"translation_vi":"Tôi muốn―― về nhà――――<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":592416,"translation_vi":"Gasparo","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":592427,"translation_vi":"L-lối vào――\nBên trong di tích\nvẫn còn đồng đội của chúng tôi――<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":596228,"translation_vi":"Đã hạ toàn bộ!","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":596737,"translation_vi":"Hạ Visitor!!","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":597040,"translation_vi":"Welt","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":597049,"translation_vi":"(Hạ <c3>Visitor</c> đằng kia thôi!)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":597092,"translation_vi":"Idea","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":597099,"translation_vi":"(Mình sẽ hạ <c3>Visitor</c> đằng kia!)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":597144,"translation_vi":"Millers","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":597153,"translation_vi":"(Xử <c3>Visitor</c> đằng kia nào!)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":597196,"translation_vi":"Cadenza","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":597207,"translation_vi":"Jadis","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":597218,"translation_vi":"Einsatz","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":597231,"translation_vi":"Forte","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":597240,"translation_vi":"Granada","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":597251,"translation_vi":"(Quay lại chỗ <c3>người ban nãy</c> thôi.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":597294,"translation_vi":"(Mình nên quay lại chỗ <c3>người ban nãy</c>.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":597343,"translation_vi":"(Quay lại chỗ <c3>người ban nãy</c> nhỉ.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":597388,"translation_vi":"(Quay lại chỗ <c3>tên ban nãy</c> vậy.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":597433,"translation_vi":"(Quay lại chỗ <c3>người đàn ông lúc nãy</c> vậy.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":597476,"translation_vi":"(Quay lại chỗ <c3>người đàn ông lúc nãy</c> thôi.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":600824,"translation_vi":"Đã hạ toàn bộ!","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":601205,"translation_vi":"Hạ đám Thunderbird!!","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":606276,"translation_vi":"Thông tin","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":606295,"translation_vi":"Đã nhận được <c3>Porul Water</c>!<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":608460,"translation_vi":"Peg","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":608465,"translation_vi":"Tiêu rồi――<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":608524,"translation_vi":"Surge","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":608533,"translation_vi":"Bọn họ là ai――?<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":608604,"translation_vi":"Spicc","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":608613,"translation_vi":"Có người đến cứu rồi sao――?<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":608796,"translation_vi":"Welt","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":608805,"translation_vi":"(Phải cứu <c3>những người dân quân</c> thôi.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":608840,"translation_vi":"Idea","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":608847,"translation_vi":"(Mình phải cứu <c3>những người dân quân</c>.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":608884,"translation_vi":"Millers","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":608893,"translation_vi":"(Phải cứu <c3>đám dân quân</c> nhỉ.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":608930,"translation_vi":"Cadenza","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":608941,"translation_vi":"Jadis","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":608952,"translation_vi":"(Phải cứu <c3>những người dân quân</c> thôi.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":608989,"translation_vi":"Einsatz","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":609002,"translation_vi":"Forte","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":609011,"translation_vi":"Granada","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":611529,"translation_vi":"Đến Apocrypha Chamber?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":611560,"translation_vi":"Có\nKhông","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":612708,"translation_vi":"Đã hạ toàn bộ!","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":613285,"translation_vi":"Hạ Armadora!!","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":613365,"translation_vi":"Đến Gate of Judgment?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":613388,"translation_vi":"Có\nKhông","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":618676,"translation_vi":"Đã hạ toàn bộ!","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":619357,"translation_vi":"Hạ kẻ địch trước mặt!!","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":619376,"translation_vi":"Thông tin","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":619395,"translation_vi":"Trong menu chơi đơn [Đội hình],\nđã có thể chọn Idea.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":619884,"translation_vi":"Welt","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":619893,"translation_vi":"(Cái <c3>thiết bị</c> đằng kia đáng chú ý thật.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":619932,"translation_vi":"Idea","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":619939,"translation_vi":"(Mình hơi tò mò về <c3>thiết bị</c> đằng kia.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":619980,"translation_vi":"Millers","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":619989,"translation_vi":"(Cái <c3>thiết bị</c> đằng kia trông đáng ngờ nhỉ.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":620028,"translation_vi":"Cadenza","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":620039,"translation_vi":"Jadis","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":620050,"translation_vi":"Einsatz","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":620063,"translation_vi":"Forte","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":620072,"translation_vi":"Granada","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":620083,"translation_vi":"(Hạ <c3>kẻ địch</c> đằng kia thôi!)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":620120,"translation_vi":"(Mình sẽ hạ <c3>kẻ địch</c> đằng kia!)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":620159,"translation_vi":"(Xử <c3>kẻ địch</c> đằng kia nào!)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":620196,"translation_vi":"(Kiểm tra <c3>kẻ địch</c> ban nãy thôi.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":620233,"translation_vi":"(Mình nên kiểm tra <c3>kẻ địch</c> ban nãy.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":620274,"translation_vi":"(Kiểm tra <c3>kẻ địch</c> ban nãy nhỉ.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":620313,"translation_vi":"(Kiểm tra <c3>kẻ địch</c> ban nãy vậy.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":620350,"translation_vi":"(Kiểm tra <c3>kẻ địch</c> lúc nãy vậy.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":620387,"translation_vi":"(Kiểm tra <c3>kẻ địch</c> lúc nãy thôi.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":629544,"translation_vi":"Thông tin","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":629563,"translation_vi":"Đã nhận được <c3>Machine Repair Parts</c>!<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":631024,"translation_vi":"Thông tin","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":631043,"translation_vi":"<c3>Miss Amati Photograph</c>\nđã nhận được!<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":632724,"translation_vi":"Myrtle","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":632733,"translation_vi":"Mọi người ở Pharzuph\nlúc nào cũng phải chạy bộ, mệt thật nhỉ.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":632783,"translation_vi":"Nhưng dùng một thiết bị đặc biệt\nthì đi lại sẽ nhẹ nhàng hơn nhiều.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":633436,"translation_vi":"Myrtle","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":633445,"translation_vi":"Trước tiên, mình muốn các bạn xem cái này.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":633474,"translation_vi":"Bên trái là thiết bị trên Schildkrote.\nBên phải là thiết bị ở khu phố Amati.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":633536,"translation_vi":"Cái này gọi là <c4>【Gate】</c>, cho phép\ndịch chuyển tức thời đến một Gate ở xa.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":633620,"translation_vi":"Cách dùng là chạm vào, nhấn <c4>nút A</c>\nrồi chọn điểm đến, đơn giản vậy thôi.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":633685,"translation_vi":"Nhưng chỉ những Gate đã được kích hoạt trước\nmới có thể chọn làm điểm đến.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":633761,"translation_vi":"Gate có ở trung tâm thành phố và khắp thế giới,\ntìm thấy thì nhớ kích hoạt nhé.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":634364,"translation_vi":"Myrtle","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":634373,"translation_vi":"À, khi chơi nhiều người, mỗi người phải\ntự kích hoạt Gate thì mới dùng được.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":634449,"translation_vi":"Đồng đội kích hoạt cũng không ảnh hưởng\nđến Gate của mình, nhớ nhé.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":636005,"translation_vi":"Euros Inland Sea – Tàu đặc nhiệm Schildkrote","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":637560,"translation_vi":"Millers","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":637569,"translation_vi":"Cơ mà vụ nổ ghê gớm thật đấy.\nDư chấn làm mình vẫn đau nhức cả người.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":637643,"translation_vi":"Cadenza","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":637654,"translation_vi":"Ừ.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":637661,"translation_vi":"Thoát được vụ nổ ấy đúng là kỳ tích.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":637700,"translation_vi":"Forte","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":637709,"translation_vi":"Tôi cứ tưởng cả đội toang hết rồi chứ.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":637746,"translation_vi":"Granada","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":637757,"translation_vi":"Có khả năng năng lượng bên trong Soma Cage\nđã đẩy lùi sức ép của vụ nổ.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":637817,"translation_vi":"Hừm.\nCó khi nhờ vậy mà chúng ta sống sót――?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":637862,"translation_vi":"Thôi, kết quả ổn là được rồi.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":637891,"translation_vi":"Monica","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":637898,"translation_vi":"Đội trưởng, cô gái được cứu\nở Junel Forest đã tỉnh lại rồi ạ.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":637956,"translation_vi":"Einsatz","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":637969,"translation_vi":"Tình trạng thế nào?\nCó thể hỏi chuyện được không?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":637997,"translation_vi":"Vâng.\nSức khỏe của cô ấy có vẻ không có vấn đề gì.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":638035,"translation_vi":"Để giữ bí mật, đội trưởng có muốn\nthẩm vấn ở phòng y tế không ạ?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":638079,"translation_vi":"Không cần đâu.\nĐưa cô ấy tới đài chỉ huy đi.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":638121,"translation_vi":"Rõ.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":644112,"translation_vi":"Einsatz","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":644125,"translation_vi":"Tôi là đại úy Einsatz Ostinato,\nđội trưởng Đại đội 7 Pharzuph.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":644191,"translation_vi":"Cô thấy trong người thế nào?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":644232,"translation_vi":"Welt, chỉ có cậu nhìn thấy bóng người\nở bên trong cái kén.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":644282,"translation_vi":"Người mà cậu thấy lúc đó\nđúng là cô gái này chứ?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":644326,"translation_vi":"Welt","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":644335,"translation_vi":"Em không nhìn rõ lắm, nhưng――\nchắc là không nhầm đâu ạ.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":644405,"translation_vi":"Xin lỗi, bây giờ tôi muốn\nhỏi cô vài câu.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":644462,"translation_vi":"Sao thế?\nCô hiểu lời chúng tôi nói chứ?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":644496,"translation_vi":"Vâng――","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":644505,"translation_vi":"Nhưng――\nCó lẽ tôi sẽ không đáp ứng được kỳ vọng của mọi người.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":644549,"translation_vi":"Vì sao?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":644560,"translation_vi":"Vì――<wc30>\nChuyện là――","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":644590,"translation_vi":"Cô tên gì?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":644603,"translation_vi":"Tên――<wc30>\nTên tôi là―― <wc30><c3>Idea</c>.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":644660,"translation_vi":"(Idea――)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":644677,"translation_vi":"Vậy thì, Idea.\nVì sao cô lại ở sâu trong Junel Forest?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":644727,"translation_vi":"Vật thể trông như cái kén ấy\ncô có thể giải thích gì về nó không?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":644777,"translation_vi":"Idea","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":644784,"translation_vi":"Rừng lớn? Vật thể giống cái kén?\nĐó là gì vậy?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":644829,"translation_vi":"Đó là nơi chúng tôi tìm thấy cô.\nCô không nhớ sao?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":644879,"translation_vi":"Cô đến từ đâu?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":644892,"translation_vi":"――Tôi không biết.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":644911,"translation_vi":"Gia đình cô ở đâu?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":644926,"translation_vi":"――Tôi không biết.<wc30>\nNgoài tên mình ra――","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":644972,"translation_vi":"Cadenza","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":644983,"translation_vi":"――Chẳng lẽ cô bị mất trí nhớ?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":645008,"translation_vi":"Thật sự ngoài tên mình ra,\ncô không nhớ gì hết sao?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":645052,"translation_vi":"Vâng――<wc30>\nTôi xin lỗi.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":645082,"translation_vi":"Dù cố gắng nhớ lại,\ntôi vẫn chẳng nhớ được gì――","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":645126,"translation_vi":"Millers","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":645135,"translation_vi":"Ai mà biết được.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":645148,"translation_vi":"Cô bé[こ] đó nằm bất tỉnh giữa nơi chưa ai đặt chân tới,\ntrên người chẳng có mảnh vải che thân.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":645202,"translation_vi":"Chẳng lẽ cô bé đi dạo trong rừng đấy à?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":645258,"translation_vi":"Forte","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":645267,"translation_vi":"Này, Millers!","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":645287,"translation_vi":"G-gì vậy, dữ thế.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":645316,"translation_vi":"Có sao đâu.\nTôi nói thật mà.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":645358,"translation_vi":"Cô đúng là chẳng biết ý tứ gì cả.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":645379,"translation_vi":"Thế nên tới giờ\nvẫn ế chỏng chơ, chẳng có bạn trai đấy.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":645435,"translation_vi":"Ha, nói hay ghê. Ai say bí tỉ,\nlăn ra đất, lộ nguyên quần lót,","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":645495,"translation_vi":"làm anh chàng vừa làm quen trước quán\nsốc quá bỏ chạy mất dép ấy nhỉ?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":645619,"translation_vi":"Á á á!\nCô lại lôi chuyện đó ra ngay lúc này á!?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":645659,"translation_vi":"Ha ha ha.\nLại bắt đầu rồi――<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":645689,"translation_vi":"Tôi――<wc30>\nTôi không nói dối!","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":645723,"translation_vi":"Đây là đâu!?\nRốt cuộc mọi người là ai!?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":645773,"translation_vi":"Jadis","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":645784,"translation_vi":"Đây là <c3>tàu đặc nhiệm Schildkrote</c>.\nChúng tôi là Pharzuph.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":645842,"translation_vi":"Pharzuph?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":645855,"translation_vi":"Pharzuph chúng tôi là lực lượng chuyên loại bỏ\nVisitor――mối đe dọa của thế giới này.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":645917,"translation_vi":"Chúng tôi thuộc bộ phận quản lý khủng hoảng\ncủa tổ chức mang tên Secundadei.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":645973,"translation_vi":"Tôi xin lỗi――","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":645990,"translation_vi":"Visitor hay Secundadei gì đó,\ntôi đều không biết.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":646038,"translation_vi":"Này, cô.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":646055,"translation_vi":"Có biết bao thành phố\nđã bị Visitor tấn công và hủy diệt đấy?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":646105,"translation_vi":"Đến chuyện đó mà cũng không biết à?<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":646132,"translation_vi":"Có thể là mất trí nhớ tạm thời\ndo cú sốc từ vụ nổ.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":646184,"translation_vi":"Chắc chỉ còn cách chờ cả thể chất lẫn tinh thần hồi phục.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":646219,"translation_vi":"Idea,\nkhi chưa xác định được thân thế của cô,","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":646263,"translation_vi":"trong một thời gian,\nchúng tôi sẽ tạm thời tiếp nhận và chăm sóc cô.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":646323,"translation_vi":"Bộ chỉ huy cũng yêu cầu chúng tôi đưa cô đến\nvới tư cách người cung cấp thông tin, nhưng――<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":646401,"translation_vi":"Về phần tôi―― <wc30>xin giao cho mọi người quyết định.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":646437,"translation_vi":"Cô thật sự đồng ý chứ?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":646462,"translation_vi":"Vâng.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":646469,"translation_vi":"Vậy à, tôi hiểu rồi.<wc30>\nChúng tôi sẽ không làm gì bất lợi cho cô.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":646519,"translation_vi":"Dù sẽ có một số hạn chế nhất định,","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":646552,"translation_vi":"cô cứ xem nơi đây\nnhư nhà mình cũng được.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":646594,"translation_vi":"Xin cảm ơn.<ed>","status":"draft_needs_context"}
