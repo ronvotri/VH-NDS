@@ -1,0 +1,220 @@
+{
+  "source_sha256": "7921aec2a8c4b2851a81ce1defb0826c4870cd181441550c0f38621392b5826b",
+  "prior_overlay_sha256": "22ccc48fc93d99096a917501359015d86e81ba58a732d1f82c7cfee7d886c659",
+  "new": 836,
+  "distinct_new_source": 698,
+  "source_segments_examined": 1231,
+  "retained_not_translated": 395,
+  "retained_by_reason": {
+    "speaker_label": 296,
+    "laughter": 2,
+    "blank": 74,
+    "official_mechanic": 10,
+    "punctuation": 9,
+    "player_placeholder_only": 2,
+    "official_book_name": 2
+  },
+  "deferred": 0,
+  "japanese_translated": 18,
+  "old_revised": 0,
+  "total_draft_translated": 8998,
+  "total_segments": 31208,
+  "by_resource": {
+    "fm02_11_00.msd": {
+      "source_segments": 375,
+      "retained": 110,
+      "new": 265
+    },
+    "fm02_12_00.msd": {
+      "source_segments": 134,
+      "retained": 47,
+      "new": 87
+    },
+    "fm02_13_00.msd": {
+      "source_segments": 4,
+      "new": 4
+    },
+    "fm02_15_00.msd": {
+      "source_segments": 10,
+      "retained": 2,
+      "new": 8
+    },
+    "fm02_16_00.msd": {
+      "source_segments": 31,
+      "new": 21,
+      "retained": 10
+    },
+    "fm02_17_00.msd": {
+      "source_segments": 168,
+      "retained": 52,
+      "new": 116
+    },
+    "fm02_18_00.msd": {
+      "source_segments": 446,
+      "retained": 150,
+      "new": 296,
+      "japanese_translated": 18
+    },
+    "fm02_19_00.msd": {
+      "source_segments": 60,
+      "retained": 24,
+      "new": 36
+    },
+    "fm02_20_00.msd": {
+      "source_segments": 3,
+      "new": 3
+    }
+  },
+  "checks": [
+    "source and prior SHA-256",
+    "compound ID uniqueness",
+    "no overlap with CP001-009",
+    "source and metadata unchanged",
+    "NFC",
+    "known control token sequence including complete Japanese protagonist placeholder, digits, LF/CR, outer parentheses, trailing spaces, fullwidth exclamation and Japanese quotation marks for new rows",
+    "prior overlay entries unchanged"
+  ],
+  "runtime_tested": false,
+  "context_limits": [
+    "Full text review in nine resources; repeated scenes explicitly compared with matching speakers, adjacent records and IDs; no blanket source-string replacement.",
+    "Speaker association, coordinate offsets, quest triggers and branch usage not verified in game.",
+    "Old Japanese backlog (25) not modified. Japanese protagonist marker preserved, not assumed equivalent to character1.",
+    "CP002 1922 map/gimmick entries and CP003 15 hint entries remain awaiting mechanic/context review."
+  ],
+  "needs_runtime": [
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm02_11_00.msd",
+      "ordinal": 273,
+      "note": "Check map coordinate offset in game; retain two 1-space offsets and West/North from source."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm02_11_00.msd",
+      "ordinal": 277,
+      "note": "Same coordinate directions as prior hint, verify map marker in game."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm02_11_00.msd",
+      "ordinal": 347,
+      "note": "Check title-based BIND removal in game; preserve Passionate."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm02_12_00.msd",
+      "ordinal": 45,
+      "note": "Bride line is gender-specific in source; verify branch trigger."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm02_17_00.msd",
+      "ordinal": 78,
+      "note": "Hostile greeting variant; verify branch after town incident."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm02_18_00.msd",
+      "ordinal": 52,
+      "note": "Japanese fragment apologizing for failed attempt; antecedent not known, no extra detail."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm02_18_00.msd",
+      "ordinal": 54,
+      "note": "Japanese alternate translated directly; runtime branch not confirmed."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm02_18_00.msd",
+      "ordinal": 107,
+      "note": "Japanese alternate translated directly; runtime branch not confirmed. Retained complete Japanese protagonist placeholder verbatim; runtime replacement unverified."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm02_18_00.msd",
+      "ordinal": 109,
+      "note": "Japanese alternate translated directly; runtime branch not confirmed. Retained complete Japanese protagonist placeholder verbatim; runtime replacement unverified."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm02_18_00.msd",
+      "ordinal": 158,
+      "note": "Check HOPE placement mechanic in game."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm02_18_00.msd",
+      "ordinal": 192,
+      "note": "Japanese alternate translated directly; runtime branch not confirmed."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm02_18_00.msd",
+      "ordinal": 268,
+      "note": "Check HOPE placement mechanic in game."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm02_18_00.msd",
+      "ordinal": 410,
+      "note": "Japanese alternate translated directly; runtime branch not confirmed."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm02_18_00.msd",
+      "ordinal": 412,
+      "note": "Japanese alternate translated directly; runtime branch not confirmed. Retained complete Japanese protagonist placeholder verbatim; runtime replacement unverified."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm02_18_00.msd",
+      "ordinal": 414,
+      "note": "Japanese alternate translated directly; runtime branch not confirmed."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm02_18_00.msd",
+      "ordinal": 416,
+      "note": "Japanese alternate translated directly; runtime branch not confirmed. Retained complete Japanese protagonist placeholder verbatim; runtime replacement unverified."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm02_18_00.msd",
+      "ordinal": 417,
+      "note": "Japanese alternate translated directly; runtime branch not confirmed."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm02_18_00.msd",
+      "ordinal": 419,
+      "note": "Japanese alternate translated directly; runtime branch not confirmed."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm02_18_00.msd",
+      "ordinal": 425,
+      "note": "Japanese alternate translated directly; runtime branch not confirmed."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm02_18_00.msd",
+      "ordinal": 433,
+      "note": "Japanese alternate translated directly; runtime branch not confirmed."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm02_18_00.msd",
+      "ordinal": 435,
+      "note": "Japanese alternate translated directly; runtime branch not confirmed. Retained complete Japanese protagonist placeholder verbatim; runtime replacement unverified."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm02_18_00.msd",
+      "ordinal": 437,
+      "note": "Japanese alternate translated directly; runtime branch not confirmed."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm02_18_00.msd",
+      "ordinal": 439,
+      "note": "Japanese alternate translated directly; runtime branch not confirmed. Retained complete Japanese protagonist placeholder verbatim; runtime replacement unverified."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm02_18_00.msd",
+      "ordinal": 440,
+      "note": "Japanese alternate translated directly; runtime branch not confirmed."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm02_18_00.msd",
+      "ordinal": 442,
+      "note": "Japanese alternate translated directly; runtime branch not confirmed."
+    }
+  ],
+  "sha256": {
+    "CP010_combined_overlay.jsonl": "9db1e56d95755bd48da422201802916487ebc1abfb90f0e08dccd0d1c9aac882",
+    "CP010_deferred.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "CP010_new.jsonl": "50997a7895fd189a7862bf6eda16ee0da8c3353ee4366d07e0e62cb50f93db97",
+    "CP010_patch.jsonl": "ef9c51a224714c62d2747f3f99c0bef7720dc3f4338aada2a5efb97d2e2b73e8",
+    "CP010_retained.jsonl": "eea1cf23e243e0aae3693beee916d1be3e13632256c790c06e73c53c65c474ad",
+    "CP010_review_ledger.jsonl": "02c00950332771e18b0836d20756dda8f5dc45fc08e2d19a49cd825f4b1492a6",
+    "CP010_patch.jsonl.xz.b64": "33b70fed9dc98b01a411a9ee7fad7e7fce9caf4058c8e19d6502dff60a0c044f"
+  }
+}
