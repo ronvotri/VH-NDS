@@ -92,7 +92,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":2038147,"translation_vi":"Vâng. Quan điểm của tôi\nkhông thể dung hòa với Giáo chủ hiện tại.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":2038205,"translation_vi":"Vậy chúng ta đều chỉ là\nnhững thành viên Pharzuph thôi nhỉ.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":2038247,"translation_vi":"Đúng vậy.","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":2038258,"translation_vi":"Tôi sẽ không giám sát ngài Cadenza nữa.\nXin ngài cứ tùy ý hành động.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":2038258,"translation_vi":"Tôi sẽ không giám sát ngài Cadenza nữa.\nXin ngài cứ hành động theo ý mình.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":2038328,"translation_vi":"Thế trước hết đừng dùng kính ngữ với tôi nữa nhé.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":2038361,"translation_vi":"Ra vậy.\nThế thì từ nay tôi sẽ nghiêm khắc với ngài.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":2038405,"translation_vi":"À, vẫn còn kính ngữ kìa.","status":"draft_needs_context"}
@@ -163,7 +163,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":2047295,"translation_vi":"Là Guardian.\nVà bên trong nó còn có thứ gì đó――","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":2047345,"translation_vi":"Millers","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":2047354,"translation_vi":"Visitor sao?","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":2047370,"translation_vi":"Giống một khối Soma thuần khiết hơn là Visitor.\nTớ không cảm nhận được địch ý.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":2047370,"translation_vi":"Giống một khối Soma thuần khiết hơn là Visitor.\nTôi không cảm nhận được địch ý.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":2047426,"translation_vi":"Đó chính là\nbản chất của Arethia's Drop――","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":2047470,"translation_vi":"Einsatz","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":2047483,"translation_vi":"Một khối Soma,<wc15> sao.\nMaster Raban vì mục đích riêng của mình","status":"draft_needs_context"}

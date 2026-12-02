@@ -100,7 +100,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":2069329,"translation_vi":"Sao thế nhỉ?\nTự dưng im thin thít.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":2069371,"translation_vi":"Idea","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":2069378,"translation_vi":"Chờ chút.","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":2069387,"translation_vi":"Orpheus đang trò chuyện đấy.\nBằng giọng nói chúng ta không nghe được.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":2069387,"translation_vi":"Orpheus đang trò chuyện đấy.\nBằng giọng nói mà chúng ta không nghe thấy.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":2069451,"translation_vi":"Forte","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":2069460,"translation_vi":"Ra vậy――\nKiểu trò chuyện bí mật ấy nhỉ.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":2069496,"translation_vi":"Gì chứ, giấu kỹ thế.\nCho bọn tôi nghe ké thì có sao đâu.<ed>","status":"draft_needs_context"}
@@ -123,8 +123,8 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":2070124,"translation_vi":"Nhưng rốt cuộc là vì lý do gì?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":2070153,"translation_vi":"Có vẻ Cage nơi Angelus ngủ say\nđột nhiên gặp trục trặc.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":2070215,"translation_vi":"Để duy trì chức năng, Cage\nđã hấp thụ Soma xung quanh,","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":2070277,"translation_vi":"nhưng đây là vùng đất có thuộc tính đất rất mạnh.\nGiữa lượng Soma chảy vào và","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":2070345,"translation_vi":"Soma vốn có của Angelus,\nsự cân bằng thuộc tính đã bị phá vỡ.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":2070277,"translation_vi":"Nhưng đây là vùng đất có thuộc tính đất rất mạnh. Lượng Soma chảy vào\nvà lượng Soma vốn có của Angelus","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":2070345,"translation_vi":"đã mất đi sự cân bằng\nvề thuộc tính.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":2070387,"translation_vi":"Đó có lẽ là lý do vùng đất này mất hết Soma,","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":2070420,"translation_vi":"và cũng là lý do Angelus bất ngờ thức tỉnh\nrồi tấn công chúng ta.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":2070488,"translation_vi":"Đúng thật, nhìn vẻ ngoài thôi\ncũng biết thuộc tính của anh ta là “lửa” nhỉ.<ed>","status":"draft_needs_context"}
@@ -137,13 +137,13 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":2070796,"translation_vi":"(Sau khi tiếp xúc với Angelus,\n　ta mới biết được điều ấy.)","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":2070840,"translation_vi":"(Vậy nguyên nhân thực sự khiến Cage của Angelus\n　gặp trục trặc là Adonis sao?)","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":2070902,"translation_vi":"(Ừm.\n　Ta vốn có vận mệnh gặp nàng,)","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":2070940,"translation_vi":"(còn Angelus có lẽ mang vận mệnh\n　gặp Adonis.)","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":2070940,"translation_vi":"(còn Angelus có lẽ vốn được định sẵn\n　sẽ gặp Adonis.)","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":2070996,"translation_vi":"(Nhưng Adonis đã sử dụng hết\n　Soma tại vùng đất này,)","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":2071056,"translation_vi":"(khiến chức năng của Cage gặp trục trặc,\n　nên Angelus có lẽ đã bỏ lỡ cơ hội ấy.)","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":2071116,"translation_vi":"(Ra vậy――)","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":2071129,"translation_vi":"(Vậy dấu vết Adonis mà tôi cảm nhận được ban nãy\n　ở phía trên chính là do chuyện ấy.)","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":2071179,"translation_vi":"(Từ giờ Angelus sẽ làm gì?)","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":2071216,"translation_vi":"(Anh ta nói sẽ chìm vào giấc ngủ lần nữa.\n　Ta đã lập một lời hứa.)","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":2071216,"translation_vi":"(Anh ấy nói sẽ lại chìm vào giấc ngủ.\n　Ta đã hứa với anh ấy một điều.)","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":2071270,"translation_vi":"(Lời hứa?)","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":2071281,"translation_vi":"(Rằng ta sẽ thay Angelus\n　chứng kiến mọi chuyện đến cùng――)","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":2071336,"translation_vi":"(Anh sẽ chứng kiến tất cả sao?)","status":"draft_needs_context"}

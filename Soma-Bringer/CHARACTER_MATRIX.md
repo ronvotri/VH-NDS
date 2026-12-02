@@ -1,4 +1,4 @@
-# Soma Bringer — Ma trận nhân vật và ngôi xưng v0.7
+# Soma Bringer — Ma trận nhân vật và ngôi xưng v0.8
 Quy chuẩn biên tập, không phải mapping speaker từ bytecode. 8 tên chính theo Nintendo; cách xưng hô Việt là lựa chọn biên tập, cập nhật theo cảnh. Không suy tuổi hay tình cảm chưa xác nhận.
 
 | JP | EN | Vai trò và giọng | Xưng hô |
@@ -100,3 +100,11 @@ Nếu speaker/listener/nhánh chưa rõ, giữ needs_context, ghi khóa và cả
 - Eleos: ở cảnh Umbras giả vờ tỉnh lại, đổi giọng từ tôi/cậu sang ta/ngươi khi vạch mặt (1692825–1693661). Cadenza vẫn gọi cậu; Millers động viên để bạn được yên nghỉ, không biến thành lời mỉa mai. Welt phản bác lời Umbras về Eleos (1723299–1723629), giữ đây là nhận định của nhân vật.
 - Welt kể bố từng là cục trưởng Cục Khảo sát Di tích chính phủ Barnea, mê phiêu lưu và cả đời muốn đến Bel Canto (1711626–1712541). Cảnh 1712232–1712702 giữ tớ/cậu, không thêm lời tỏ tình. Idea giấu tình trạng suy yếu để không khiến cả đội lo; giữ cảm xúc đồng đội trong cảnh 1717616–1719515.
 - Millers–Einsatz–Ishtar: câu trêu chọc 1660230–1660374 gợi ý tình cảm, chưa xác nhận quan hệ chính thức; không tự kết luận ai đang yêu ai. Viola dùng tôi/cô, lịch sự và có trách nhiệm; giọng nghiêm trang ở cảnh giải thích lịch sử.
+
+## Điều chỉnh CP011: Kết truyện / cốt truyện EX
+- Arethia: ta/ngươi hoặc chúng ta/các ngươi khi nói về tập thể, giọng bình thản, cổ kính; không đánh đồng với lời nguyền hay ác ý được nhân vật khác suy đoán. 1759128–1762305 xác nhận nỗi sợ của con người, Ring và Visitor; giữ từng mốc tiết lộ, không sửa lời thoại trước thành biết trước kết cục.
+- Welt–Idea: tớ/cậu trong lời hứa và chia tay; với đội trưởng và đồng đội lớn tuổi vẫn em/anh/chị, với Orpheus tôi/anh. Không thêm lời tỏ tình. Orpheus–Welt giữ ta/ngươi trong giao ước và cảnh vận dụng sức mạnh. Adonis–Welt ở đoạn kết dùng tôi/cậu, không còn giọng thù địch (1773702–1773944).
+- Ravenrock (Raven) từng cùng Einsatz và Jadis ở Bestiari; cả hai người sau rời tổ chức khi Einsatz 15 tuổi theo lời thoại (1979783–1983987). Einsatz/Jadis gọi Raven, tôi/cậu hoặc cách gọi trực tiếp; Raven nói lạnh, có thể dùng ta/các ngươi trong đối đầu công vụ, tôi/cậu khi nói chuyện quá khứ. Không khẳng định cáo buộc bán đứng là thật; Einsatz phủ nhận (1993227–1993654).
+- Tộc Thiên Sứ ở Mermaid Cove là các em nhỏ, dùng em/bọn em với người lớn; người lớn dùng anh/chị/các em khi phù hợp. 'Thiên sứ' là cách các em gọi sinh thể bảo hộ, không đổi trước khi Idea phát hiện bản chất. Forte nhớ lại sự kiện cứu Millers, khớp CP007; người phụ nữ trong hồi tưởng được Forte nhận xét giống Viola, không tự khẳng định là Viola (2008232–2013133).
+- Granada và Cadenza đã rời Giáo đình, Cadenza đề nghị bỏ kính ngữ nhưng Granada vẫn dùng ở câu đùa tiếp theo (2037792–2038424). Giữ 'ngài' đúng đến lúc nhân vật thay đổi cách gọi; không suy diễn tình yêu. Idea ở EX tự hỏi thời gian quay ngược hay mình đang mơ (2026940–2045441), giữ mức bất định, không gắn nhãn giải thích chính thức.
+- Angelus là Guardian Soma, giám sát dòng chảy Soma tại Benes; đối thoại riêng với Orpheus dùng ta/ngươi, giọng ngang hàng. Ý định gặp Adonis là suy luận của Orpheus (2070580–2071415), không chuyển thành sự thật đã xác nhận. Giữ giọng nói riêng của Idea trong các đoạn ngoặc độc thoại.

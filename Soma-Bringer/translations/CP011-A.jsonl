@@ -8,13 +8,13 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1751983,"translation_vi":"Vậy thì vẫn còn cách đấy! <ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1752017,"translation_vi":"Thật sao ạ!? <wc15>\nCách gì vậy!? <ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1752055,"translation_vi":"Màu sắc đấy, màu sắc!","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1752071,"translation_vi":"Trong nhiệm vụ đầu tiên,\nchẳng phải tôi từng nói","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1752071,"translation_vi":"Trong nhiệm vụ đầu tiên,\nchẳng phải tôi từng nói rằng","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1752121,"translation_vi":"Soma mà mỗi người chúng ta sử dụng\nđều có màu sắc riêng sao? <ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1752172,"translation_vi":"Cadenza","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1752183,"translation_vi":"Đúng rồi――!<wc15> Nếu cảm nhận được màu Soma của Idea,\nthì――!","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1752254,"translation_vi":"chỉ cần tập trung","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1752275,"translation_vi":"sức mạnh của Anti-Master Cage\nvào những phần không mang màu đó――! <ed>","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1752324,"translation_vi":"Vậy là ngay lúc chúng vừa mới hợp nhất\nchính là cơ hội của chúng ta.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1752254,"translation_vi":"thì chỉ cần dồn","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1752275,"translation_vi":"sức mạnh của Anti-Master Cage\nvào phần không mang màu sắc ấy――! <ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1752324,"translation_vi":"Vậy là khi chúng vừa mới hợp nhất,\nchính lúc này là cơ hội của chúng ta.<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1752382,"translation_vi":"Millers","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1752391,"translation_vi":"Tóm lại, việc cần làm\ncũng chẳng khác trước là bao, đúng không? <ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1752458,"translation_vi":"Chỉ việc đấm bay\nSoma của Arethia thôi! <ed>","status":"draft_needs_context"}
@@ -44,7 +44,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1755199,"translation_vi":"(Nào, Welt,\n　hãy giải phóng sức mạnh của Orpheus đi――)<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1755257,"translation_vi":"Không được! \nTuyệt đối không được làm thế!! <ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1755301,"translation_vi":"Ư――! <wc30>\nDừng lại! Orpheus!!","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1755346,"translation_vi":"Tôi không muốn cả Idea lẫn Adonis\nbiến mất!!","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1755346,"translation_vi":"Tôi không muốn xóa bỏ sự tồn tại\ncủa cả Idea lẫn Adonis!!","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1755399,"translation_vi":"Tôi――! <wc30>Tôi sẽ dùng sức mạnh này!! <ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1759128,"translation_vi":"Arethia","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1759141,"translation_vi":"Hãy nghe ta――<wc30>\nHỡi cậu bé mang lòng nhân hậu của con người――","status":"draft_needs_context"}
@@ -70,9 +70,9 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1759814,"translation_vi":"Là do Ring.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1759831,"translation_vi":"Ring ấy được tạo thành từ nỗi sợ của con người.\nKhi Arethia đi qua Ring,","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1759905,"translation_vi":"họ sẽ biến thành\nchính hình dạng mà con người sợ hãi.","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1759947,"translation_vi":"Nỗi sợ ấy hiện hữu thành hình,\nđó chính là Visitor.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1759947,"translation_vi":"Chính nỗi sợ ấy khi hiện hữu thành hình\nsẽ trở thành Visitor.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1759991,"translation_vi":"Thật vậy sao!?","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1760013,"translation_vi":"Ừ―― <wc30>Thật đáng buồn, nhưng đó là sự thật.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1760013,"translation_vi":"Phải―― <wc30>Đáng buồn thay, đó là sự thật.<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1760059,"translation_vi":"Viola","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1760068,"translation_vi":"Quả nhiên――","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1760079,"translation_vi":"Chính chúng ta đã tự tay\nbóp nghẹt mình.","status":"draft_needs_context"}
@@ -113,22 +113,22 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1761481,"translation_vi":"Hỡi cậu bé.\nTa muốn mượn sức mạnh của ngươi.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1761517,"translation_vi":"Nếu những tình cảm nhân hậu bao phủ hành tinh này,\ndù chỉ trong một thoáng,","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1761571,"translation_vi":"chúng cũng có thể khiến con người\nquên đi nỗi sợ đối với sức mạnh.","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1761627,"translation_vi":"Khi ấy, ta sẽ mang theo\ntoàn bộ sức mạnh mình từng để lại trên mặt đất,","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1761627,"translation_vi":"Khi ấy, ta sẽ mang theo\ntoàn bộ sức mạnh ta từng để lại trên mặt đất,","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1761671,"translation_vi":"cùng những mảnh của ta mà các ngươi gọi là Visitor,\nrời khỏi hành tinh này.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1761735,"translation_vi":"Còn Idea và Adonis thì sao? \nHai người họ sẽ thế nào?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1761787,"translation_vi":"Idea――","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1761798,"translation_vi":"Tớ xin lỗi, Welt.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1761819,"translation_vi":"Sao lại――<wc30>\nChúng ta đã hứa rồi mà.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1761857,"translation_vi":"Cùng nhau đến Bel Canto.\nLời hứa ấy là nói dối sao?","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1761914,"translation_vi":"Không.\nKhông phải nói dối đâu.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1761914,"translation_vi":"Không đâu.\nTớ không hề nói dối.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1761942,"translation_vi":"Trái tim chúng ta luôn kết nối với nhau.\nDù có cách xa đến đâu.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1761994,"translation_vi":"Những gì cậu nhìn thấy――<wc30>\nNhững âm thanh cậu nghe được――","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1762038,"translation_vi":"Thông qua cậu,\ntớ có thể cảm nhận được biết bao điều.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1762092,"translation_vi":"Soma là\nsợi dây vô hình kết nối con người với nhau.","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1762134,"translation_vi":"Arethia chỉ có thể biến sợi dây ấy――","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1762161,"translation_vi":"những tình cảm vốn có ở mọi sinh linh,\ngắn kết họ với nhau,","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1762211,"translation_vi":"thành một thứ\nbiểu hiện dưới dạng sức mạnh mà thôi.","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1762255,"translation_vi":"Đến một ngày, con người cũng sẽ làm được như thế.\nVì vậy, nhé.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1762134,"translation_vi":"Arethia chỉ có khả năng biến sợi dây ấy――","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1762161,"translation_vi":"những tình cảm vốn có ở mọi sinh linh,\nnhững tình cảm gắn kết họ với nhau,","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1762211,"translation_vi":"thành sức mạnh\ncó thể biểu hiện ra bên ngoài mà thôi.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1762255,"translation_vi":"Đến một ngày, con người cũng có thể làm được như thế.\nVì vậy, nhé.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1762305,"translation_vi":"Welt――<wc30>\nXin cậu――<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1762339,"translation_vi":"――Tớ hiểu rồi, Idea.\nNếu đó là điều cậu mong muốn, tớ sẽ làm.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1764020,"translation_vi":"Orpheus","status":"draft_needs_context"}
@@ -185,7 +185,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1773711,"translation_vi":"Welt――<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1773728,"translation_vi":"Thông qua Arethia, tôi đã cảm nhận được\ntình cảm của mọi người,","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1773776,"translation_vi":"và hiểu rằng sợi dây kết nối trái tim con người\nvốn chính là Soma.","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1773840,"translation_vi":"Cuộc gặp gỡ của chúng ta có lẽ\nđã bắt đầu theo một cách bất hạnh,","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1773840,"translation_vi":"Có lẽ cuộc gặp gỡ của chúng ta\nđã bắt đầu một cách bất hạnh,","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1773900,"translation_vi":"nhưng chắc chắn\nnó không hề vô nghĩa――","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1773944,"translation_vi":"Kết thúc như thế này cũng tốt rồi――<wc30>\nTôi nghĩ vậy.<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1773994,"translation_vi":"Welt, mọi người――<wc30>\nThật tốt khi được gặp mọi người.","status":"draft_needs_context"}

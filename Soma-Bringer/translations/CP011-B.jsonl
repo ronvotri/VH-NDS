@@ -33,8 +33,8 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1780966,"translation_vi":"Millers","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1780975,"translation_vi":"Chẳng khác nào bịt tai lại,\nkhông chịu nghe đối phương nói gì nhỉ.<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1781033,"translation_vi":"Jadis","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1781044,"translation_vi":"Vậy là từ đây, cả Visitor lẫn Soma\nsẽ biến mất hoàn toàn","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1781088,"translation_vi":"khỏi lịch sử\nloài người sao――","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1781044,"translation_vi":"Vậy là cả Visitor lẫn Soma\nđã biến mất hoàn toàn","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1781088,"translation_vi":"khỏi lịch sử loài người\nrồi sao――","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1781134,"translation_vi":"Granada","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1781145,"translation_vi":"Thế chẳng phải chúng ta hết việc rồi sao?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1781179,"translation_vi":"Einsatz","status":"draft_needs_context"}
@@ -62,7 +62,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1791660,"translation_vi":"Đã hạ toàn bộ!","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1792257,"translation_vi":"Hạ kẻ địch trước mặt!!","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1792276,"translation_vi":"Thông tin","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1792295,"translation_vi":"Đã hoàn thành EX Scenario.\nBạn có thể tiếp tục cốt truyện chính.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1792295,"translation_vi":"Đã hoàn thành cốt truyện EX.\nBạn có thể tiếp tục cốt truyện chính.<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1794005,"translation_vi":"Trở ra ngoài?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1794022,"translation_vi":"Có\nKhông","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1804333,"translation_vi":"Vào bên trong Wind Cave?","status":"draft_needs_context"}
@@ -92,7 +92,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1969024,"translation_vi":"Ishtar","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1969035,"translation_vi":"Đây là Häschen.\nSchildkrote, vị trí của các anh ở đâu?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1969088,"translation_vi":"Einsatz","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1969101,"translation_vi":"Hiện chúng tôi đang ở trên vùng biển Euros Inland Sea,\nđã cập bến thành phố trên không Cremona.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1969101,"translation_vi":"Hiện chúng tôi đang ở trên bầu trời Euros Inland Sea,\nđã cập bến thành phố trên không Cremona.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1969159,"translation_vi":"Chúng tôi chuẩn bị đặt chân lên Cremona đây.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1969196,"translation_vi":"Trên bầu trời Euros Inland Sea sao?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1969225,"translation_vi":"Millers","status":"draft_needs_context"}
@@ -127,7 +127,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1973272,"translation_vi":"Dạ.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1973279,"translation_vi":"Có lẽ―― <wc30>là nhờ sức mạnh\nIdea đã trao cho em.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1973338,"translation_vi":"Idea","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1973345,"translation_vi":"Tớ cũng cảm nhận được.\nĐó không phải năng lượng mang tính công kích.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1973345,"translation_vi":"Tôi cũng cảm nhận được.\nĐó không phải năng lượng mang tính công kích.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1973393,"translation_vi":"Việc tiêu diệt Visitor trên mặt đất,\nchúng tôi sẽ đảm nhận.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1973435,"translation_vi":"Đại đội 7, hãy điều tra\nxem Arethia's Drop thực sự là gì.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1973493,"translation_vi":"Einsatz","status":"draft_needs_context"}

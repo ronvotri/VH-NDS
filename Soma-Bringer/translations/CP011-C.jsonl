@@ -38,7 +38,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1983728,"translation_vi":"Chuyện từ lâu lắm rồi.\nKhi chúng tôi còn là những đứa trẻ chưa hiểu chuyện.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1983786,"translation_vi":"Cadenza","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1983797,"translation_vi":"Đội phó, anh gia nhập Bestiari\ntừ khi nào vậy?","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1983842,"translation_vi":"Từ hồi biết nhận thức xung quanh\nđã ở đó rồi thì phải, đội trưởng nhỉ?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1983842,"translation_vi":"Từ hồi có ký ức,\ntôi đã ở đó rồi thì phải, đội trưởng nhỉ?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1983897,"translation_vi":"Ừ.<wc30> Năm mười lăm tuổi,\ntôi quyết tâm rời khỏi nơi ấy.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1983947,"translation_vi":"Forte","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1983956,"translation_vi":"Vậy là từ khi còn rất nhỏ――","status":"draft_needs_context"}
@@ -61,7 +61,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1984670,"translation_vi":"Càng đáng ngờ hơn, đúng không?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1984692,"translation_vi":"Tấm bản đồ đó là do ông ấy sai các cậu làm à!","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1984728,"translation_vi":"Tôi đoán chắc lão đang giấu\nthứ gì đó vô cùng giá trị.","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1984790,"translation_vi":"Đối tượng Secundadei điều tra\nchưa chắc đã có giá trị với tất cả mọi người.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1984790,"translation_vi":"Những thứ Secundadei điều tra\nchưa chắc đã có giá trị đối với tất cả mọi người.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1984848,"translation_vi":"Đừng có dùng lời lẽ bóng bẩy đánh trống lảng.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1984879,"translation_vi":"Tôi không tin lời của kẻ bán đứng bọn tôi\nđể thăng quan tiến chức.<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1984933,"translation_vi":"Tôi―― <wc30>không hề làm chuyện đó!<ed>","status":"draft_needs_context"}
@@ -124,7 +124,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1993447,"translation_vi":"Cậu còn nhớ đêm đầu tiên\nchúng ta đi trộm không?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1993494,"translation_vi":"Chúng ta đi đốt\nmấy tờ giấy vay nợ giả ấy nhỉ.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1993538,"translation_vi":"Vì người có ơn với mình,<wc15> đúng vậy――","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1993569,"translation_vi":"Sau đó, cậu rèn luyện kỹ năng trộm cắp.\nCòn tôi muốn trân trọng lý do khiến chúng ta hành động hôm ấy.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1993569,"translation_vi":"Sau đó, cậu rèn luyện kỹ năng trộm cắp.\nCòn tôi muốn giữ lấy động cơ đã khiến chúng ta làm vậy hôm ấy.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1993641,"translation_vi":"Giúp người sao――","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1993654,"translation_vi":"Tưởng chừng đã thay đổi, nhưng có lẽ\ncả hai chúng ta vẫn chẳng khác trước là bao.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1993726,"translation_vi":"Thế nào?","status":"draft_needs_context"}
@@ -158,7 +158,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1999524,"translation_vi":"Cadenza","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1999535,"translation_vi":"Oa, nước màu xanh sapphire kìa.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1999556,"translation_vi":"Forte","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1999565,"translation_vi":"Chỗ sâu hơn thì có màu xanh beryl nhỉ.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1999565,"translation_vi":"Chỗ nước sâu hơn thì có màu xanh của đá beryl nhỉ.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1999598,"translation_vi":"Jadis","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1999609,"translation_vi":"Mọi người cứ như đang đi du lịch ấy.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1999636,"translation_vi":"Idea","status":"draft_needs_context"}
