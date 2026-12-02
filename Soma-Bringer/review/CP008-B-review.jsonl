@@ -1,0 +1,3 @@
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1284806,"translation_vi":"vốn cũng được khai quật\ntừ một di tích cổ đấy.<ed>","status":"token_review_required","expected":"~","reason":"source token mismatch"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1308350,"translation_vi":"","status":"needs_structure_review","expected":"","reason":"isolated glyph, possible nontext"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1308374,"translation_vi":"","status":"needs_structure_review","expected":"","reason":"isolated glyph, possible nontext"}
