@@ -1,11 +1,13 @@
-# CP000 — Thiết lập dự án Avalon Code USA (02/12/2026)
+# CP001 — Pilot Việt hóa ngôn ngữ (02/12/2026)
 
-Nguồn: Avalon_Code_USA_Ban_Giao_Viet_Hoa.zip và Avalon_Code_USA_Doc_Truoc.md do người dùng cung cấp. ZIP 16 file, sha256sum -c xác nhận 15/15 mục. Không chứa ROM.
-- ROM đích: YOGE rev 0, 134217728 byte; SHA-256 c45e5df17c006268506af0371d0c811048e118220e9297967a1e283c6c65deb9.
-- Kiểm kê template: 31208 đoạn, 31208 khóa ghép khác nhau, 11659 chuỗi source khác nhau (kể cả trống), 894 đoạn rỗng hoặc chỉ khoảng trắng, 0 translation_vi không rỗng. 27433 record từ báo cáo bàn giao. 17196 đoạn trong 290 resource scenario có text; 60 dạng nhãn speaker đứng riêng.
-- 868 lần ^character1^, 6 ^SCC00^, 6 ^SCC01^; mỗi %SCC0% đến %SCC3% xuất hiện 1 lần trong template.
-- Đã tạo bộ quy chuẩn tiếng Việt Gen Z có tiết chế, ma trận quan hệ/xưng hô, glossary seed bám tên USA. Chưa khóa ngôi xưng tất cả scene; đọc nguồn theo từng batch. Đây là quyết định biên tập ban đầu, có thể chỉnh theo ngữ cảnh.
-- Không tải toàn bộ bản trích text gốc, ROM, hay file nhị phân lên nhánh public ở CP000. Giữ ZIP gốc bên người dùng làm nguồn. Chỉ commit quy chuẩn và checkpoint.
-- 0 đoạn dịch được nhập ở CP000; chưa có patch, font, importer, SSAM/rebuild, no-op ROM hoặc emulator QA.
-- Bước kế: đọc PROMPT_CLOUD.md gốc; dùng ROM đúng hash để thực hiện pilot font + 5–10 đoạn và validator, hoặc nếu chưa có ROM thì dịch thử ngôn ngữ riêng, ghi rõ chưa test runtime. Sau khi pilot qua, chia batch theo resource và scene, khóa glossary theo nguồn, chỉ ghi vào trường translation_vi. Giữ 147 MSDA rỗng và 13 FAT slot không tên khi làm kỹ thuật.
-- Nhánh: avalon-code, thư mục games/avalon-code. Không sửa main hoặc dự án khác.
+CP000: xem docs/CHARACTERS.md, docs/GLOSSARY.md, AGENTS.md.
+- Đọc lại ZIP gốc, SHA256SUMS, BAN_GIAO_KY_THUAT, PROMPT_CLOUD, QA_CHECKLIST và quy chuẩn CP000.
+- ROM YOGE rev 0; hash c45e5df17c006268506af0371d0c811048e118220e9297967a1e283c6c65deb9. Template gốc SHA-256 7921aec2a8c4b2851a81ce1defb0826c4870cd181441550c0f38621392b5826b.
+- Tổng 31.208 đoạn; CP001 xử lý 295, trong đó 205 đoạn thực sự thay đổi text (201 source khác nhau), 79 giữ nguyên theo glossary hoặc cấu trúc, 11 để lại kiểm tra ngữ cảnh (10 chuỗi Nhật và 1 chuỗi dấu chấm Nhật). Đã dịch 0,657% theo tổng đoạn gốc; đây không phải % nội dung phát hành hoàn thiện.
+- CP001_compact.jsonl là bản overlay chỉ chứa bản dịch, không đăng nguyên corpus tiếng Anh lên repo public. Mỗi hàng là [basename resource, ordinal zero-based trong resource, record_index, message_id, segment_index, translation_vi]. Tất cả basename resource trong template gốc được xác nhận duy nhất. Dùng tools/apply_overlay.py để dựng full template hoặc overlay chuẩn có đủ source và identity từ file gốc. Không chèn trực tiếp JSON compact vào ROM.
+- Kiểm định local: 205 khóa ghép duy nhất, metadata và source không đổi; kiểm tra chữ NFC, token ^...^/%...%, xuống dòng, ký tự cấu trúc, số; 0 mismatch đối với tập token kiểm tra. Chưa khẳng định đầy đủ mọi opcode, ngữ nghĩa hay layout.
+- Phạm vi đã đọc/biên tập (ordinal zero-based, bao gồm giữ nguyên/chờ): mg04_backup_N.msd 0–23,400,431; mg04_book_tutorial_N.msd 0–39; mg04_common_N.msd 36–42; mg04_final_N.msd 0–2; ev02_00.msd 0–46; ev03_00.msd 0–21; fm00_00_00.msd 90–139; fm00_01_00.msd 0–99.
+- Retained: những ordinal trong phạm vi trên nhưng không có bản dịch, trừ deferred. Deferred riêng fm00_01_00.msd ordinal 31,34,35,37,39,41,44,45,46,49,50 (record_index 26,29,30,32,34,36,39,40,41,44,45). Không xóa hay tự đổi những đoạn này; đối chiếu nhánh script để biết text Nhật còn dùng không.
+- Thuật ngữ bổ sung giữ EN: Mental Map, Special Move, Four Great Schools, Creation World, Rusted Battle Sword, ILL Code. Spirit đối thoại với người chơi dùng tớ/cậu hoặc tôi/cậu theo ma trận, khi đối đầu dùng ta/ngươi.
+- Cần kiểm chứng runtime nghĩa của Save Clear Data? / Clear Save Data / Clear Data (đang chọn nghĩa dữ liệu sau khi phá đảo theo context cuối game), tên menu Continue, và kích thước dòng. Chưa đủ bằng chứng để xem đây là bản build chơi được.
+- CP002: tiếp fm00_01_00.msd ordinal 100 trở đi, rà các scene kế tiếp theo resource; không bỏ quên ordinal 0–89 và 140+ ở fm00_00_00.msd; không dịch lại 205 khóa CP001. Ưu tiên kỹ thuật pilot với ROM đúng hash khi Codex có ROM, trước khi tích hợp hàng loạt. Chưa test font / emulator / importer / rebuild / patch.

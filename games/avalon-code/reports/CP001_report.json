@@ -1,0 +1,23 @@
+{
+  "source_sha256": "7921aec2a8c4b2851a81ce1defb0826c4870cd181441550c0f38621392b5826b",
+  "selected": 295,
+  "translated": 205,
+  "retained": 79,
+  "deferred": 11,
+  "by_resource": {
+    "MESSAGE/mg04_backup_N.msd": 23,
+    "MESSAGE/mg04_book_tutorial_N.msd": 22,
+    "MESSAGE/mg04_common_N.msd": 7,
+    "MESSAGE/mg04_final_N.msd": 3,
+    "MESSAGE/scenario_message_N.mass::ev02_00.msd": 31,
+    "MESSAGE/scenario_message_N.mass::ev03_00.msd": 15,
+    "MESSAGE/scenario_message_N.mass::fm00_00_00.msd": 36,
+    "MESSAGE/scenario_message_N.mass::fm00_01_00.msd": 68
+  },
+  "runtime_tested": false,
+  "token_mismatches": 0,
+  "translated_unique_source": 201,
+  "total_segments": 31208,
+  "output_sha256": "917eca75b847d0a96d37607121b5e6bb1ee2372aaf6b8cb4e43e7fa6ee062688",
+  "compact_sha256": "d5e125e4915a6d2cb15c30539e37724c7ed09acf9f922057337f4538bd298970"
+}
