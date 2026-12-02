@@ -1,4 +1,4 @@
-# Avalon Code (USA) — Votri Valley | Quy chuẩn Việt hóa v1.0 (CP000)
+# Avalon Code (USA) — Votri Valley | Quy chuẩn Việt hóa v1.1 (CP002-QA)
 
 ## Phạm vi
 - ROM YOGE revision 0; SHA-256 c45e5df17c006268506af0371d0c811048e118220e9297967a1e283c6c65deb9.
@@ -6,6 +6,15 @@
 - Chỉ làm nhánh avalon-code; không merge main hay đụng dự án khác.
 - Nguồn dịch: analysis/segments_template.jsonl trong ZIP gốc; giữ bản nguồn sạch. Chỉ sửa translation_vi và status theo quy ước được xác nhận; giữ resource, record_index, message_id, segment_index, source, thứ tự. Khóa ghép đủ 4 trường, không dùng message_id đơn lẻ.
 - Đợt CP000 là thiết lập ngôn ngữ, không phải bản dịch hoàn thiện. Không có ROM trong ZIP; chưa có importer, font Việt, rebuild hay test game. Pilot kỹ thuật phải qua trước khi dịch đại trà theo PROMPT_CLOUD.md.
+
+## Ưu tiên chất lượng theo yêu cầu người dùng (CP002-QA, 02/12/2026)
+
+- "Dịch nhiều hơn" nghĩa là dành công sức đọc và dịch nhiều cảnh trong một phiên, KHÔNG có nghĩa tăng số ID bằng nhân bản bản dịch. Không áp KPI cứng 1.000–3.000 đoạn/phiên. Nếu cảnh khó, chấp nhận ít hơn và báo đúng tiến độ.
+- Với hội thoại và gợi ý có giọng nhân vật: đọc nguyên cụm record, nhãn người nói, người nghe, các đoạn trước/sau và biến thể. Đối chiếu CHARACTERS.md; nếu chưa đủ chứng cứ thì đánh dấu cần ngữ cảnh, không tự gán giới tính hoặc vai vế. Cấm tự áp bản dịch cho tất cả chuỗi EN trùng nhau giữa cảnh, nhân vật hoặc resource. Bản dịch giống nhau có thể hợp lý sau khi đã đối chiếu từng trường hợp; không ép mỗi Spirit nói khác khi nguồn thực sự cố ý giống nhau.
+- Chỉ tái sử dụng UI/nhiệm vụ mang tính hệ thống khi đối chiếu được chức năng, message_id/record, source, loại điều kiện, đối tượng, kết quả và biến thể. Không dùng cùng message_id hoặc cùng chuỗi EN như chứng cứ duy nhất. Tạo phạm vi và danh sách ID đã rà; trường hợp mơ hồ phải tách ra.
+- Từng cụm dịch phải rà lại với nguồn về đủ ý, phủ định, điều kiện, tính nhất quán, ngôi xưng, sắc thái, thuật ngữ. Gen Z vừa phải theo nhân vật, không thêm ý, không đùa trong cảnh nghiêm túc. Giữ tên Skill/Item/Code/tên riêng tiếng Anh.
+- Phân biệt thống kê: số đoạn có bản dịch nháp; số chuỗi khác nhau; số đoạn đã rà ngữ cảnh; số giữ EN; số chờ ngữ cảnh. PASS token/ID không đồng nghĩa PASS ngôn ngữ. Chỉ đánh dấu đã rà ngữ cảnh sau khi thực sự đối chiếu; không công bố tỷ lệ hoàn thành đã duyệt khi chỉ có nháp.
+- Trước khi mở rộng dịch bằng mẫu mới, ưu tiên review CP002 theo docs/CP002_CONTEXT_QA.md. Giữ file bản dịch cũ để đối chiếu, sửa bằng overlay có ghi ID/lý do, không ghi đè nguồn hay tính bản sửa thành lượt dịch mới.
 
 ## Giọng văn
 - Gen Z vừa phải, trẻ, dí dỏm, nhanh gọn; vẫn là fantasy RPG. Ưu tiên cách nói tự nhiên: "Ủa?", "Căng vậy?", "Khoan đã!", "Rồi xong!", "Có gì đâu mà rén." chỉ khi sắc thái gốc phù hợp.
