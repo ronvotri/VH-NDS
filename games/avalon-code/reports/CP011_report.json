@@ -1,0 +1,136 @@
+{
+  "source_sha256": "7921aec2a8c4b2851a81ce1defb0826c4870cd181441550c0f38621392b5826b",
+  "prior_overlay_sha256": "9db1e56d95755bd48da422201802916487ebc1abfb90f0e08dccd0d1c9aac882",
+  "new": 853,
+  "distinct_new_source": 644,
+  "source_segments_examined": 1210,
+  "retained_not_translated": 356,
+  "retained_by_reason": {
+    "speaker_label": 221,
+    "character_name": 1,
+    "blank": 85,
+    "player_placeholder_only": 4,
+    "laughter": 2,
+    "official_mechanic": 20,
+    "punctuation": 21,
+    "official_item_only": 2
+  },
+  "deferred": 1,
+  "japanese_translated": 5,
+  "same_id_source_translation_in_prior": 394,
+  "old_revised": 0,
+  "total_draft_translated": 9851,
+  "total_segments": 31208,
+  "by_resource": {
+    "fm02_23_00.msd": {
+      "source_segments": 520,
+      "retained": 157,
+      "new": 363,
+      "japanese_translated": 1
+    },
+    "fm02_24_00.msd": {
+      "source_segments": 239,
+      "retained": 75,
+      "new": 164,
+      "japanese_translated": 4
+    },
+    "fm02_25_00.msd": {
+      "source_segments": 6,
+      "retained": 2,
+      "new": 4
+    },
+    "fm02_26_00.msd": {
+      "source_segments": 8,
+      "retained": 4,
+      "new": 3,
+      "deferred": 1
+    },
+    "fm02_27_00.msd": {
+      "source_segments": 437,
+      "retained": 118,
+      "new": 319
+    }
+  },
+  "checks": [
+    "source and prior SHA-256",
+    "compound ID uniqueness",
+    "no overlap with CP001-010",
+    "source and metadata unchanged",
+    "NFC",
+    "known control token sequence including complete Japanese protagonist placeholder, digits, LF/CR, outer parentheses, trailing spaces, fullwidth exclamation and Japanese quotation marks for new rows",
+    "prior overlay entries unchanged"
+  ],
+  "runtime_tested": false,
+  "context_limits": [
+    "Full text review in five resources; matching scene variants were read and compared with prior records before retaining the same wording. No blanket source-string replacement.",
+    "Speaker association, quest triggers and branch usage not verified in game.",
+    "Old Japanese backlog (25) not modified; one new Japanese test line deferred.",
+    "CP002 1922 map/gimmick entries and CP003 15 hint entries remain awaiting mechanic/context review."
+  ],
+  "needs_runtime": [
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm02_23_00.msd",
+      "ordinal": 125,
+      "note": "Japanese alternate translated directly; runtime branch not confirmed."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm02_23_00.msd",
+      "ordinal": 218,
+      "note": "Elf's Tears as written; differs from Elf Tears in glossary. Preserve exact reward label and verify item identity."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm02_23_00.msd",
+      "ordinal": 223,
+      "note": "Elf's Tears spelling as written; verify Item identity in game."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm02_23_00.msd",
+      "ordinal": 325,
+      "note": "Sylphy says sorry and immediately denies apologizing; deliberate contradiction retained."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm02_24_00.msd",
+      "ordinal": 29,
+      "note": "Verify SELF removal by Holy title in game."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm02_24_00.msd",
+      "ordinal": 33,
+      "note": "Japanese alternate translated directly; runtime branch not confirmed."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm02_24_00.msd",
+      "ordinal": 68,
+      "note": "Japanese alternate translated directly; runtime branch not confirmed."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm02_24_00.msd",
+      "ordinal": 69,
+      "note": "Japanese alternate translated directly; runtime branch not confirmed."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm02_24_00.msd",
+      "ordinal": 70,
+      "note": "Japanese alternate translated directly; runtime branch not confirmed."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm02_25_00.msd",
+      "ordinal": 1,
+      "note": "Source typo Are the beating them off; idiom about being popular inferred from Vis and preceding affinity advice."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm02_27_00.msd",
+      "ordinal": 107,
+      "note": "Belief and disbelief resolved by following line that explicitly states trust; verify branch."
+    }
+  ],
+  "sha256": {
+    "CP011_combined_overlay.jsonl": "73ca0150d8b1d010021b37da02df050090277ac77c4479c3a45843e78b8d82b6",
+    "CP011_deferred.jsonl": "b97533e5a3c9c8e758a4048d5b9f852849111530b9a1cf46cdeb8ebeaefec420",
+    "CP011_new.jsonl": "278906fedabe1fc571757888615800d36d15c53a677331884a1db97792e28ea1",
+    "CP011_patch.jsonl": "567345acc9ba2c7a0e21644f0a3e80738de23bccbcd6e44a90e748b6febf85b8",
+    "CP011_retained.jsonl": "b894610cbfa6de64534285354cf8a735fff088511f19d3e0ec79e8f0e3fd672a",
+    "CP011_review_ledger.jsonl": "0bcbd78b1cada24bf10f0bf84633c6f8892c466616ee298aeaee681559ee4066",
+    "CP011_patch.jsonl.xz.b64": "3549a832b7ccf961ff4b636040acde7be5bf24b08623eec3ffaa6b9a6a0a8c68"
+  }
+}
