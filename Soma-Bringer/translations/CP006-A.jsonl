@@ -128,7 +128,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":960656,"translation_vi":"Nếu thường xuyên dính <c4>trạng thái bất lợi</c> từ địch,\nhãy tăng <c4>kháng</c> tương ứng","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":960730,"translation_vi":"để giảm xác suất\ntrúng hiệu ứng.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":960774,"translation_vi":"Tuy nhiên, ví dụ độc thuộc hệ bóng tối,","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":960807,"translation_vi":"Phải tăng <c4>kháng</c> ứng với <c4>trạng thái bất lợi</c>\nthì mới có tác dụng,\nnhớ lưu ý nhé.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":960807,"translation_vi":"Với mỗi <c4>trạng thái bất lợi</c>, phải tăng <c4>kháng</c> đúng thuộc tính đó\nthì mới có tác dụng,\nnhớ lưu ý nhé.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":960900,"translation_vi":"Có thể tra cứu <c4>trạng thái bất lợi</c> tương ứng với thuộc tính nào\ntại thư viện\ntrên Schildkrote.<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":960999,"translation_vi":"Khi bị địch hạ trong chế độ nhiều người,\nnếu muốn bạn bè dùng <c4>kỹ năng</c>\nhồi sinh mình,","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":961082,"translation_vi":"bạn cần nằm chờ tại chỗ\nthay vì quay về căn cứ.","status":"draft_needs_context"}
@@ -186,7 +186,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":970591,"translation_vi":"Từ nơi này, Giáo chủ\ndõi theo toàn bộ thế giới.<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":972500,"translation_vi":"Eleos","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":972509,"translation_vi":"Các bạn có thể xin <c3>Giáo chủ</c> cho phép\nsử dụng đạn trung hòa được không?","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":972571,"translation_vi":"Sau đó, xin hãy lấy cả <c3>Actaeon's Crimson Thornstone</c>\nvề giúp chúng tôi.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":972571,"translation_vi":"Sau đó, xin hãy lấy cả <c3>Crimson Thornstone của Actaeon</c>\nvề giúp chúng tôi.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":972629,"translation_vi":"Trong lúc đó, chúng tôi sẽ tới trước <c5>nơi phát sinh cơn\nbão Soma</c>.<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":972740,"translation_vi":"Montagnana","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":972755,"translation_vi":"Chúng tôi sẽ chuẩn bị trước\nbệ pháo dùng để bắn đạn trung hòa nhé.<ed>","status":"draft_needs_context"}
@@ -209,7 +209,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":977135,"translation_vi":"Cơn bão Soma ấy, nhìn gần thế này\nquả nhiên lớn thật.<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":977197,"translation_vi":"M-một Visitor khổng lồ――!!<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":977280,"translation_vi":"Testore","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":977291,"translation_vi":"Kia là Actaeon's Crimson Thornstone!\nCác bạn mang về được rồi sao?\nNào, mau đưa cho <c3>ngài Eleos</c>――<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":977291,"translation_vi":"Kia là Crimson Thornstone của Actaeon!\nCác bạn mang về được rồi sao?\nNào, mau đưa cho <c3>ngài Eleos</c>――<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":977388,"translation_vi":"Chúng tôi tạm thời rút về đây.\nCác bạn cố lên nhé.<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":977504,"translation_vi":"Casals","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":977513,"translation_vi":"Những thành viên khác của đội quan trắc\nđã đi kiểm tra xem quanh đây\ncòn dấu hiệu bất thường nào không.","status":"draft_needs_context"}

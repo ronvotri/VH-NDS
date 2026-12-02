@@ -22,7 +22,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1031515,"translation_vi":"Tôi có bỏ tập luyện ngày nào đâu.\nBao nhiêu calo nạp vào chuyển hết thành cơ bắp.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1031577,"translation_vi":"Chứ không như ai kia,\nbéo toàn dồn xuống nửa thân dưới.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1031633,"translation_vi":"Cơ bắp cơ đấy.\nThảo nào trông ngực cũng cứng ngắc.<ed>","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1031681,"translation_vi":"Hừ!\nTấm ván giặt đồ mà cũng bày đặt nói tôi à.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1031681,"translation_vi":"Hừ!\nNgực phẳng như cái thớt mà cũng bày đặt nói tôi à.<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1031728,"translation_vi":"C-cô nói cái gì cơ!?<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1031754,"translation_vi":"Thôi nào, hai cô.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1031774,"translation_vi":"Hửm――?","status":"draft_needs_context"}
@@ -92,8 +92,8 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1035882,"translation_vi":"À――<wc15>\nđội trưởng Einsatz――","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1035916,"translation_vi":"Cô không ngủ được sao?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1035932,"translation_vi":"Vâng, <wc15>một chút ạ.<ed>","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1035959,"translation_vi":"Cảm ơn anh vì mọi chuyện suốt thời gian qua.","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1035998,"translation_vi":"Anh đã cưu mang tôi\ndù chẳng biết tôi là ai, đến từ đâu.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1035959,"translation_vi":"Cảm ơn đội trưởng vì mọi chuyện suốt thời gian qua.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1035998,"translation_vi":"Đội trưởng đã cưu mang tôi\ndù chẳng biết tôi là ai, đến từ đâu.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1036046,"translation_vi":"Lại còn chấp nhận cả những yêu cầu ích kỷ của tôi nữa――<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1036089,"translation_vi":"Muốn biết bản thân mình là ai――","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1036108,"translation_vi":"Ngay cả chúng tôi, những người còn nguyên ký ức,\nđôi khi cũng có suy nghĩ đó.","status":"draft_needs_context"}
@@ -139,9 +139,9 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1041076,"translation_vi":"Sao thế?\nCó gì khiến cô bận tâm à?<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1041118,"translation_vi":"Không――<wc30>\nkhông có gì đâu.<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1043180,"translation_vi":"Tongues","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1043189,"translation_vi":"Các thành viên Đại đội 7,\ncảm ơn mọi người đã hộ tống nhân chứng.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1043189,"translation_vi":"Các thành viên Đại đội 7,\ncảm ơn mọi người đã hộ tống người có liên quan đến vụ việc.<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1043239,"translation_vi":"Einsatz","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1043252,"translation_vi":"Vậy thì, Idea――<p>\nvới tư cách nhân chứng trong vụ nổ diện rộng ở Junel Forest,","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1043252,"translation_vi":"Vậy thì, Idea――<p>\nvới tư cách người có liên quan đến vụ nổ diện rộng ở Junel Forest","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1043309,"translation_vi":"và vụ biến mất của Apocrypha,\ntôi sẽ bàn giao cô cho trụ sở Secundadei.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1043375,"translation_vi":"Cô đồng ý chứ?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1043385,"translation_vi":"Idea","status":"draft_needs_context"}
@@ -156,7 +156,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1043540,"translation_vi":"Ai biết được? <wc30>Có lẽ cuộc điều tra\nsẽ làm rõ chuyện đó thôi.<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1043603,"translation_vi":"(Chị――)<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1043622,"translation_vi":"Ishtar","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1043633,"translation_vi":"Cảm ơn mọi người đã hộ tống nhân chứng.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1043633,"translation_vi":"Cảm ơn mọi người đã hộ tống người có liên quan đến vụ việc.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1043664,"translation_vi":"Ishtar, <wc15>về đối tượng giao chiến\nở Amati mà tôi đã báo cáo trước đó,","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1043732,"translation_vi":"chúng tôi cũng đã gặp người đàn ông ấy tại Audital.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1043767,"translation_vi":"Ý anh là người đàn ông\nđịnh đánh cắp bảo vật phải không?","status":"draft_needs_context"}
@@ -213,7 +213,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1050709,"translation_vi":"Millers","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1050718,"translation_vi":"Chị ấy tới á?<wc30>\nTự dưng có chuyện gì thế nhỉ?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1050768,"translation_vi":"Ishtar","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1050779,"translation_vi":"Chị đến làm phiền mọi người sao?<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1050779,"translation_vi":"Có vẻ tôi đến làm phiền mọi người rồi nhỉ?<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1050804,"translation_vi":"Chị!","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1050813,"translation_vi":"Ishtar――!?<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1050836,"translation_vi":"Welt","status":"draft_needs_context"}
@@ -221,7 +221,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1050879,"translation_vi":"Idea","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1050886,"translation_vi":"Chào mọi người.\nTừ giờ tôi lại được đồng hành với mọi người rồi.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1050932,"translation_vi":"Đ-được <wc15>đồng hành là sao――?","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1050959,"translation_vi":"Tôi được gửi trở lại đây rồi.\nHơn nữa, giờ tôi đã là thành viên Pharzuph đấy!<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1050959,"translation_vi":"Họ cho tôi quay lại đây đấy.\nHơn nữa, giờ tôi đã là thành viên Pharzuph rồi!<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1051025,"translation_vi":"Ishtar, chuyện này là thế nào?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1051054,"translation_vi":"Tôi cứ nghĩ\ncần thêm thời gian cô ấy mới được tự do.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1051112,"translation_vi":"Chúng tôi chưa tìm ra mối liên hệ\ngiữa cô ấy và vụ nổ tại Junel Forest.","status":"draft_needs_context"}

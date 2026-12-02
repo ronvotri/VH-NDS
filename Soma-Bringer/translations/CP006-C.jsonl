@@ -118,6 +118,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1067712,"translation_vi":"Đội trưởng, tiếp theo là <c5>Quell Quicksand Cave</c>,\nnơi có Actaeon nhỉ.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1067766,"translation_vi":"Lối vào Quell Quicksand Cave\nnằm tại <c5>West Adel Desert</c>.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1067828,"translation_vi":"Sau khi lấy được <c3>Crimson Thornstone</c> từ Actaeon\nmột cách an toàn,","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1067878,"translation_vi":"Đến <c5>điểm quan trắc bão Soma</c>\nhội quân với nhóm Eleos đã tới đó.<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1067989,"translation_vi":"Ban công Giáo đình","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1068956,"translation_vi":"Cadenza","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1068967,"translation_vi":"Tốt rồi!\nChúng ta đã lấy được Crimson Thornstone an toàn,","status":"draft_needs_context"}
@@ -224,13 +225,14 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1082898,"translation_vi":"Welt","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1082907,"translation_vi":"Đội trưởng.<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1082918,"translation_vi":"Xa tít phía bên kia――\nem thấy thứ gì đó giống một công trình.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1082974,"translation_vi":"Cadenza","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1082985,"translation_vi":"Phía trước chẳng lẽ là――\n<c3>Agbaba Mausoleum</c>[れいびょう]?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1083044,"translation_vi":"Forte","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1083053,"translation_vi":"Agbaba Mausoleum?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1083069,"translation_vi":"Mà mắt cậu tinh thật đấy.\nTôi chỉ thấy hơi nóng bốc lên từ sa mạc thôi――<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1083143,"translation_vi":"Em lớn lên ở vùng núi mà.<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1083168,"translation_vi":"Idea","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1083184,"translation_vi":"Cậu lại cảm nhận được điều gì sao?<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1083184,"translation_vi":"Lại cảm nhận được điều gì sao?<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1083218,"translation_vi":"Hả? <wc30>Ừ――\nmột chút thôi――","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1083251,"translation_vi":"Chẳng lẽ có liên quan đến Visitor vừa hạ sao?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1083287,"translation_vi":"Tôi không rõ đến mức đó――\nnhưng――","status":"draft_needs_context"}

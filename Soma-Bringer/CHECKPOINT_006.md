@@ -1,0 +1,10 @@
+# CP006 — 2026-12-02 — Maran Atha / Quint Temple
+- CP005 recovered, read back from GitHub, independently compared against source. See CHECKPOINT_005.md. 1258 translated drafts, 2 isolated review candidates; no duplicate work.
+- Source user ZIP, analysis/candidate_translation.jsonl SHA-256 001d83fe2f465bf5f9e128737c8c09827db84ad2edceaf11e20a5f97b2b96f94. 1012 consecutive scenario candidates, data/cf/scda.sd offset 940684–1098841.
+- 1008 translated records, including speaker/location labels and interaction prompts. A=300, B=296, C=300, D=112. 4 separate structure-review records at 1038900, 1038913, 1038924, 1042616 (debug labels/isolated glyph), not counted as translated.
+- Source-derived FNV-1a keys+token QA: A=cc141ece, B=2fb0705f (excluding 4 review), C=06615bc7, D=17acf0a5. 1008/1008 match, NFC, unique keys. Source bracketed menu names [倉庫][トレード] mapped to [Kho][Trao đổi] explicitly; other tags/ruby unchanged.
+- Meaning/style review: 14 targeted refinements, two token/key issues repaired; 33 glossary entries added; new English names provisional unless independently confirmed. Ma trận v0.3: Cadenza/Eleos friendship, Cadenza's family and survivor status, Granada's 様 honorific, Sonas/Raban and Idea's admission to Pharzuph. No assumptions of romance or universal Gen Z slang.
+- Scenes: Maran Atha NPCs/desert side quests and tutorial, Idea's temporary separation and return, Eleos and Sonas, neutralizing the Soma storm, permission to explore Agbaba Mausoleum, Quint Temple and Raban's investigation.
+- Cumulative 521 menu (507 translated + 14 keep_original) + 3894 scenario = 4415 processed keys. 19 structure-review candidates from CP004–006 separately tracked. 838 credits untouched. Denominator 13877 candidate/menu records, provisional and not percent of whole game.
+- Remaining unresolved ruby includes [イデア], [こうぎょくせき], [れいびょう]; speaker mapping heuristic, scenario status draft_needs_context, no runtime/font tests. Name English spellings provisional; item names and locations need cross-check against community English guide.
+- Next offset 1100676, Quint Temple exploration. No main branch changes, no raw source dump.

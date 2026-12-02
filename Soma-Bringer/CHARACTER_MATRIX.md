@@ -1,4 +1,4 @@
-# Soma Bringer — Ma trận nhân vật và ngôi xưng v0.2
+# Soma Bringer — Ma trận nhân vật và ngôi xưng v0.3
 Quy chuẩn biên tập, không phải mapping speaker từ bytecode. 8 tên chính theo Nintendo; cách xưng hô Việt là lựa chọn biên tập, cập nhật theo cảnh. Không suy tuổi hay tình cảm chưa xác nhận.
 
 | JP | EN | Vai trò và giọng | Xưng hô |
@@ -69,3 +69,9 @@ Nếu speaker/listener/nhánh chưa rõ, giữ needs_context, ghi khóa và cả
 - Millers với bà Ada: cháu – bà; Ada gọi Millers cháu, xưng bà. Hai người quen nhau từ thời Millers còn bé (680006–681115). Millers với Ishtar lúc nói chuyện riêng: em/chị; khi tác chiến vẫn gọi theo chức vụ/tên nếu nguồn không bộc lộ quan hệ.
 - Welt với Idea: có thể tớ/cậu ở đoạn đời thường đã bớt xa lạ; Idea vẫn tôi khi nói chuyện với đội trưởng và chưa xác định hoàn toàn cách xưng thân mật. Không áp anh/em theo tình cảm giả định.
 - Orpheus: lời trang trọng, cổ kính vừa đủ; ta – các ngươi/nhóc/nàng chỉ theo sắc thái câu, ưu tiên ta – ngươi khi nói từ vị thế thực thể cổ, không thêm mắng chửi. Adonis: tôi/ta tùy đối tượng; giữ tự tin, có thể khinh miệt khi nguyên văn thể hiện.
+
+## Điều chỉnh CP006: Maran Atha / Quint Temple
+- Cadenza–Eleos: bạn cũ có sự tin tưởng lẫn nhau; tôi/cậu, không tự gán tình cảm. Eleos là đội trưởng tiểu đội tăng binh, có thể tự điều khiển Soma không cần Cage; 1056811–1064621. Cadenza là ứng viên kế nhiệm Giáo chủ vì huyết thống (1073633–1073973), nhưng không ủng hộ cha truyền con nối. Làng quê bị Visitor hủy diệt, là người sống sót duy nhất (1093607–1093776).
+- Granada gọi Cadenza 様 trong cảnh công vụ/độc thoại (1052384, 1057070), dùng 'ngài Cadenza' ở những câu có kính ngữ này. Không áp dụng ngài/tôi cho mọi cảnh vô điều kiện, không suy quan hệ chủ tớ hoặc tình yêu.
+- Sonas: Giáo chủ, ta/ngươi với Cadenza và cấp dưới; đội trưởng dùng tôi/ngài khi trao đổi chính trị. Roche xưng hô kính cẩn. Raban: Master, ta/con với Idea khi dùng そなた; ta/cô với Ishtar; giọng điềm tĩnh, có ẩn ý; không tiết lộ thông tin chưa xuất hiện trong cảnh.
+- Idea: chính thức gia nhập Pharzuph ở 1050886–1050959. Nói với Einsatz giữ tôi/đội trưởng, với Welt có thể dùng tớ/cậu khi thân thiết; không tự chuyển anh/em. Ishtar giữ tôi trong công vụ ngay cả khi Millers gọi chị.
