@@ -1,0 +1,35 @@
+{
+  "source_sha256": "7921aec2a8c4b2851a81ce1defb0826c4870cd181441550c0f38621392b5826b",
+  "new": 661,
+  "new_scene": 541,
+  "new_room_hints": 120,
+  "revised": 34,
+  "prior_reviewed": 793,
+  "prior_retained_after_review": 759,
+  "prior_scene_reviewed": 178,
+  "prior_hint_reviewed": 615,
+  "retained_not_translated": 306,
+  "deferred": 10,
+  "room_hint_variants_compared": 735,
+  "source_conflict_ids": [
+    3401604
+  ],
+  "runtime_context_ids": [
+    3401604,
+    3401649,
+    3401694
+  ],
+  "needs_context_hint_rows": 15,
+  "total_draft_translated": 3431,
+  "total_segments": 31208,
+  "distinct_new_sources": 532,
+  "review_ledger_rows": 1454,
+  "runtime_tested": false,
+  "review_scope": "Source text and adjacent records in fm00_00 through fm00_15, ev02_00 and ev03_00; room hints 340xxxx across all five Spirit hint variants. Not a complete script or room runtime verification. Full per-ID review ledger included in CP003 ZIP, not public repo.",
+  "sha256": {
+    "patch": "c970c17223cb5b660a8662974b52c9ec2d010498d84618f084d8f2465ab25b20",
+    "patch_xz_b64": "aba069481a5e5a4a82a73368af6ce3e87a9b6febe920b110b1d79d2d6c28fafc",
+    "combined_overlay": "4bdd424a0c47dbba463609119a71fc88015114cc5782990e9524bf5a91c4c42d",
+    "review_ledger": "07ee72cdb7899fb83ffc6985caf66ddd0e6724a9c1e6170ee2ce9332a464c849"
+  }
+}
