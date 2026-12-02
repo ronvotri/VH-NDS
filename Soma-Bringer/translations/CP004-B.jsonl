@@ -37,7 +37,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":679956,"translation_vi":"Millers","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":679965,"translation_vi":"Cháu chào bà Ada.\nBà vẫn khỏe chứ?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":680006,"translation_vi":"Ada","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":680013,"translation_vi":"Ai lại đến thăm ta ở cái nơi này thế?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":680013,"translation_vi":"Ai lại đến thăm tôi ở cái nơi này thế?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":680051,"translation_vi":"Bà quên rồi à?\nĐứa quậy nhất thành phố đây chứ ai.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":680088,"translation_vi":"Millers!\nTrời đất ơi, cháu lớn thế này rồi sao! <ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":680140,"translation_vi":"Hì hì――","status":"draft_needs_context"}
@@ -82,7 +82,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":684013,"translation_vi":"Millers có những điểm tốt của riêng mình.\nCô không cần phải so sánh bản thân với người khác.<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":684089,"translation_vi":"Ơ――<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":684113,"translation_vi":"G-gì đấy, Forte?\nCô cứ nhìn chằm chằm làm tôi nổi da gà.","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":684166,"translation_vi":"Không, tôi chỉ đang nghĩ, Millers có điểm gì tốt ấy nhỉ?\n<wc15> Có điểm nào không ta.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":684166,"translation_vi":"Không, tôi đang nghĩ là Millers có điểm tốt nào\nkhông ấy nhỉ?<wc15> Thế thôi.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":684235,"translation_vi":"Thế, đã tìm được điểm tốt nào chưa?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":684271,"translation_vi":"Tôi nhận ra được đúng một điều.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":684294,"translation_vi":"――Đ-điều gì? <ed>","status":"draft_needs_context"}
@@ -103,7 +103,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":686569,"translation_vi":"N-này, bình tĩnh nào.\nAnh có phải Groma không?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":686620,"translation_vi":"Rốt cuộc có chuyện gì?\nVisitor xuất hiện sao?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":686662,"translation_vi":"Millers","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":686671,"translation_vi":"Chịu rồi, ông này.\nChẳng nghe ai nói gì hết.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":686671,"translation_vi":"Thôi chịu ông này rồi.\nChẳng nghe người ta nói gì cả.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":686705,"translation_vi":"Forte","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":686714,"translation_vi":"Không có cách nào bắt chuyện nổi.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":686741,"translation_vi":"Granada","status":"draft_needs_context"}
@@ -118,9 +118,9 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":686978,"translation_vi":"Ực――","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":686989,"translation_vi":"Này tân binh,\nsao cứng đờ cả người thế hả! <ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":687036,"translation_vi":"E-em xin lỗi.","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":687053,"translation_vi":"Em vẫn chưa quen với việc chiến đấu cùng Visitor.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":687053,"translation_vi":"Em vẫn chưa quen giao chiến với Visitor.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":687090,"translation_vi":"Ra là thế.","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":687101,"translation_vi":"Chúng cứ ngọ nguậy ngoe nguẩy,\ntrông đúng là ghê thật.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":687101,"translation_vi":"Chúng cứ ngọ nguậy mãi như thế,\ntrông đúng là ghê thật.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":687153,"translation_vi":"――Thiệt tình, thả lỏng vai ra nào,\ncứ căng như dây đàn thì trận dễ cũng thành thua! <ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":687214,"translation_vi":"Nào, đi thôi!","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":687230,"translation_vi":"D-dạ! <ed>","status":"draft_needs_context"}
@@ -148,9 +148,9 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":690621,"translation_vi":"Pharzuph à――","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":690638,"translation_vi":"Tại sao bọn tôi phải tiết lộ\nthông tin về địa bàn của mình chứ?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":690685,"translation_vi":"Einsatz","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":690698,"translation_vi":"Visitor xuất hiện\nchẳng phải cũng cản trở việc làm ăn của các anh sao?","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":690747,"translation_vi":"Làm ăn cơ à!\nNói nghe sang ghê.","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":690788,"translation_vi":"Thế các vị định\ngiúp bọn tôi làm ăn sao?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":690698,"translation_vi":"Visitor xuất hiện\nchẳng phải cũng cản trở việc buôn bán của các anh sao?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":690747,"translation_vi":"Buôn bán cơ à!\nNói nghe sang ghê.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":690788,"translation_vi":"Thế các vị định\ngiúp bọn tôi buôn bán sao?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":690853,"translation_vi":"Vậy tôi nhờ một việc nhé.\nDọn dẹp nguồn hàng quý giá của bọn tôi đi.<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":690911,"translation_vi":"Idea","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":690918,"translation_vi":"Welt này.\nChúng ta đang giúp bọn trộm sao?","status":"draft_needs_context"}
@@ -182,7 +182,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":694525,"translation_vi":"Thế này thì còn đâu cảnh độc quyền kho báu\ntrong di tích, tha hồ hốt bạc nữa.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":694587,"translation_vi":"Thôi, đành chịu vậy.\nĐã hứa thì phải giữ lời chứ.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":694629,"translation_vi":"Tôi cho mấy người vào.<ed>","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":694650,"translation_vi":"Đổi lại phải giữ bí mật với người khác.\nHứa cái coi, chốt kèo nhé.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":694650,"translation_vi":"Đổi lại phải giữ bí mật với người khác.\nChốt kèo vậy nhé.<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":695433,"translation_vi":"Amati Ruins","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":696564,"translation_vi":"Cadenza","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":696575,"translation_vi":"Tuyệt thật――\nMọi người nhìn kìa.","status":"draft_needs_context"}

@@ -1,3 +1,3 @@
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":690048,"translation_vi":"@@REVIEW","status":"needs_structure_review","expected":""}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":692280,"translation_vi":"@@REVIEW","status":"needs_structure_review","expected":""}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":700724,"translation_vi":"@@REVIEW","status":"needs_structure_review","expected":""}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":690048,"translation_vi":"","status":"needs_structure_review","expected":"","reason":"isolated rare character"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":692280,"translation_vi":"","status":"needs_structure_review","expected":"","reason":"isolated rare character"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":700724,"translation_vi":"","status":"needs_structure_review","expected":"","reason":"isolated single character; possible label or nontext"}

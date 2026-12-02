@@ -1,9 +1,9 @@
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":721644,"translation_vi":"@@REVIEW","status":"needs_structure_review","expected":""}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":725434,"translation_vi":"@@REVIEW","status":"needs_structure_review","expected":""}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":725458,"translation_vi":"@@REVIEW","status":"needs_structure_review","expected":""}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":725482,"translation_vi":"@@REVIEW","status":"needs_structure_review","expected":""}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":725494,"translation_vi":"@@REVIEW","status":"needs_structure_review","expected":""}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":732244,"translation_vi":"@@REVIEW","status":"needs_structure_review","expected":""}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":743676,"translation_vi":"@@REVIEW","status":"needs_structure_review","expected":""}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":743689,"translation_vi":"@@REVIEW","status":"needs_structure_review","expected":""}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":743700,"translation_vi":"@@REVIEW","status":"needs_structure_review","expected":""}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":721644,"translation_vi":"","status":"needs_structure_review","expected":"","reason":"debug audio pan label"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":725434,"translation_vi":"","status":"needs_structure_review","expected":"","reason":"isolated rare character"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":725458,"translation_vi":"","status":"needs_structure_review","expected":"","reason":"isolated rare character"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":725482,"translation_vi":"","status":"needs_structure_review","expected":"","reason":"isolated rare character"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":725494,"translation_vi":"","status":"needs_structure_review","expected":"","reason":"isolated rare character"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":732244,"translation_vi":"","status":"needs_structure_review","expected":"","reason":"debug audio pan label"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":743676,"translation_vi":"","status":"needs_structure_review","expected":"","reason":"debug frame count label"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":743689,"translation_vi":"","status":"needs_structure_review","expected":"","reason":"debug audio volume label"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":743700,"translation_vi":"","status":"needs_structure_review","expected":"","reason":"debug audio pan label"}

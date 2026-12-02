@@ -31,16 +31,16 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":714779,"translation_vi":"Tôi cứ tưởng phải là nghi thức long trọng lắm chứ――","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":714818,"translation_vi":"Không ngờ lại đơn giản đến thế.<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":714858,"translation_vi":"Idea, cậu có sao không?<ed>","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":714885,"translation_vi":"Ừ, tôi không sao.<wc30>\n――!","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":714885,"translation_vi":"Ừ, không sao đâu.<wc30>\n――!","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":714917,"translation_vi":"Welt, tay phải của cậu――<wc30>\nBị thương rồi kìa.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":714959,"translation_vi":"À, vết này hả?\nLúc đánh nhau vừa rồi bị thương nhẹ thôi.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":714995,"translation_vi":"Không sao đâu.\nChút xíu ấy mà.<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":715033,"translation_vi":"Idea!?","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":715044,"translation_vi":"!?<wc30>\nM-mình――","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":715044,"translation_vi":"!?<wc30>\nT-tôi――","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":715066,"translation_vi":"Tuyệt quá!<wc30>\nVết thương lành ngay lập tức luôn!","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":715110,"translation_vi":"Thật sao?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":715119,"translation_vi":"Tôi chỉ nghĩ vết thương của Welt\ntrông đau quá thôi mà.<ed>","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":715181,"translation_vi":"Ra vậy.\nNhờ thế mà Soma của Heal được kích hoạt.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":715181,"translation_vi":"Ra vậy.\nThế là cô ấy đã kích hoạt Soma để dùng Heal.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":715229,"translation_vi":"Jadis","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":715240,"translation_vi":"Cừ thật đấy.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":715257,"translation_vi":"Lập giao ước với Guardian Soma\nlà có thể sử dụng Soma mà không cần Cage sao?","status":"draft_needs_context"}
@@ -90,7 +90,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":718533,"translation_vi":"Einsatz","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":718546,"translation_vi":"Cô cảm nhận được năng lượng Soma sao?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":718582,"translation_vi":"Gì cơ? Lập giao ước với Guardian Soma\nlại tiện đến mức ấy à?","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":718643,"translation_vi":"Không chỉ có thể sử dụng Soma\nmà không cần Cage thôi sao?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":718643,"translation_vi":"Ngoài việc sử dụng Soma\nmà không cần Cage, còn làm được cả thế sao?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":718685,"translation_vi":"Tôi không biết có phải vì thế không.<wc30>\nChỉ là tôi có cảm giác như vậy――<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":718757,"translation_vi":"Các ngươi――\nnếu muốn đi tiếp, hãy mau lên.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":718791,"translation_vi":"Có kẻ đang cố làm lệch hướng\ndòng chảy Soma.","status":"draft_needs_context"}
@@ -126,7 +126,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":726384,"translation_vi":"May mắn thay[ぎょうこう]――\nkhỏi mất công đi tìm nữa rồi――<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":726434,"translation_vi":"(Quả nhiên――)","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":726449,"translation_vi":"(Apocrypha ở đây\n　bước vào giai đoạn hoạt động――)","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":726501,"translation_vi":"(là do Idea, cô đã thức tỉnh sao――)","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":726501,"translation_vi":"(là vì cô đã thức tỉnh, Idea――)","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":726536,"translation_vi":"(Người này――)","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":726551,"translation_vi":"(Sao mình lại cảm thấy thân thuộc đến thế――\n　Tại sao!?)<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":726599,"translation_vi":"Welt","status":"draft_needs_context"}
@@ -149,7 +149,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":734920,"translation_vi":"Cadenza","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":734931,"translation_vi":"Một―― <wc30>chìa khóa ánh sáng――?<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":734967,"translation_vi":"Ồ, cứ tưởng các ngươi sẽ chiến đấu vô vọng rồi thành vật hiến tế,\nkhông ngờ cũng khá đấy.","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":735033,"translation_vi":"Thế là ta khỏi phí công lấy chìa khóa[アポクリファ] ra,\nđỡ tốn sức rồi――","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":735033,"translation_vi":"Thế là ta có thể lấy chìa khóa[アポクリファ] ra\nmà chẳng cần phí công vô ích――","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":735103,"translation_vi":"Cảm ơn các ngươi\nđã đánh bại Kẻ Canh Giữ của Lãng Quên.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":735149,"translation_vi":"Jadis","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":735160,"translation_vi":"Ngươi nói gì――<ed>","status":"draft_needs_context"}
@@ -203,7 +203,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":736650,"translation_vi":"Guardian đang bảo vệ\nApocrypha.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":736696,"translation_vi":"――Quả thật ta biết\nApocrypha ở nơi này.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":736756,"translation_vi":"Biết ngay mà.","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":736769,"translation_vi":"Vậy nó là gì?\nThân thế của chiếc chìa khóa ánh sáng ấy?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":736769,"translation_vi":"Vậy nó là gì?\nRốt cuộc chiếc chìa khóa ánh sáng đó là thứ gì?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":736809,"translation_vi":"Ta không biết.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":736822,"translation_vi":"Không biết là sao――","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":736841,"translation_vi":"Thứ đó, từ trước khi ta bị bỏ lại ở đây,","status":"draft_needs_context"}
@@ -306,7 +306,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":745019,"translation_vi":"Chỉ có điều, nhược điểm của nó\nlà chi phí vận hành cực kỳ cao.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":745075,"translation_vi":"Chắc cô Ishtar đã phải cố gắng thu xếp nhiều lắm\nmới đưa được một chiếc tới đây.<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":745147,"translation_vi":"Millers","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":745156,"translation_vi":"(Chị ơi――)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":745156,"translation_vi":"(Chị――)<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":745175,"translation_vi":"Welt","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":745184,"translation_vi":"Hy vọng nhờ vậy tình hình quanh Amati\nsẽ lắng xuống phần nào.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":745238,"translation_vi":"Hửm? <wc30>\nÀ―― <wc30>Ừ nhỉ.","status":"draft_needs_context"}

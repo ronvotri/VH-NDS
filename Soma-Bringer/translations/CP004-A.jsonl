@@ -6,7 +6,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":646756,"translation_vi":"Ishtar","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":646767,"translation_vi":"Xin chào các thành viên Đại đội 7.\nSau vụ việc vừa rồi, mọi người vẫn ổn chứ?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":646834,"translation_vi":"Khỏi khách sáo.\nVào thẳng vấn đề đi.<ed>","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":646874,"translation_vi":"Hôm nay, <c3>Amati</c> có <c3>Rinel Temple</c>\ngửi yêu cầu cứu viện.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":646874,"translation_vi":"Hôm nay, ở <c3>Amati</c>, <c3>Rinel Temple</c> đã\nphát đi yêu cầu cứu viện.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":646946,"translation_vi":"Yêu cầu gồm hai việc.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":646962,"translation_vi":"Thứ nhất, bảo vật của Rinel Temple\nđã biến mất.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":647006,"translation_vi":"Thứ hai, có nhiều báo cáo nhìn thấy Visitor.","status":"draft_needs_context"}
@@ -28,13 +28,13 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":647527,"translation_vi":"Ishtar.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":647540,"translation_vi":"Chúng tôi đang đưa theo một người có liên quan\nđến vụ nổ ở khu rừng lớn.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":647586,"translation_vi":"Vậy nhiệm vụ ở Amati được ưu tiên sao?","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":647620,"translation_vi":"Schildkrote của các anh là chiến hạm duy nhất\nđang ở gần Amati.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":647620,"translation_vi":"Schildkrote của các vị là chiến hạm duy nhất\nđang ở gần Amati.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":647678,"translation_vi":"――Thiệt tình.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":647691,"translation_vi":"Sao bọn tôi lại phải đi giúp người ta\ntìm kho báu cơ chứ?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":647750,"translation_vi":"Theo tôi được biết, bảo vật có liên hệ mật thiết\nvới sự cân bằng Soma trong vùng lân cận.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":647824,"translation_vi":"Điều hòa lượng Soma tại từng khu vực,","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":647859,"translation_vi":"duy trì nó ở mức phù hợp,\nlà trách nhiệm được giao cho Secundadei.","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":647921,"translation_vi":"Đương nhiên, các anh là lực lượng thực thi,\ncũng phải đảm nhận trách nhiệm ấy.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":647921,"translation_vi":"Đương nhiên, các vị là lực lượng thực thi,\ncũng phải đảm nhận trách nhiệm ấy.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":647989,"translation_vi":"Đừng nghĩ tiêu diệt Visitor\nlà nhiệm vụ duy nhất của mình.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":648043,"translation_vi":"Chậc――","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":648052,"translation_vi":"Ishtar, chúng tôi đã rõ nhiệm vụ.","status":"draft_needs_context"}
@@ -83,7 +83,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":653372,"translation_vi":"Forte","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":653381,"translation_vi":"Không được tắm là vấn đề lớn đấy nhé.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":653420,"translation_vi":"Con gái phải sạch sẽ, thơm tho,\nkhông thì kiếm đâu ra bạn trai.","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":653470,"translation_vi":"Riêng cô ấy mà, tắm hay không tắm\nchắc cũng chẳng khác nhau mấy.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":653470,"translation_vi":"Riêng cô thì, tắm hay không tắm\nchắc cũng chẳng khác nhau mấy.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":653536,"translation_vi":"C-cô nói cái gì cơ!?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":653560,"translation_vi":"Hì.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":653569,"translation_vi":"――Cơ mà toàn bộ công nghệ\nchế tạo Soma Cage","status":"draft_needs_context"}
@@ -143,7 +143,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":658054,"translation_vi":"(Apocrypha―― Di tích――)<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":658121,"translation_vi":"Rinel Temple – Bên trong đền","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":659984,"translation_vi":"Idea","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":659991,"translation_vi":"(Âm thanh này, ở đâu rồi nhỉ――<wc30>\n　Hình như mình đã từng nghe ở đâu đó――)","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":659991,"translation_vi":"(Âm thanh này, hình như ở đâu đó――<wc30>\n　Mình đã từng nghe ở đâu đó rồi――)","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":660049,"translation_vi":"(Và cả cảm giác mơ hồ còn sót lại trong đền này nữa――\n　<wc30>Chắc chắn là――)","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":660118,"translation_vi":"Welt","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":660127,"translation_vi":"Idea, cậu sao thế?","status":"draft_needs_context"}
@@ -229,9 +229,9 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":668171,"translation_vi":"Giờ thì chúng tôi có thể về Amati\ngọi người cứu viện rồi.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":668213,"translation_vi":"Einsatz","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":668226,"translation_vi":"Về Amati gọi cứu viện?\nXin lỗi, anh nói rõ hơn được không?","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":668282,"translation_vi":"Theo lệnh của linh mục, chúng tôi định đến xem\ntình trạng Apocrypha đang yên nghỉ bên trong,","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":668334,"translation_vi":"nhưng khi tới đó――","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":668353,"translation_vi":"trong di tích đã trở thành\nhang ổ của quái vật.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":668282,"translation_vi":"Theo lệnh của linh mục, để kiểm tra tình trạng\nApocrypha đang yên nghỉ bên trong,","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":668334,"translation_vi":"chúng tôi đã vào đó xem――","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":668353,"translation_vi":"Bên trong di tích đã biến thành\nhang ổ của quái vật.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":668395,"translation_vi":"Di tích à――\nVậy là đã có một đội đi trước.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":668427,"translation_vi":"Trong di tích, chúng tôi\nnhìn thấy những bóng người khả nghi.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":668473,"translation_vi":"Nhưng khi bám theo,\nchúng tôi bị chúng đánh trả――","status":"draft_needs_context"}
@@ -260,7 +260,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":669371,"translation_vi":"Chỉ còn cách trình bày tình hình với <c3>linh mục</c>,\nnhờ ông ấy huy động nhân lực.<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":670784,"translation_vi":"Linh mục","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":670789,"translation_vi":"Chẳng phải Saltando đây sao!?\nChuyện gì đã xảy ra vậy!","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":670835,"translation_vi":"Sao chỉ có các anh――\nNhững người khác đâu!?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":670835,"translation_vi":"Sao chỉ có các cậu――\nNhững người khác đâu!?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":670869,"translation_vi":"Idea","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":670876,"translation_vi":"Họ bị thương rồi.\nXin hãy chữa trị ngay.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":670912,"translation_vi":"Tôi hiểu rồi.\nTorero! <ed>","status":"draft_needs_context"}
