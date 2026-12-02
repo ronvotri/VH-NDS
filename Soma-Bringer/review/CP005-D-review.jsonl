@@ -1,3 +1,2 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":897472,"translation_vi":"","status":"needs_structure_review","expected":"","reason":"isolated source character; possible non-dialogue fragment"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":900574,"translation_vi":"","status":"needs_structure_review","expected":"","reason":"isolated source character; possible non-dialogue fragment"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":905533,"translation_vi":"Đây là thang nâng dẫn tới tầng có phòng điều khiển lõi pháo đài[コア].<ed>","status":"token_review_required","expected":"[コア]~<ed>"}

@@ -51,6 +51,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":902864,"translation_vi":"Chẳng khác gì đào ngũ trước mặt địch!<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":902949,"translation_vi":"Thành phố cơ động Audital – Phòng họp tác chiến","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":905528,"translation_vi":"Rim","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":905533,"translation_vi":"Thang nâng kia dẫn đến tầng có phòng điều khiển lõi pháo đài[コア],\nchúng ta có thể xuống bằng đường đó.<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":905599,"translation_vi":"Theo thiết kế, chỉ cần đẩy thanh điều khiển bên cạnh\nvào trong là có nguồn điện――<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":905659,"translation_vi":"Welt","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":905668,"translation_vi":"Nguy hiểm!\nTránh ra!","status":"draft_needs_context"}
