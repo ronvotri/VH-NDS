@@ -1,0 +1,121 @@
+{"resource":"data/menu/soltxt.dat","index":0,"translation_vi":" ","status":"keep_original"}
+{"resource":"data/menu/soltxt.dat","index":1,"translation_vi":"Đổi thành viên","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":2,"translation_vi":"Chiến thuật","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":3,"translation_vi":"Điều trị","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":4,"translation_vi":"Phong cách chiến đấu:","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":5,"translation_vi":"Form:","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":6,"translation_vi":"Đổi nhân vật","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":7,"translation_vi":"Không có thành viên","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":8,"translation_vi":"<d2,1>Danh sách đội","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":9,"translation_vi":"DANH SÁCH NHÂN VẬT","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":10,"translation_vi":"THÀNH VIÊN","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":11,"translation_vi":"Nhấn <ix> để xem kỹ năng","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":12,"translation_vi":"Nhấn <iy> để bỏ thành viên","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":13,"translation_vi":"Nhấn <ix> để ẩn danh sách kỹ năng","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":14,"translation_vi":"Đang chờ","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":15,"translation_vi":"<c2>Phong cách chiến đấu","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":16,"translation_vi":"<c2>Form","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":17,"translation_vi":"<c2>Bộ kỹ năng","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":18,"translation_vi":"Không cần điều trị","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":19,"translation_vi":"Không đủ tiền","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":20,"translation_vi":"Chi phí điều trị:","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":21,"translation_vi":"<c5>Điều kiện sử dụng:<br><c1>Class Rank 2 (Lv10 trở lên)","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":22,"translation_vi":"<c5>Điều kiện sử dụng:<br><c1>Class Rank 3 (Lv20 trở lên)","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":23,"translation_vi":"<c5>Điều kiện sử dụng:<br><c1>Class Rank 4 (Lv30 trở lên)","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":24,"translation_vi":"Địch cứ để tôi lo","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":25,"translation_vi":"Hỗ trợ cứ để tôi lo","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":26,"translation_vi":"Phía sau cứ để tôi lo","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":27,"translation_vi":"Phong cách chiến đấu 04","status":"draft_needs_context"}
+{"resource":"data/menu/soltxt.dat","index":28,"translation_vi":"Phong cách chiến đấu<br>chuyên tập trung tiêu diệt địch","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":29,"translation_vi":"Luôn quan sát tình hình để quyết định tấn công hay hỗ trợ.","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":30,"translation_vi":"Chờ ở tuyến sau, quan sát tình hình<br>rồi mới hành động.","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":31,"translation_vi":"Mô tả phong cách chiến đấu 04","status":"draft_needs_context"}
+{"resource":"data/menu/soltxt.dat","index":32,"translation_vi":"Standard","status":"draft_needs_context"}
+{"resource":"data/menu/soltxt.dat","index":33,"translation_vi":"Attack","status":"draft_needs_context"}
+{"resource":"data/menu/soltxt.dat","index":34,"translation_vi":"Support","status":"draft_needs_context"}
+{"resource":"data/menu/soltxt.dat","index":35,"translation_vi":"Aggressive","status":"draft_needs_context"}
+{"resource":"data/menu/soltxt.dat","index":36,"translation_vi":"Support","status":"draft_needs_context"}
+{"resource":"data/menu/soltxt.dat","index":37,"translation_vi":"Balance","status":"draft_needs_context"}
+{"resource":"data/menu/soltxt.dat","index":38,"translation_vi":"Earth","status":"draft_needs_context"}
+{"resource":"data/menu/soltxt.dat","index":39,"translation_vi":"Ice","status":"draft_needs_context"}
+{"resource":"data/menu/soltxt.dat","index":40,"translation_vi":"Standard","status":"draft_needs_context"}
+{"resource":"data/menu/soltxt.dat","index":41,"translation_vi":"Lift","status":"draft_needs_context"}
+{"resource":"data/menu/soltxt.dat","index":42,"translation_vi":"Attack","status":"draft_needs_context"}
+{"resource":"data/menu/soltxt.dat","index":43,"translation_vi":"Aggressive","status":"draft_needs_context"}
+{"resource":"data/menu/soltxt.dat","index":44,"translation_vi":"Standard","status":"draft_needs_context"}
+{"resource":"data/menu/soltxt.dat","index":45,"translation_vi":"Attack","status":"draft_needs_context"}
+{"resource":"data/menu/soltxt.dat","index":46,"translation_vi":"Support","status":"draft_needs_context"}
+{"resource":"data/menu/soltxt.dat","index":47,"translation_vi":"Aggressive","status":"draft_needs_context"}
+{"resource":"data/menu/soltxt.dat","index":48,"translation_vi":"Standard","status":"draft_needs_context"}
+{"resource":"data/menu/soltxt.dat","index":49,"translation_vi":"Poison","status":"draft_needs_context"}
+{"resource":"data/menu/soltxt.dat","index":50,"translation_vi":"Weak","status":"draft_needs_context"}
+{"resource":"data/menu/soltxt.dat","index":51,"translation_vi":"Aggressive","status":"draft_needs_context"}
+{"resource":"data/menu/soltxt.dat","index":52,"translation_vi":"Standard","status":"draft_needs_context"}
+{"resource":"data/menu/soltxt.dat","index":53,"translation_vi":"Venom","status":"draft_needs_context"}
+{"resource":"data/menu/soltxt.dat","index":54,"translation_vi":"Attack","status":"draft_needs_context"}
+{"resource":"data/menu/soltxt.dat","index":55,"translation_vi":"Aggressive","status":"draft_needs_context"}
+{"resource":"data/menu/soltxt.dat","index":56,"translation_vi":"Standard","status":"draft_needs_context"}
+{"resource":"data/menu/soltxt.dat","index":57,"translation_vi":"Attack","status":"draft_needs_context"}
+{"resource":"data/menu/soltxt.dat","index":58,"translation_vi":"Wind","status":"draft_needs_context"}
+{"resource":"data/menu/soltxt.dat","index":59,"translation_vi":"Fire","status":"draft_needs_context"}
+{"resource":"data/menu/soltxt.dat","index":60,"translation_vi":"Balance","status":"draft_needs_context"}
+{"resource":"data/menu/soltxt.dat","index":61,"translation_vi":"Support","status":"draft_needs_context"}
+{"resource":"data/menu/soltxt.dat","index":62,"translation_vi":"Power","status":"draft_needs_context"}
+{"resource":"data/menu/soltxt.dat","index":63,"translation_vi":"Accel","status":"draft_needs_context"}
+{"resource":"data/menu/soltxt.dat","index":64,"translation_vi":"<c5>Tấn công:<c1>Dùng khiên đánh choáng địch,<br>　　　rồi dùng Jump Attack đập xuống.<br><c5>Đặc biệt:<c1>Khiêu khích để thu hút địch.","status":"draft_needs_context"}
+{"resource":"data/menu/soltxt.dat","index":65,"translation_vi":"<c5>Tấn công:<c1>Có cả đòn đánh 2 lần và diện rộng,<br>　　　dùng Heavy Attack đập xuống.<br><c5>Đặc biệt:<c1>Uy hiếp, giảm Thủ của địch.","status":"draft_needs_context"}
+{"resource":"data/menu/soltxt.dat","index":66,"translation_vi":"<c5>Tấn công:<c1>Dùng khiên đánh choáng địch,<br>　　　rồi tung đòn đẩy lùi.<br><c5>Hỗ trợ:<c1>Tăng HP và SP tối đa của đồng đội.","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":67,"translation_vi":"<c5>Tấn công:<c1>Tung đòn đánh 2 hoặc 3 lần,<br>　　　hất tung địch lên không.<br><c5>Đặc biệt:<c1>Khiêu khích để thu hút địch.","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":68,"translation_vi":"<c5>Tấn công:<c1>Dùng phép nước làm chậm địch,<br>　　　rồi dùng Rock Bolt gây tê liệt.<br><c5>Hỗ trợ:<c1>Hồi HP khi đồng đội gặp nguy.","status":"draft_needs_context"}
+{"resource":"data/menu/soltxt.dat","index":69,"translation_vi":"<c5>Tấn công:<c1>Dùng phép nước làm chậm địch,<br>　　　rồi hất tung bằng Earthquake.<br><c5>Hỗ trợ:<c1>Hồi HP khi đồng đội gặp nguy.","status":"draft_needs_context"}
+{"resource":"data/menu/soltxt.dat","index":70,"translation_vi":"<c5>Tấn công:<c1>Chủ yếu dùng phép đất<br>　　　gây tê liệt và hóa đá địch.<br><c5>Hỗ trợ:<c1>Khi nguy cấp, hồi HP trong phạm vi.","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":71,"translation_vi":"<c5>Tấn công:<c1>Chủ yếu dùng phép nước,<br>　　　đóng băng, làm chậm và trói chân địch.<br><c5>Hỗ trợ:<c1>Khi nguy cấp, hồi HP trong phạm vi.","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":72,"translation_vi":"<c5>Tấn công:<c1>Tung đòn đánh 2 lần<br>　　　và đòn đẩy lùi mạnh.","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":73,"translation_vi":"<c5>Tấn công:<c1>Đánh 2 lần và tung đòn mạnh<br>　　　để hất địch lên không.","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":74,"translation_vi":"<c5>Tấn công:<c1>Kết hợp đòn hất tung, đập xuống<br>　　　và tung đòn đánh 3 lần.","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":75,"translation_vi":"<c5>Tấn công:<c1>Tung đòn đánh 3 lần mạnh,<br>　　　hất tung địch lên không,<br>　　　rồi tấn công bằng đòn đẩy lùi.","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":76,"translation_vi":"<c5>Tấn công:<c1>Tấn công địch từ xa,<br>　　　đẩy lùi bằng một đòn mạnh.<br>　　　Đồng thời bắn đạn lửa hệ Hỏa.","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":77,"translation_vi":"<c5>Tấn công:<c1>Bắn đạn lửa và đánh đẩy lùi,<br>　　　dùng bom thiêu địch trong phạm vi.<br><c5>Đặc biệt:<c1>Giảm tốc độ di chuyển của địch.","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":78,"translation_vi":"<c5>Đặc biệt:<c1>Đặt bẫy hất tung địch trên mặt đất.<br><c5>Hỗ trợ:<c1>Tăng tốc độ di chuyển đồng đội,<br>　　　đặt bẫy hồi HP khi nguy cấp.","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":79,"translation_vi":"<c5>Tấn công:<c1>Đánh 2 lần và bắn đạn lửa mạnh,<br>　　　đặt bẫy gây choáng địch.<br><c5>Đặc biệt:<c1>Nối chuỗi các đòn đánh của bản thân.","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":80,"translation_vi":"<c5>Tấn công:<c1>Dùng đòn hất tung mạnh<br>　　　và phép bóng tối.<br><c5>Đặc biệt:<c1>Giảm kháng phép của địch.","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":81,"translation_vi":"<c5>Tấn công:<c1>Kết hợp đánh 2 lần, đánh diện rộng<br>　　　và đòn đẩy lùi mạnh.<br><c5>Đặc biệt:<c1>Dùng phép gây độc cho địch.","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":82,"translation_vi":"<c5>Tấn công:<c1>Đánh diện rộng để đẩy lùi địch,<br>　　　rồi hất địch lên không.<br><c5>Đặc biệt:<c1>Gây suy yếu, giảm chỉ số địch.","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":83,"translation_vi":"<c5>Tấn công:<c1>Hất địch bằng đòn đập mạnh,<br>　　　rồi tung đòn đánh 3 lần.<br><c5>Đặc biệt:<c1>Phản lại sát thương nhận vào.","status":"draft_needs_context"}
+{"resource":"data/menu/soltxt.dat","index":84,"translation_vi":"<c5>Tấn công:<c1>Tung những đòn có hiệu ứng<br>　　　đập xuống hoặc hất tung.","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":85,"translation_vi":"<c5>Tấn công:<c1>Đánh vòng ra sau gây choáng địch,<br>　　　rồi tung đòn đẩy lùi mạnh.<br><c5>Đặc biệt:<c1>Thêm hiệu ứng độc cho vũ khí.","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":86,"translation_vi":"<c5>Tấn công:<c1>Đánh vòng gây đau đớn cho địch,<br>　　　tung đòn đánh 3 lần và hất tung.","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":87,"translation_vi":"<c5>Tấn công:<c1>Đập địch xuống, đánh 4 lần.<br><c5>Đặc biệt:<c1>Giảm tốc độ di chuyển, ẩn thân<br>　　　rồi tung một đòn cực mạnh.","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":88,"translation_vi":"<c5>Tấn công:<c1>Dùng Fire Bolt hệ Hỏa tấn công,<br>　　　dùng Wind Bolt hệ Phong<br>　　　để đẩy lùi địch.","status":"draft_needs_context"}
+{"resource":"data/menu/soltxt.dat","index":89,"translation_vi":"<c5>Tấn công:<c1>Dùng phép lửa phạm vi nhỏ,<br>　　　giáng sét hệ Phong xuống địch,<br>　　　đập địch xuống đất.","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":90,"translation_vi":"<c5>Tấn công:<c1>Chuyên phép gió dễ gây Break,<br>　　　nhắm vào đẩy lùi, hất tung<br>　　　và đập xuống khi Break.","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":91,"translation_vi":"<c5>Tấn công:<c1>Chuyên phép lửa sát thương cao,<br>　　　dùng phép phạm vi rộng<br>　　　quét sạch cả nhóm địch.","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":92,"translation_vi":"<c5>Tấn công:<c1>Dùng đòn hất tung địch lên không,<br>　　　rồi đẩy lùi bằng một đòn mạnh.<br><c5>Hỗ trợ:<c1>Hồi HP khi đồng đội gặp nguy.","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":93,"translation_vi":"<c5>Tấn công:<c1>Đánh 2 lần và dùng phép ánh sáng.<br><c5>Hỗ trợ:<c1>Tăng tốc độ hồi SP cho đồng đội,<br>　　　hồi HP khi gặp nguy.","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":94,"translation_vi":"<c5>Tấn công:<c1>Dùng phép diện rộng giảm kháng phép,<br>　　　đánh 3 lần và đẩy lùi địch.<br><c5>Hỗ trợ:<c1>Tăng Công của đồng đội.","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":95,"translation_vi":"<c5>Tấn công:<c1>Đánh diện rộng 2 lần để đẩy lùi,<br>　　　rồi đánh 3 lần để hất tung.<br><c5>Hỗ trợ:<c1>Tăng tốc độ đánh cho đồng đội.","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":96,"translation_vi":"Class: Battlers","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":97,"translation_vi":"Class: Somas","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":98,"translation_vi":"Class: Kampfs","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":99,"translation_vi":"Class: Gunners","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":100,"translation_vi":"Class: Darks","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":101,"translation_vi":"Class: Kampfs","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":102,"translation_vi":"Class: Somas","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":103,"translation_vi":"Class: Corps","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":104,"translation_vi":"Đội hình","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":105,"translation_vi":"Đổi 2 thành viên đồng hành","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":106,"translation_vi":"Đổi phong cách chiến đấu và Form","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":107,"translation_vi":"Điều trị thành viên bị thương đang chờ","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":108,"translation_vi":"Chọn phong cách chiến đấu (cách hành động)","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":109,"translation_vi":"Chọn Form (bộ kỹ năng)","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":110,"translation_vi":"Chọn thành viên muốn điều trị","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":111,"translation_vi":"Chọn thành viên","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":112,"translation_vi":"Đã điều trị","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":113,"translation_vi":"Đã bỏ thành viên 1","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":114,"translation_vi":"Đã bỏ thành viên 2","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":115,"translation_vi":"<c3>Class đã đạt Rank 2!<br><c1>Có thể chọn Form mới","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":116,"translation_vi":"<c3>Class đã đạt Rank 3!<br><c1>Có thể chọn Form mới","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":117,"translation_vi":"<c3>Class đã đạt Rank 4!<br><c1>Có thể chọn Form mới","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":118,"translation_vi":"Đang chờ","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":119,"translation_vi":"Người chơi điều khiển","status":"translated_draft"}
+{"resource":"data/menu/soltxt.dat","index":120,"translation_vi":"<c3>Đã mở khóa Idea!","status":"translated_draft"}
