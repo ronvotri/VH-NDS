@@ -1,0 +1,300 @@
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":792344,"translation_vi":"Đã hạ toàn bộ!","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":792893,"translation_vi":"Hạ Cannon Train!!","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":793324,"translation_vi":"Welt","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":793333,"translation_vi":"(Hạ <c3>Cannon Train</c> thôi!)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":793374,"translation_vi":"Idea","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":793381,"translation_vi":"(Mình sẽ hạ <c3>Cannon Train</c>!)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":793424,"translation_vi":"Millers","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":793433,"translation_vi":"(Xử <c3>Cannon Train</c> nào!)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":793474,"translation_vi":"Cadenza","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":793485,"translation_vi":"Jadis","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":793496,"translation_vi":"Einsatz","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":793509,"translation_vi":"Forte","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":793518,"translation_vi":"Granada","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":793529,"translation_vi":"(Kiểm tra <c3>kẻ địch</c> ban nãy thôi.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":793566,"translation_vi":"(Mình nên kiểm tra <c3>kẻ địch</c> ban nãy.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":793607,"translation_vi":"(Kiểm tra <c3>kẻ địch</c> ban nãy nhỉ.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":793646,"translation_vi":"(Kiểm tra <c3>kẻ địch</c> ban nãy vậy.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":793683,"translation_vi":"(Kiểm tra <c3>kẻ địch</c> lúc nãy vậy.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":793720,"translation_vi":"(Kiểm tra <c3>kẻ địch</c> lúc nãy thôi.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":793757,"translation_vi":"(Về <c5>thành phố cơ động</c> gặp <c3>đại tá Getze</c>\n　trước thôi.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":793827,"translation_vi":"(Mình nên về <c5>thành phố cơ động</c> gặp <c3>đại tá Getze</c>\n　trước đã.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":793903,"translation_vi":"(Về <c5>thành phố cơ động</c> gặp <c3>đại tá Getze</c>\n　một chuyến nhỉ.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":793975,"translation_vi":"(Quay về <c5>thành phố cơ động</c> gặp <c3>đại tá Getze</c>\n　trước vậy.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":798380,"translation_vi":"Welt","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":798389,"translation_vi":"(<c3>Đội trinh sát</c> không ở hướng này.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":798430,"translation_vi":"Idea","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":798437,"translation_vi":"(<c3>Đội trinh sát</c> không ở đây nhỉ.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":798480,"translation_vi":"Millers","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":798489,"translation_vi":"(<c3>Đội trinh sát</c> không ở hướng này rồi.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":798530,"translation_vi":"Cadenza","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":798541,"translation_vi":"Jadis","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":798552,"translation_vi":"Einsatz","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":798565,"translation_vi":"Forte","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":798574,"translation_vi":"Granada","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":798585,"translation_vi":"(<c3>Đội trinh sát</c> không ở phía này.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":798626,"translation_vi":"(Về <c5>thành phố cơ động</c> gặp <c3>đại tá Getze</c>\n　trước thôi.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":798696,"translation_vi":"(Mình nên về <c5>thành phố cơ động</c> gặp <c3>đại tá Getze</c>\n　trước đã.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":798772,"translation_vi":"(Về <c5>thành phố cơ động</c> gặp <c3>đại tá Getze</c>\n　một chuyến nhỉ.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":798844,"translation_vi":"(Quay về <c5>thành phố cơ động</c> gặp <c3>đại tá Getze</c>\n　trước vậy.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":802792,"translation_vi":"Đã hạ toàn bộ!","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":803341,"translation_vi":"Hạ Metal Walker!!","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":803644,"translation_vi":"Welt","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":803653,"translation_vi":"(Hạ <c3>kẻ địch</c> đằng kia thôi!)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":803690,"translation_vi":"Idea","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":803697,"translation_vi":"(Mình sẽ hạ <c3>kẻ địch</c> đằng kia!)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":803736,"translation_vi":"Millers","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":803745,"translation_vi":"(Xử <c3>kẻ địch</c> đằng kia nào!)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":803782,"translation_vi":"Cadenza","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":803793,"translation_vi":"Jadis","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":803804,"translation_vi":"Einsatz","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":803817,"translation_vi":"Forte","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":803826,"translation_vi":"Granada","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":803837,"translation_vi":"(Kiểm tra <c3>kẻ địch</c> ban nãy thôi.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":803874,"translation_vi":"(Mình nên kiểm tra <c3>kẻ địch</c> ban nãy.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":803915,"translation_vi":"(Kiểm tra <c3>kẻ địch</c> ban nãy nhỉ.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":803954,"translation_vi":"(Kiểm tra <c3>kẻ địch</c> ban nãy vậy.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":803991,"translation_vi":"(Kiểm tra <c3>kẻ địch</c> lúc nãy vậy.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":804028,"translation_vi":"(Kiểm tra <c3>kẻ địch</c> lúc nãy thôi.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":807740,"translation_vi":"Welt","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":807749,"translation_vi":"(Phải nhấn <c3>thanh điều khiển</c> thôi.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":807784,"translation_vi":"Idea","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":807791,"translation_vi":"(Mình phải nhấn <c3>thanh điều khiển</c>.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":807828,"translation_vi":"Millers","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":807837,"translation_vi":"(Phải nhấn <c3>thanh điều khiển</c> nhỉ.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":807874,"translation_vi":"Cadenza","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":807885,"translation_vi":"Jadis","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":807896,"translation_vi":"(Phải nhấn <c3>thanh điều khiển</c> vậy.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":807933,"translation_vi":"Einsatz","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":807946,"translation_vi":"Forte","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":807955,"translation_vi":"Granada","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":808157,"translation_vi":"Đến tầng 5?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":808178,"translation_vi":"Có\nKhông","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":808190,"translation_vi":"Welt","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":808199,"translation_vi":"(Phải tìm <c3>thanh điều khiển</c> thôi.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":808234,"translation_vi":"Idea","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":808241,"translation_vi":"(Mình phải tìm <c3>thanh điều khiển</c>.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":808278,"translation_vi":"Millers","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":808287,"translation_vi":"(Phải tìm <c3>thanh điều khiển</c> nhỉ.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":808324,"translation_vi":"Cadenza","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":808335,"translation_vi":"Jadis","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":808346,"translation_vi":"(Phải tìm <c3>thanh điều khiển</c> vậy.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":808383,"translation_vi":"Einsatz","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":808396,"translation_vi":"Forte","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":808405,"translation_vi":"Granada","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":811621,"translation_vi":"Đến tầng dưới cùng?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":811642,"translation_vi":"Có\nKhông","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":811748,"translation_vi":"Thang nâng Core","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":811761,"translation_vi":"Đây là thang nâng dẫn đến\nCore của pháo đài Grave.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":811811,"translation_vi":"Để kích hoạt, hãy vận hành\n<c3>bảng điều khiển</c> trên tầng này\nvà mở khóa an ninh.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":811909,"translation_vi":"Đến Core của pháo đài?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":811932,"translation_vi":"Có\nKhông","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":813156,"translation_vi":"Đã hạ toàn bộ!","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":813765,"translation_vi":"Hạ Kapellseele!!","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":813845,"translation_vi":"Đến phòng điều khiển Core?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":813870,"translation_vi":"Có\nKhông","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":815385,"translation_vi":"Đến tầng 5 của pháo đài?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":815410,"translation_vi":"Có\nKhông","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":817801,"translation_vi":"Đến tầng 2?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":817822,"translation_vi":"Có\nKhông","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":817834,"translation_vi":"Welt","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":817843,"translation_vi":"(Không có phản ứng――\n　Chắc đang ngừng hoạt động nhỉ.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":817887,"translation_vi":"Idea","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":817894,"translation_vi":"(Không có phản ứng――\n　Chẳng lẽ đang ngừng hoạt động?)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":817944,"translation_vi":"Millers","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":817953,"translation_vi":"(Chẳng có phản ứng gì nhỉ――\n　Chắc đang ngừng hoạt động.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":817999,"translation_vi":"Cadenza","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":818010,"translation_vi":"Jadis","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":818021,"translation_vi":"(Không có phản ứng――\n　Đang ngừng hoạt động sao?)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":818065,"translation_vi":"Einsatz","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":818078,"translation_vi":"Forte","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":818087,"translation_vi":"Granada","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":818153,"translation_vi":"Đến khu cách ly 1?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":818175,"translation_vi":"Có\nKhông","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":819673,"translation_vi":"Đến tầng 5 của pháo đài?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":819698,"translation_vi":"Có\nKhông","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":821849,"translation_vi":"Đến tầng 1?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":821870,"translation_vi":"Có\nKhông","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":821882,"translation_vi":"Welt","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":821891,"translation_vi":"(Không có phản ứng――\n　Chắc đang ngừng hoạt động nhỉ.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":821935,"translation_vi":"Idea","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":821942,"translation_vi":"(Không có phản ứng――\n　Chẳng lẽ đang ngừng hoạt động?)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":821992,"translation_vi":"Millers","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":822001,"translation_vi":"(Chẳng có phản ứng gì nhỉ――\n　Chắc đang ngừng hoạt động.)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":822047,"translation_vi":"Cadenza","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":822058,"translation_vi":"Jadis","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":822069,"translation_vi":"(Không có phản ứng――\n　Đang ngừng hoạt động sao?)<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":822113,"translation_vi":"Einsatz","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":822126,"translation_vi":"Forte","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":822135,"translation_vi":"Granada","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":822201,"translation_vi":"Đến tầng 3?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":822222,"translation_vi":"Có\nKhông","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":823705,"translation_vi":"Đến tầng dưới cùng của pháo đài?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":823730,"translation_vi":"Có\nKhông","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":825385,"translation_vi":"Đến tầng 2?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":825406,"translation_vi":"Có\nKhông","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":825481,"translation_vi":"Đến tầng 4?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":825502,"translation_vi":"Có\nKhông","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":828077,"translation_vi":"Đến tầng 3?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":828098,"translation_vi":"Có\nKhông","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":829681,"translation_vi":"Nhấn thanh điều khiển?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":829702,"translation_vi":"Có\nKhông","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":832220,"translation_vi":"Đặt công tắc 1","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":832234,"translation_vi":"Đặt công tắc 2","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":832248,"translation_vi":"Đặt công tắc 3","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":832262,"translation_vi":"Đặt công tắc 4","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":833233,"translation_vi":"Đến tầng 4?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":833254,"translation_vi":"Có\nKhông","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":833266,"translation_vi":"Thang nâng an ninh cao","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":833289,"translation_vi":"Đây là thang nâng an ninh cao\nđể đến khu cách ly 3.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":833344,"translation_vi":"Để kích hoạt, hãy nhấn\n<c3>thanh điều khiển màu xanh lá</c> trên tầng này\nđể mở khóa an ninh.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":833505,"translation_vi":"Đến khu cách ly 3?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":833527,"translation_vi":"Có\nKhông","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":833649,"translation_vi":"Nhấn thanh điều khiển?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":833670,"translation_vi":"Có\nKhông","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":833682,"translation_vi":"Còn <mf> thanh điều khiển","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":833707,"translation_vi":"Security Rod","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":833728,"translation_vi":"Thang nâng an ninh cao đến khu cách ly 3\nđã hoạt động.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":833783,"translation_vi":"Để kích hoạt thang nâng đến khu cách ly 3,\nhãy sử dụng thanh điều khiển này.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":836604,"translation_vi":"Đặt công tắc 1","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":836618,"translation_vi":"Đặt công tắc 2","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":836632,"translation_vi":"Đặt công tắc 3","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":836646,"translation_vi":"Đặt công tắc 4","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":836660,"translation_vi":"Đặt công tắc 5","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":837689,"translation_vi":"Đến khu cách ly 2?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":837711,"translation_vi":"Có\nKhông","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":837723,"translation_vi":"Thang nâng an ninh cao","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":837746,"translation_vi":"Đây là thang nâng an ninh cao\nđể đến khu cách ly 2.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":837801,"translation_vi":"Để kích hoạt, hãy nhấn\n<c3>thanh điều khiển màu xanh lá</c> trên tầng này\nđể mở khóa an ninh.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":838009,"translation_vi":"Nhấn thanh điều khiển?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":838030,"translation_vi":"Có\nKhông","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":838042,"translation_vi":"Còn <mf> thanh điều khiển","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":838067,"translation_vi":"Security Rod","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":838088,"translation_vi":"Thang nâng an ninh cao đến khu cách ly 2\nđã hoạt động.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":838143,"translation_vi":"Để kích hoạt thang nâng đến khu cách ly 2,\nhãy sử dụng thanh điều khiển này.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":838265,"translation_vi":"Đến tầng dưới cùng?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":838286,"translation_vi":"Có\nKhông","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":840524,"translation_vi":"Đặt công tắc 5","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":840538,"translation_vi":"Đặt công tắc 6","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":840552,"translation_vi":"Đặt công tắc 7","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":840566,"translation_vi":"Đặt công tắc 8","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":841437,"translation_vi":"Đến tầng 5?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":841458,"translation_vi":"Có\nKhông","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":843960,"translation_vi":"Đặt công tắc 1","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":843974,"translation_vi":"Đặt công tắc 2","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":843988,"translation_vi":"Đặt công tắc 3","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":844002,"translation_vi":"Đặt công tắc 4","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":844989,"translation_vi":"Đến phòng điều khiển Core?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":845014,"translation_vi":"Có\nKhông","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":845026,"translation_vi":"Thang nâng an ninh cao","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":845049,"translation_vi":"Đây là thang nâng an ninh cao\nđể đến khu cách ly 4.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":845104,"translation_vi":"Để kích hoạt, hãy nhấn\n<c3>thanh điều khiển màu xanh lá</c> trên tầng này\nđể mở khóa an ninh.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":845309,"translation_vi":"Nhấn thanh điều khiển?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":845330,"translation_vi":"Có\nKhông","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":845342,"translation_vi":"Còn <mf> thanh điều khiển","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":845367,"translation_vi":"Security Rod","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":845388,"translation_vi":"Thang nâng an ninh cao đến khu cách ly 4\nđã hoạt động.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":845443,"translation_vi":"Để kích hoạt thang nâng đến khu cách ly 4,\nhãy sử dụng thanh điều khiển này.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":845565,"translation_vi":"Đến khu cách ly 4?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":845587,"translation_vi":"Có\nKhông","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":848376,"translation_vi":"Thông tin","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":848395,"translation_vi":"Đã nhận được <c3>Chimera Heart</c>!<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":848489,"translation_vi":"Đi thang nâng số 1?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":848514,"translation_vi":"Có\nKhông","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":848585,"translation_vi":"Đi thang nâng số 2?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":848610,"translation_vi":"Có\nKhông","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":848681,"translation_vi":"Đi thang nâng số 3?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":848706,"translation_vi":"Có\nKhông","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":848777,"translation_vi":"Đi thang nâng số 4?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":848802,"translation_vi":"Có\nKhông","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":848873,"translation_vi":"Đi thang nâng số 5?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":848898,"translation_vi":"Có\nKhông","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":848969,"translation_vi":"Đi thang nâng số 6?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":848994,"translation_vi":"Có\nKhông","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":849065,"translation_vi":"Đi thang nâng số 7?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":849090,"translation_vi":"Có\nKhông","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":849161,"translation_vi":"Đi thang nâng số 8?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":849186,"translation_vi":"Có\nKhông","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":849257,"translation_vi":"Đi thang nâng số 9?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":849282,"translation_vi":"Có\nKhông","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":849353,"translation_vi":"Đến tầng 1 của pháo đài?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":849378,"translation_vi":"Có\nKhông","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":851821,"translation_vi":"Đi thang nâng số 1?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":851846,"translation_vi":"Có\nKhông","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":851917,"translation_vi":"Đi thang nâng số 2?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":851942,"translation_vi":"Có\nKhông","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":852013,"translation_vi":"Đi thang nâng số 3?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":852038,"translation_vi":"Có\nKhông","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":852109,"translation_vi":"Đi thang nâng số 4?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":852134,"translation_vi":"Có\nKhông","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":852205,"translation_vi":"Đi thang nâng số 5?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":852230,"translation_vi":"Có\nKhông","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":852301,"translation_vi":"Đi thang nâng số 6?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":852326,"translation_vi":"Có\nKhông","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":852397,"translation_vi":"Đi thang nâng số 7?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":852422,"translation_vi":"Có\nKhông","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":852493,"translation_vi":"Đi thang nâng số 8?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":852518,"translation_vi":"Có\nKhông","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":852589,"translation_vi":"Đi thang nâng số 9?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":852614,"translation_vi":"Có\nKhông","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":853937,"translation_vi":"Thành phố cơ động Audital – Khu chiến đấu","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":854665,"translation_vi":"Pháo đài Grave trang bị Soma Reactor","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":856624,"translation_vi":"Đại tá Getze","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":856637,"translation_vi":"Thưa nguyên soái <c3>Angst</c>.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":856662,"translation_vi":"Công tác chuẩn bị thử nghiệm vận hành\npháo đài Grave đã hoàn tất.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":856706,"translation_vi":"Nguyên soái Angst","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":856721,"translation_vi":"――Ừm.\nTiến hành đi.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":856749,"translation_vi":"Chuẩn bị khởi động <c3>Soma Reactor</c>.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":856784,"translation_vi":"Ceja","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":856791,"translation_vi":"Chuẩn bị khởi động Soma Reactor.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":856822,"translation_vi":"Khởi động!","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":856830,"translation_vi":"Đang khởi động Soma Reactor!<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":856864,"translation_vi":"Âm thanh hay đấy. Mạnh mẽ\nnhư hiện thân của Audital chúng ta vậy.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":856934,"translation_vi":"Vâng.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":856941,"translation_vi":"Nhiệt độ lõi lò và nguồn điện cung cấp\ncó vẻ đều ổn định.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":856991,"translation_vi":"Soma Reactor, cỗ máy năng lượng\nvượt xa Soma Cage.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":857047,"translation_vi":"Giờ đây ảnh hưởng của Audital\ntrên khắp Barnea sẽ càng lớn mạnh.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":857105,"translation_vi":"Đại tá <c3>Getze Mission</c>,\nanh đã làm rất tốt.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":857155,"translation_vi":"Tôi không dám nhận lời khen ấy.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":857166,"translation_vi":"Nhưng\ntất cả là nhờ ý tưởng của ngài.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":857208,"translation_vi":"Việc phát triển Soma Reactor vốn bế tắc\nđã tiến triển vượt bậc,","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":857266,"translation_vi":"nhờ thiết bị điều khiển Soma kiểu mới\nmà ngài đề xuất.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":857310,"translation_vi":"Nếu không có nó,\nGrave sẽ không thể hoạt động.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":857364,"translation_vi":"Khỏi nịnh ta.\nNào, tiếp theo cuối cùng cũng đến lúc――<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":857404,"translation_vi":"!?\nChuyện gì xảy ra vậy!?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":857428,"translation_vi":"Không rõ ạ!\nReactor đột nhiên mất kiểm soát!","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":857474,"translation_vi":"Plectrum","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":857487,"translation_vi":"Nhiệt độ lõi lò đang tăng vọt!<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":857523,"translation_vi":"Mã dừng khẩn cấp Reactor đâu!? <wc15>\nThử chưa!?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":857583,"translation_vi":"Chúng tôi đã thử nhiều lần,\nnhưng nó hoàn toàn không nhận tín hiệu dừng!","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":857650,"translation_vi":"Đại tá Mission,\ncứ thế này có nguy cơ lõi lò bị nóng chảy!","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":857701,"translation_vi":"Luthier","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":857710,"translation_vi":"Nhiệt độ lõi lò vượt giới hạn!\nƯớc tính còn 3 phút trước khi vỏ ngoài nóng chảy!","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":857769,"translation_vi":"Đại tá! Nhìn ngoài cửa sổ! <wc15>\nGrave đang――!","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":857814,"translation_vi":"C-cái――\nSao có thể thế này――<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":858345,"translation_vi":"Benes Cocoon","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":859288,"translation_vi":"Adonis","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":859313,"translation_vi":"Có chuyện gì vậy,\nAdonis?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":859338,"translation_vi":"Chìa khóa――<wc30>\nCó vẻ Apocrypha đã bắt đầu hoạt động.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":859388,"translation_vi":"Cái ở <c3>Quint Temple</c> ấy à?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":859426,"translation_vi":"Hay là cái <c3>Chernobog</c> đang giữ?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":859473,"translation_vi":"Không, là Apocrypha duy nhất\nmà chúng ta chưa xác định được vị trí――","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":859525,"translation_vi":"Nơi đó là―― <wc30>Audital.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":859561,"translation_vi":"Audital.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":859578,"translation_vi":"Nơi <c3>Ambicon</c> từng\nđến trinh sát ấy nhỉ?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":859629,"translation_vi":"Ambicon","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":859642,"translation_vi":"Khi tại hạ trinh sát ở đó,\nhọ đang xây dựng một pháo đài khổng lồ,","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":859696,"translation_vi":"nhưng không cảm nhận được dấu vết của Apocrypha.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":859738,"translation_vi":"<c3>Fedelta</c>, Ambicon, <c3>Goode</c>.\nTa sẽ đến Audital.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":859816,"translation_vi":"Fedelta","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":859827,"translation_vi":"Đến Audital ư――<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":859860,"translation_vi":"Khụ――! <wc30>\nUôôô!<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":861120,"translation_vi":"Fedelta","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":861131,"translation_vi":"Đợi đã, Adonis!","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":861155,"translation_vi":"Cậu biết nếu bây giờ cử động\nthì chuyện gì sẽ xảy ra, đúng không!?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":861204,"translation_vi":"Goode","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":861211,"translation_vi":"To chuyện đấy nhá～.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":861244,"translation_vi":"Adonis","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":861253,"translation_vi":"Các ngươi cứ đến Quint Temple trước đi.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":861290,"translation_vi":"――Apocrypha là của ta!\nTa không thể để lũ con người hèn mọn tùy ý làm gì nó!<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":861358,"translation_vi":"Này, khoan!\nAdonis ơi!!<ed>","status":"draft_needs_context"}
