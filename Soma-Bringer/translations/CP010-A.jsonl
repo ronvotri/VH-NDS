@@ -38,7 +38,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1605569,"translation_vi":"Đến tầng dưới tháp nam?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1605592,"translation_vi":"Có\nKhông","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1606788,"translation_vi":"Đã hạ toàn bộ!","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1607357,"translation_vi":"Hạ Svarog!!","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1607357,"translation_vi":"Hạ Svarobog!!","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1607437,"translation_vi":"Đến tầng dưới tháp tây?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1607460,"translation_vi":"Có\nKhông","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1608772,"translation_vi":"Đã hạ toàn bộ!","status":"draft_needs_context"}
@@ -103,7 +103,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1646347,"translation_vi":"Monica, kiểm tra tình hình bên ngoài giúp tôi được không?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1646386,"translation_vi":"Monica","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1646393,"translation_vi":"Vâng.<wc30>\nKhởi động cảm biến bên ngoài――<ed>","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1646431,"translation_vi":"Nhiệt độ và áp suất bên ngoài đều trong giới hạn bình thường.\nCó thể lên bờ.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1646431,"translation_vi":"Nhiệt độ và áp suất bên ngoài đều trong giới hạn bình thường.\nCó thể rời tàu.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1646475,"translation_vi":"Vậy à.\nTôi hiểu rồi.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1646495,"translation_vi":"Orpheus","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1646508,"translation_vi":"Ta đã tích trữ năng lượng trong lò động lực.\nTừ giờ chắc có thể dịch chuyển thêm vài lần nữa.","status":"draft_needs_context"}
@@ -172,7 +172,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1655082,"translation_vi":"Sinh vật đến từ thế giới bên ngoài à.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1655105,"translation_vi":"Hóa ra họ không phải tà thần\nnhư lời truyền thuyết.<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1655159,"translation_vi":"Cadenza","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1655170,"translation_vi":"Định kiến từ một phía của chúng ta,\nhoặc lịch sử đã bị bóp méo―― nhỉ.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1655170,"translation_vi":"Định kiến một phía từ chính chúng ta,\nhay thậm chí là sự thật bị bóp méo―― nhỉ.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1655231,"translation_vi":"Họ có phải những sinh vật hung hãn không? ","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1655259,"translation_vi":"Không.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1655268,"translation_vi":"Vì không có thân xác,\nkhi ở mặt đất họ cần đến sự giúp đỡ của con người,","status":"draft_needs_context"}

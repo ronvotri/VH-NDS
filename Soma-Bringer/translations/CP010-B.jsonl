@@ -37,7 +37,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1660033,"translation_vi":"Hừm, ra là vậy à.\nHiểu rồi.<wc15> Thì ra là thế.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1660089,"translation_vi":"C-chị sao thế! ","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1660107,"translation_vi":"Không, chẳng có gì――<wc15>\nHí hí hí hí.","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1660141,"translation_vi":"Eo, cười gì mà gian thế.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1660141,"translation_vi":"Ôi, cười gì mà mờ ám thế.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1660164,"translation_vi":"Thế còn chị Millers thì sao?\nChị nói thử xem nào. ","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1660207,"translation_vi":"C-<wc15>cái gì cơ?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1660230,"translation_vi":"Đội trưởng ấy―― <wc15>chị thích anh ấy đúng không? ","status":"draft_needs_context"}
@@ -69,8 +69,8 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1663064,"translation_vi":"Tớ cứ tưởng Idea trạc tuổi tớ,\nhóa ra cậu lớn tuổi hơn tớ nhiều lắm cơ đấy! ","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1663137,"translation_vi":"Welt――","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1663150,"translation_vi":"Ơ, t-tớ xin lỗi.<wc30>\nTớ không có ý gì kỳ quặc đâu.","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1663204,"translation_vi":"Chỉ là công nghệ có thể khiến con người\nngủ suốt một khoảng thời gian dài như thế,","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1663254,"translation_vi":"công nghệ của Cremona\nđúng là đáng kinh ngạc.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1663204,"translation_vi":"Chỉ là có thể khiến con người\nngủ suốt một khoảng thời gian dài như thế,","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1663254,"translation_vi":"tớ thấy công nghệ của Cremona\nthật đáng kinh ngạc.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1663304,"translation_vi":"Con người――<wc30>\nỪm―― có lẽ là vậy.<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1663353,"translation_vi":"――Idea?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1663366,"translation_vi":"Orpheus","status":"draft_needs_context"}
@@ -153,7 +153,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1671430,"translation_vi":"Jadis","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1671441,"translation_vi":"Hóa ra đó là trận chiến để bảo vệ\nthứ sức mạnh đã đánh cắp từ thần linh.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1671497,"translation_vi":"Rồi Arethia\nbị trục xuất khỏi mặt đất này――","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1671547,"translation_vi":"――Nghe thật vô nghĩa làm sao.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1671547,"translation_vi":"――Nghe sao mà trống rỗng quá.<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1671578,"translation_vi":"Gigirion ở dãy núi Zorya\nlà kẻ sống sót từ thời đó sao――? ","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1671635,"translation_vi":"Ừm.\nKhông chỉ Gigirion đâu.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1671667,"translation_vi":"Cả chủng tộc cổ mà các ngươi gọi là Marcato nữa,","status":"draft_needs_context"}

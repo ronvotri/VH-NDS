@@ -60,10 +60,10 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1711887,"translation_vi":"Ra vậy.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1711900,"translation_vi":"Đó là nơi bố tớ cả đời muốn đến\nmà chưa thực hiện được.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1711948,"translation_vi":"Một lục địa nằm\nrất xa về phía nam lục địa Barnea.","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1711992,"translation_vi":"Nguồn gốc tên Bel Canto ấy,\nnghe nói có nghĩa là nơi loài người ra đời.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1711992,"translation_vi":"Nghe nói cái tên Bel Canto\ncó nghĩa là nơi loài người ra đời.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1712050,"translation_vi":"Nơi loài người―― <wc15>ra đời.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1712076,"translation_vi":"Nghe nói nơi ấy có thiên nhiên rộng lớn, hùng vĩ\nđến mức Barnea chẳng thể sánh được.","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1712154,"translation_vi":"Vậy sao―― <wc30>Quê hương của loài người.\nTớ cũng muốn đến đó―― <wc30>một lần.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1712154,"translation_vi":"Vậy sao―― <wc30>Nơi loài người ra đời.\nMuốn đến đó quá―― <wc30>tớ cũng muốn.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1712232,"translation_vi":"Đi thôi, Idea! \nHai đứa mình cùng đi!","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1712260,"translation_vi":"Hả? <wc15>\nĐược sao?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1712282,"translation_vi":"Tất nhiên là được rồi.\nVả lại, ở một vùng đất xa xôi như thế,","status":"draft_needs_context"}
@@ -133,7 +133,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1719030,"translation_vi":"Chúng ta đến được đây\nlà nhờ mọi người hợp sức với nhau, đúng không?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1719085,"translation_vi":"Này.\nĐừng giành lời thoại của tôi chứ.<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1719129,"translation_vi":"Mọi người――<wc30>\nCảm ơn mọi người――","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1719161,"translation_vi":"Thế nên,\ncứ thoải mái dựa vào bọn tớ nhé, Idea.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1719161,"translation_vi":"Thế nên,\ncậu cứ yên tâm dựa vào mọi người nhé, Idea.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1719211,"translation_vi":"Tớ hiểu rồi――<wc30>\nTớ sẽ làm vậy.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1719243,"translation_vi":"Ừm.<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1719254,"translation_vi":"Đội trưởng, mau lên thôi ạ!","status":"draft_needs_context"}
@@ -175,15 +175,15 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1723203,"translation_vi":"Welt","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1723212,"translation_vi":"Không đúng! \nCác ngươi nói sai rồi!","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1723238,"translation_vi":"Welt!?","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1723252,"translation_vi":"Nhìn bộ mặt vui vẻ của các ngươi――<wc30>\ngiờ ta hiểu rồi!","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1723252,"translation_vi":"Nhìn vẻ mặt hớn hở của các ngươi――<wc30>\ngiờ tôi hiểu rồi!","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1723299,"translation_vi":"Anh Eleos\nkhông trở thành kẻ giống các ngươi","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1723349,"translation_vi":"không phải vì anh ấy là đồ lỗi,\ncũng chẳng phải vì sợ sức mạnh.","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1723397,"translation_vi":"Vì anh ấy vẫn còn giữ được tâm hồn con người,\nvẫn trân trọng tình bạn với anh Cadenza,","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1723397,"translation_vi":"Vì anh ấy vẫn giữ được tâm hồn con người,\nvẫn còn những tình cảm tốt đẹp dành cho anh Cadenza,","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1723457,"translation_vi":"nên\nanh ấy mới ra đi với gương mặt thanh thản như vậy!<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1723505,"translation_vi":"Các ngươi\nbị sức mạnh Soma chiếm đoạt","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1723547,"translation_vi":"đâu phải vì lời nguyền của Arethia!","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1723585,"translation_vi":"Mà vì\nvốn dĩ các ngươi đã có tâm địa như thế!","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1723629,"translation_vi":"Vì các ngươi có tâm hồn yếu đuối, dễ khuất phục trước sức mạnh!<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1723629,"translation_vi":"Vì tâm hồn các ngươi quá yếu đuối, đã khuất phục trước sức mạnh!<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1723668,"translation_vi":"Ôi, đáng sợ quá.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1723679,"translation_vi":"Thế này chẳng khác nào\nmột trận báo thù cho Eleos nhỉ?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1723723,"translation_vi":"Được thôi, ta sẽ tiếp các ngươi.<ed>","status":"draft_needs_context"}

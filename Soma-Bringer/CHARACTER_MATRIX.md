@@ -1,4 +1,4 @@
-# Soma Bringer — Ma trận nhân vật và ngôi xưng v0.6
+# Soma Bringer — Ma trận nhân vật và ngôi xưng v0.7
 Quy chuẩn biên tập, không phải mapping speaker từ bytecode. 8 tên chính theo Nintendo; cách xưng hô Việt là lựa chọn biên tập, cập nhật theo cảnh. Không suy tuổi hay tình cảm chưa xác nhận.
 
 | JP | EN | Vai trò và giọng | Xưng hô |
@@ -93,3 +93,10 @@ Nếu speaker/listener/nhánh chưa rõ, giữ needs_context, ghi khóa và cả
 - Raban dùng ta/con hoặc ta/ngươi theo tình huống với Idea; khi nhớ lại hội nghị các Master dùng tôi/các ngài. Giữ sự khác biệt giữa mục tiêu ông tự tuyên bố và lời cáo buộc của Adonis/Fedelta. Raban thừa nhận mình đã chết, tồn tại nhờ Apocrypha; không dịch thành người sống bình thường (1506350–1506581).
 - Fedelta nữ tính, châm chọc, dùng ta/cô hoặc ta/cậu với đối thủ; với đồng bọn giữ tôi/cậu theo cảnh. Ambicon trang trọng, thích ví von sân khấu và nói 'chúng ta' khi nói về nhóm; Goode kéo dài âm theo nguyên tác. Viola/VIOLA Unit là hệ thống điều khiển Cremona, thiết bị bị phá hủy chỉ là đầu cuối (1486457–1486555, 1529378–1529424); giữ cô ấy khi nói về hình tượng nhân vật, không tự gán thân phận người thật.
 - Idea–Welt giữ tớ/cậu ở cảnh 1438844–1440047 và 1523556–1523691; khi báo cáo vẫn tôi/đội trưởng. Orpheus giữ ta, nàng/con tùy sắc thái đã có; hạn chế đổi xưng hô vô cớ. Không dùng hiểu biết về nguồn gốc Idea để tiết lộ trước thời điểm trong thoại.
+
+## Điều chỉnh CP010: Cremona / Floating Continent Zain / Soma Palace
+- Idea và Adonis là hai sinh mệnh nhân tạo tượng trưng cho ý chí của Master Cage, khác với năm Apocrypha tượng trưng cho sức mạnh (1680957–1681380). Phân biệt lời Idea kể với Welt lúc chưa tiết lộ sự thật ở 1662660–1663304 và lời xác nhận sau đó. Không tự thêm tình tiết hoặc gọi họ là người Cremona sống sót như một sự thật.
+- Orpheus Ratio: là một Anti-Master Cage; đã lập giao ước với Welt Neugier chứ không phải Idea (1742724–1742766, 1746854–1747401). Giữ ta/nàng với Idea, ta/ngươi hoặc ta/cậu với Welt tùy mức độ trang trọng, không gán tình cảm. Hai tên đầy đủ có chính tả EN tạm theo katakana.
+- Eleos: ở cảnh Umbras giả vờ tỉnh lại, đổi giọng từ tôi/cậu sang ta/ngươi khi vạch mặt (1692825–1693661). Cadenza vẫn gọi cậu; Millers động viên để bạn được yên nghỉ, không biến thành lời mỉa mai. Welt phản bác lời Umbras về Eleos (1723299–1723629), giữ đây là nhận định của nhân vật.
+- Welt kể bố từng là cục trưởng Cục Khảo sát Di tích chính phủ Barnea, mê phiêu lưu và cả đời muốn đến Bel Canto (1711626–1712541). Cảnh 1712232–1712702 giữ tớ/cậu, không thêm lời tỏ tình. Idea giấu tình trạng suy yếu để không khiến cả đội lo; giữ cảm xúc đồng đội trong cảnh 1717616–1719515.
+- Millers–Einsatz–Ishtar: câu trêu chọc 1660230–1660374 gợi ý tình cảm, chưa xác nhận quan hệ chính thức; không tự kết luận ai đang yêu ai. Viola dùng tôi/cô, lịch sự và có trách nhiệm; giọng nghiêm trang ở cảnh giải thích lịch sử.

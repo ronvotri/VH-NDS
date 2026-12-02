@@ -2,7 +2,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1725669,"translation_vi":"Hì hì, nghe thấy rồi chứ?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1725697,"translation_vi":"Kìa,\nArethia đã đến rất gần rồi.<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1725745,"translation_vi":"Adonis đang ở ngay phía trên,\ntại <c5>trung tâm Soma Palace</c>.","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1725799,"translation_vi":"Mời vào. Ta sẽ cho các ngươi xem\nmột màn trình diễn tuyệt vời từ hàng ghế VIP.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1725799,"translation_vi":"Mời vào. Ta sẽ cho các ngươi xem\nmột màn trình diễn tuyệt vời từ hàng ghế danh dự.<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1729752,"translation_vi":"Fedelta","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1729763,"translation_vi":"Có vẻ các ngươi đến kịp buổi diễn rồi nhỉ.<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1729802,"translation_vi":"Goode","status":"draft_needs_context"}
@@ -20,7 +20,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1730160,"translation_vi":"Chết tiệt! Tinh thể điều khiển\nđã rơi vào tay hắn rồi sao!<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1730221,"translation_vi":"Idea","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1730228,"translation_vi":"Adonis――<wc30>\nHãy ngăn Arethia lại đi!","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1730270,"translation_vi":"Cậu không nghe thấy sao? \nTiếng than khóc ấy của những người bị cướp mất nguồn sống.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1730270,"translation_vi":"Cậu không nghe thấy sao? \nTiếng than khóc của những sinh linh bị cướp mất nguồn sống.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1730333,"translation_vi":"Anh không cần phải\nthực hiện mong muốn của Arethia đâu.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1730391,"translation_vi":"Có lẽ là vậy.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1730410,"translation_vi":"Nhưng tôi đã chấp nhận\ný chí của Arethia rồi.","status":"draft_needs_context"}
@@ -74,7 +74,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1738140,"translation_vi":"Welt,<wc15> mọi người,<wc30> xin lỗi nhé――","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1738183,"translation_vi":"Được rồi là sao――<wc30>\nXin lỗi là sao chứ――","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1738221,"translation_vi":"Tại sao――<wc30> Tại sao cậu lại xin lỗi! \n<wc15>Idea ơi! <ed>","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1738280,"translation_vi":"Uwaa!!","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1738280,"translation_vi":"Áaaaa!!","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1738294,"translation_vi":"Forte","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1738303,"translation_vi":"Idea――!!<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1742248,"translation_vi":"Welt","status":"draft_needs_context"}
@@ -89,7 +89,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1742461,"translation_vi":"Khoan khoan đã nào! \nLần này lại phải chiến đấu với Idea sao!?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1742531,"translation_vi":"Orpheus!?<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1742552,"translation_vi":"Đừng lo.\nTa chỉ mượn cơ thể của Idea mà thôi.","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1742592,"translation_vi":"Để cùng chiến đấu với các ngươi\nvà hoàn thành sứ mệnh của chính ta.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1742592,"translation_vi":"Để cùng chiến đấu với các ngươi\nvà hoàn thành vai trò được giao cho ta.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1742654,"translation_vi":"Sứ mệnh?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1742661,"translation_vi":"Đúng vậy, Welt.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1742680,"translation_vi":"Đã đến lúc ta\ngiao toàn bộ sức mạnh cho ngươi.","status":"draft_needs_context"}
@@ -109,8 +109,8 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1743230,"translation_vi":"Idea――? <wc30>\nLà Idea sao!?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1743270,"translation_vi":"(Sức mạnh của cậu là sức mạnh của Orpheus.)","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1743303,"translation_vi":"(Chính Orpheus\n　là <c3>Anti-Master Cage</c>.)","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1743357,"translation_vi":"(Một khối Soma nhân tạo\n　được tạo ra để làm cơ chế an toàn)","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1743403,"translation_vi":"(phòng trường hợp những Master Cage như bọn tớ\n　mất kiểm soát.)","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1743357,"translation_vi":"(Để phòng trường hợp các Master Cage như bọn tớ\n　mất kiểm soát,)","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1743403,"translation_vi":"(anh ấy là khối Soma nhân tạo\n　được chế tạo làm cơ chế an toàn.)","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1743449,"translation_vi":"(Từ khi gặp cậu ở di tích Amati,\n　Orpheus đã luôn quan sát cậu)","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1743513,"translation_vi":"(để xác định xem cậu có thể trở thành\n　người đủ khả năng sử dụng sức mạnh của anh ấy không.)","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1743587,"translation_vi":"Sao cơ――<ed>","status":"draft_needs_context"}
@@ -131,7 +131,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1746317,"translation_vi":"Đúng vậy.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1746324,"translation_vi":"Cô là một sinh mệnh nhân tạo\nđược tạo ra bằng kỹ thuật do Arethia truyền lại.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1746388,"translation_vi":"Vốn dĩ Arethia đã đi vào ngõ cụt\ntrong quá trình tiến hóa của loài mình,","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1746460,"translation_vi":"và cô lẽ ra được sinh ra để làm thân xác mới cho họ.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1746460,"translation_vi":"để trở thành thân xác mới của họ.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1746497,"translation_vi":"Nhưng con người thời đó\nbị dục vọng kiểm soát Soma chi phối,","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1746561,"translation_vi":"nên đã trục xuất tinh thần của Arethia ra ngoài vũ trụ,","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1746596,"translation_vi":"chỉ để lại sức mạnh của họ\nvà thân xác dùng làm vật chứa trên mặt đất.","status":"draft_needs_context"}
@@ -145,8 +145,8 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1746964,"translation_vi":"Việc tiếp xúc với ta chỉ là cơ duyên\ngiúp nàng sử dụng được sức mạnh đó.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1747028,"translation_vi":"Tại sao đến giờ anh mới nói?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1747054,"translation_vi":"Có hai lý do.","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1747070,"translation_vi":"Một là vì sự thức tỉnh của nàng và Adonis\nchưa hoàn chỉnh, ta muốn biết hai người có trở thành kẻ thù của chúng ta――","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1747134,"translation_vi":"Không,\ncủa thế giới này hay không.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1747070,"translation_vi":"Một là vì sự thức tỉnh của nàng và Adonis\nchưa hoàn chỉnh, ta muốn xem hai người có trở thành mối họa cho chúng ta――","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1747134,"translation_vi":"Không,\ncho thế giới này hay không.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1747194,"translation_vi":"Ngay khi thức tỉnh, Adonis đã bị ảnh hưởng\nbởi ý thức của một người đàn ông bị dã tâm chi phối.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1747266,"translation_vi":"Là Master Raban phải không――? <wc30>\nCòn lý do thứ hai?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1747318,"translation_vi":"Welt――","status":"draft_needs_context"}
@@ -170,8 +170,8 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1748119,"translation_vi":"Tôi,<wc30> đúng không――","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1748146,"translation_vi":"Nếu tôi và Arethia hợp nhất\nthì anh sẽ――","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1748192,"translation_vi":"Ta xin lỗi.","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1748203,"translation_vi":"Ta là Anti-Master Cage được tinh chỉnh\nđặc biệt theo bước sóng Soma của nàng,","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1748265,"translation_vi":"để đối phó với nàng.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1748203,"translation_vi":"Ta được tinh chỉnh đặc biệt\ntheo bước sóng Soma mà nàng phát ra,","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1748265,"translation_vi":"ta là một Anti-Master Cage được thiết kế như vậy.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1748290,"translation_vi":"Nếu Arethia chỉ hợp nhất với Adonis","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1748323,"translation_vi":"thì ta vẫn\nkhông thể tiêu diệt nó.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1748365,"translation_vi":"Nhưng nếu nó cũng hợp nhất với nàng,\nsức mạnh của ta sẽ được phát huy.","status":"draft_needs_context"}
