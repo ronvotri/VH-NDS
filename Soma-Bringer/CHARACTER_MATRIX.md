@@ -1,4 +1,4 @@
-# Soma Bringer — Ma trận nhân vật và ngôi xưng v0.1
+# Soma Bringer — Ma trận nhân vật và ngôi xưng v0.2
 Quy chuẩn biên tập, không phải mapping speaker từ bytecode. 8 tên chính theo Nintendo; cách xưng hô Việt là lựa chọn biên tập, cập nhật theo cảnh. Không suy tuổi hay tình cảm chưa xác nhận.
 
 | JP | EN | Vai trò và giọng | Xưng hô |
@@ -35,7 +35,7 @@ Jadis–Einsatz có thể gọi tên/tôi-cậu khi riêng tư nếu thoại có
 | モニカ | Monica | Thủy thủ đoàn; tôi/tên/chức vụ; tên EN tạm |
 | ブリキ | Blik | Robot xưởng; lược chủ ngữ hoặc tôi/bạn; guide EN |
 | ニー | Nie | Chủ shop; tôi/bạn; guide EN |
-| イシュタル | Ishtar | Giám sát viên; tôi/tên/chức vụ; có quan hệ chị em với Millers, chưa xác định cách gọi theo vai vế |
+| イシュタル | Ishtar | Giám sát viên; tôi/tên/chức vụ; chị ruột Millers (xác nhận CP004); trong công vụ tôi – chức vụ/tên, nói riêng chị – em |
 | アドニス | Adonis | Nhân vật bí ẩn liên quan Apocrypha; tôi/tên, ta/ngươi chỉ khi sắc thái gốc yêu cầu |
 | フェデルタ | Fedelta | Nhóm Adonis; tôi/tên, chưa khóa giọng |
 | アンビシオン | Ambicon | Nhóm Adonis; tôi/tên, alias tra cứu Ambition/Ambicion |
@@ -53,7 +53,7 @@ Các offset decimal thuộc data/cf/scda.sd, chỉ là ứng viên cạnh nhau, 
 - 513384–513845: Jadis quở trách, Forte trêu, Cadenza hòa giải.
 - 515706–515949: Einsatz và lệnh tác chiến, cần giữ giọng nghiêm.
 - 448819–449537: Idea nói về mất ký ức và đồng đội, giữ dịu dàng.
-- 456071: câu nhắc Millers–Ishtar là chị em; chưa khóa ai là chị.
+- 456071 và 680288–680380, 683618–683839: Ishtar là chị của Millers. Millers từng bảo vệ chị, hai chị em mồ côi và lớn lên ở Downtown Amati. Trước khi cảnh tiết lộ xảy ra không tự thêm xưng hô chị/em vào lời thoại công vụ.
 - 477930–503145: tutorial, HP/SP/EXP, CP/AP và Break.
 
 ## Nguồn đối chiếu
@@ -64,3 +64,8 @@ Các offset decimal thuộc data/cf/scda.sd, chỉ là ứng viên cạnh nhau, 
 - JP glossary https://w.atwiki.jp/somabri/pages/119.html
 - Tên phụ tham khảo https://nintendo.fandom.com/wiki/Category:Characters_in_Soma_Bringer
 Nếu speaker/listener/nhánh chưa rõ, giữ needs_context, ghi khóa và cảnh; không khóa bản dịch tạm.
+
+## Điều chỉnh CP004
+- Millers với bà Ada: cháu – bà; Ada gọi Millers cháu, xưng bà. Hai người quen nhau từ thời Millers còn bé (680006–681115). Millers với Ishtar lúc nói chuyện riêng: em/chị; khi tác chiến vẫn gọi theo chức vụ/tên nếu nguồn không bộc lộ quan hệ.
+- Welt với Idea: có thể tớ/cậu ở đoạn đời thường đã bớt xa lạ; Idea vẫn tôi khi nói chuyện với đội trưởng và chưa xác định hoàn toàn cách xưng thân mật. Không áp anh/em theo tình cảm giả định.
+- Orpheus: lời trang trọng, cổ kính vừa đủ; ta – các ngươi/nhóc/nàng chỉ theo sắc thái câu, ưu tiên ta – ngươi khi nói từ vị thế thực thể cổ, không thêm mắng chửi. Adonis: tôi/ta tùy đối tượng; giữ tự tin, có thể khinh miệt khi nguyên văn thể hiện.

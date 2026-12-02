@@ -9,3 +9,9 @@
 - Không có bản EN thương mại dùng làm chuẩn. Ưu tiên tên chính Nintendo, tham khảo bản cộng đồng DarthNemesis 2009-02-02. Mục provisional là tên EN dự kiến, cần kiểm chứng chính tả trong patch/guide; không tự nhận là chính thức. Dịch từ nguồn Nhật, không sao chép kịch bản EN.
 Nguồn: https://gbatemp.net/threads/soma-bringer-open-translation.78947/ ; https://wiki.gbatemp.net/wiki/Soma_Bringer_Translation_A ; https://wiki.gbatemp.net/wiki/Soma_Bringer_Translation_H ; https://wiki.gbatemp.net/wiki/Soma_Bringer_Translation_C ; https://gamefaqs.gamespot.com/boards/943692-soma-bringer/42018940 .
 Đọc BAN_GIAO_KY_THUAT.md, PROMPT_CLOUD.md, QA_CHECKLIST.md từ ZIP. Phân loại và xác nhận font/importer trước khi dịch hàng loạt; có thể thử nháp độc lập. Không upload ROM hoặc toàn bộ text dump lên repo public.
+
+## Chất lượng trước số lượng (yêu cầu 02/12/2026)
+- Mỗi phiên ưu tiên nhiều cụm cảnh hoàn chỉnh hơn, không áp quota cứng theo số dòng. Đọc nguồn Nhật theo mạch, ghi lại chuyển cảnh/ngôi xưng, không rút gọn ý để chạy KPI.
+- Rà nghĩa, người nói/người nghe, nguyên nhân–kết quả, cảm xúc, số liệu, thuật ngữ và tên English theo cụm trước khi lưu. Gen Z chỉ xuất hiện nơi đúng cá tính. Không đùa vào cảnh nghiêm hoặc tình cảm.
+- Kiểm tra danh sách khóa và token trực tiếp từ file nguồn; giữ cả ruby [...] chưa giải mã, không tự xóa. Lỗi token phải sửa hoặc chuyển review ngoài overlay. Candidate rác/debug chuyển needs_structure_review, không tính số đã dịch. Tên chưa có đối chiếu EN và speaker chưa rõ phải đánh dấu provisional/needs_context.
+- Báo riêng số bản ghi có dịch, nhãn tên, keep/review và mức QA ngôn ngữ/QA kỹ thuật. Kiểm tra tag không đồng nghĩa bản dịch đã hoàn hảo. Không đếm trùng hoặc tuyên bố đã test trong game khi chưa thực hiện.
