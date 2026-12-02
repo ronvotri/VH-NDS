@@ -40,6 +40,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":563098,"translation_vi":"Nên dù tôi là người Naval,\ntôi chẳng liên quan gì đến Audital đâu.\nChuyện này phải nói cho rõ mới được――<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":563420,"translation_vi":"Leste","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":563427,"translation_vi":"À, bạn đấy à.\nThật ra tôi đang có chuyện khó xử――","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":563473,"translation_vi":"<c5>Gabon Cavern</c> ấy, cuối cùng cũng dọn xong\nđống đá sập chặn lối ra vào,","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":563551,"translation_vi":"nhưng khi kiểm tra xem bên trong có bất thường không,\ntôi bất ngờ bị quái vật tấn công.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":563617,"translation_vi":"Lúc đó, tôi đánh rơi\n<c3>tấm ảnh quý</c> mà bố tặng cho mình.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":563689,"translation_vi":"Một mình tôi không đủ sức quay lại lấy――\nXin đấy, bạn lấy giúp tôi được không?","status":"draft_needs_context"}
@@ -79,6 +80,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":567635,"translation_vi":"À, em chia một ít nước này nhé.\nXin hãy nhận lấy.<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":567689,"translation_vi":"Mẹ em đã khỏe hẳn rồi ạ.\nEm thật sự cảm ơn rất nhiều!<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":570836,"translation_vi":"Ada","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":570843,"translation_vi":"Ở <c5>Palma Cave</c> phía đông,\nchắc Groma đang tìm đá tu sửa đấy.<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":570917,"translation_vi":"Downtown chẳng có tiền đâu――\nNăng lượng Soma dùng ở đây\nlà phần dư được chuyển từ khu phố xuống đấy.<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":571076,"translation_vi":"Tony","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":571083,"translation_vi":"Ở đây cấm người ngoài vào nhé?<ed>","status":"draft_needs_context"}
@@ -188,6 +190,8 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":587181,"translation_vi":"Tôi thuộc tộc Chimpani.\nLàm nghề trộm cướp cũng vất vả hơn tưởng tượng đấy.<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":587232,"translation_vi":"Bạn muốn nghe gợi ý nào?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":587257,"translation_vi":"Bia mộ\nKhi thoát game\nHòm có sẵn và hòm rơi\nMagic Item\nMàu hòm báu vật\nEXP\nHủy","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":587343,"translation_vi":"Khi chơi nhiều người,\nđồng đội ở cùng bản đồ hạ địch\nthì bạn cũng nhận được <c4>EXP</c>,","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":587425,"translation_vi":"nhưng địch do đồng đội ở bản đồ khác hạ\nthì bạn không nhận được <c4>EXP</c>.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":587486,"translation_vi":"Tách ra chiến đấu với đồng đội\ncũng làm phân tán lực lượng,\nkhông phải kế hay cho lắm.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":587571,"translation_vi":"Hãy luôn chú ý kiểm tra\nđồng đội đang ở đâu nhé.<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":587631,"translation_vi":"<c4>Hòm báu vật</c> có 3 loại <c4>【gỗ, bạc, vàng】</c>,\nnhìn màu <c4>hòm báu vật</c>\nlà biết Rank trang bị bên trong.","status":"draft_needs_context"}
@@ -388,6 +392,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":645379,"translation_vi":"Thế nên tới giờ\nvẫn ế chỏng chơ, chẳng có bạn trai đấy.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":645435,"translation_vi":"Ha, nói hay ghê. Ai say bí tỉ,\nlăn ra đất, lộ nguyên quần lót,","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":645495,"translation_vi":"làm anh chàng vừa làm quen trước quán\nsốc quá bỏ chạy mất dép ấy nhỉ?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":645547,"translation_vi":"Là<wc5>・vị<wc5>・nào<wc5>・đấy<wc5>・nhỉ<wc5>・hả<wc5>・cô? <ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":645619,"translation_vi":"Á á á!\nCô lại lôi chuyện đó ra ngay lúc này á!?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":645659,"translation_vi":"Ha ha ha.\nLại bắt đầu rồi――<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":645689,"translation_vi":"Tôi――<wc30>\nTôi không nói dối!","status":"draft_needs_context"}
