@@ -87,6 +87,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":760117,"translation_vi":"Đám vũ khí đáng yêu của tôi mà lại nổi loạn sao!!<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":760158,"translation_vi":"Được rồi!\nTôi sẽ lại chế tạo những vũ khí đáng yêu nữa nhé!!<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":760252,"translation_vi":"Ophicleide","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":760267,"translation_vi":"Đám vũ khí mất kiểm soát ấy, chỉ cần phá\n<c3>thiết bị điều khiển</c> đang phát lệnh cho chúng,\ncó lẽ sẽ khiến chúng rối loạn.<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":760428,"translation_vi":"Bugle","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":760439,"translation_vi":"Cứ bỏ quách cái pháo đài đó đi,\nchạy cho nhanh thì hơn――\nÀ, đừng kể ai nghe câu vừa rồi nhé.<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":760528,"translation_vi":"Xử lý hậu quả ở pháo đài Grave ấy mà,\nnã pháo cho bay sạch là xong――\nÀ, đừng kể ai nghe câu vừa rồi nhé.<ed>","status":"draft_needs_context"}
@@ -100,6 +101,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":761507,"translation_vi":"Thật ra,\ntôi đang chế tạo một bản sao Gezel Gun.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":761559,"translation_vi":"Chỉ còn thiếu loại thuốc súng đặc biệt\n<c3>Chimera Heart</c> nữa thôi――","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":761621,"translation_vi":"Thiệt tình, lúc chạy khỏi\n<c5>pháo đài Grave</c>,\ntôi lại quên mang nó theo mất.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":761720,"translation_vi":"Này, <c3>Chimera Heart</c> ấy,\nbạn lấy giúp tôi được không?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":761774,"translation_vi":"Có nó, tôi sẽ hoàn thành khẩu súng này\nvà giúp bạn sử dụng được!","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":761834,"translation_vi":"Tôi muốn tận mắt chứng kiến\nkhẩu súng ấy hồi sinh và lại nhả đạn.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":761893,"translation_vi":"Nhận nhiệm vụ?","status":"draft_needs_context"}
@@ -130,6 +132,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":766713,"translation_vi":"Module này tương đối rộng,\nnên chúng tôi tiếp nhận dân thường\nchạy nạn từ các module khác.<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":766864,"translation_vi":"Tristan","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":766875,"translation_vi":"Module nơi chúng tôi từng sống\nđã bị phá hủy rồi――\nTừ giờ phải làm sao đây――――<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":766960,"translation_vi":"Không thể cứ ủ rũ mãi được.\nTôi quyết định sẽ góp sức tái thiết!<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":767088,"translation_vi":"Aida","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":767097,"translation_vi":"Biết trước sẽ thành ra thế này,\ntôi đã không ở trong quân đội, mà đến thành phố khác\nsống cùng những chủng tộc khác rồi.<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":767178,"translation_vi":"Tôi quyết định rồi.\nTôi cũng sẽ giúp xây dựng lại Audital!\nVì nơi đây chính là nhà của tôi mà.<ed>","status":"draft_needs_context"}
@@ -158,6 +161,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":769497,"translation_vi":"Nếu trong nhóm địch có <c4>thủ lĩnh</c>,\nbạn có thể nhận ra nhờ thanh HP,","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":769577,"translation_vi":"hãy tập trung đòn đánh của cả đội\nđể nhanh chóng hạ nó.<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":769623,"translation_vi":"Nếu địch đột nhiên xuất hiện trước mặt,\nhoặc hạ mãi mà chúng vẫn xuất hiện liên tục,","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":769691,"translation_vi":"Có thể gần đó có kẻ địch đang <c4>triệu hồi</c>\nđồng bọn.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":769747,"translation_vi":"Hạ kẻ địch đó sẽ chặn được <c4>triệu hồi</c>.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":769794,"translation_vi":"Ngoài ra, số địch có thể <c4>triệu hồi</c>\ncũng có giới hạn,\nhạ hết chúng cũng sẽ chặn được <c4>triệu hồi</c>.<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":769893,"translation_vi":"<c4>Cửa hàng</c> không phải lúc nào cũng bán\ncùng một loại trang bị,","status":"draft_needs_context"}
@@ -179,7 +183,9 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":771091,"translation_vi":"thỉnh thoảng <c4>hợp nhất</c> để thử vận may\ncũng hay đấy.<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":771149,"translation_vi":"Khi dùng kỹ năng,\nđôi khi <c4>con trỏ vùng</c> sẽ xuất hiện\nđể biểu thị phạm vi tác dụng.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":771244,"translation_vi":"Với những kỹ năng như vậy,\nhãy giữ nút kỹ năng\nvà sử dụng phím điều hướng,","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":771321,"translation_vi":"để di chuyển <c4>con trỏ vùng</c>\ntheo ý muốn.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":771373,"translation_vi":"Ngoài ra, trong tùy chọn của <c4>[Lưu/Cài đặt]</c>,\nbạn có thể chỉnh khoảng cách con trỏ vùng\nđể thay đổi vị trí ban đầu của <c4>con trỏ</c>.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":771497,"translation_vi":"Hãy điều chỉnh cài đặt\ncho phù hợp với cách chơi của mình,\nbạn sẽ chiến đấu dễ dàng hơn.<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":771633,"translation_vi":"Bạn muốn đến đâu?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":771652,"translation_vi":"Khu cảng đuôi tàu\nNhà chứa trung tâm\nNhà chứa số 1\nTrung tâm chỉ huy chiến đấu\nHủy","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":773816,"translation_vi":"Nguyên soái Angst","status":"draft_needs_context"}
@@ -201,6 +207,8 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":779824,"translation_vi":"Đại tá Getze","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":779837,"translation_vi":"Tôi muốn nhờ các vị\nxử lý đám module chiến đấu ở <c5>East Largo Bridge</c>\nđang mất kiểm soát.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":779926,"translation_vi":"Đặc biệt là <c3>Cannon Train</c>.\nHỏa lực của nó\nlà mối đe dọa cực kỳ lớn.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":780007,"translation_vi":"Hình như đội trinh sát ở <c5>Central Largo Bridge 4</c>\nđã phát tín hiệu cứu viện.\nXin các vị hãy cứu họ.<ed>","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":780115,"translation_vi":"Đến <c5>phòng điều khiển Core</c> của pháo đài,\nxin các vị hộ tống đội công binh.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":780175,"translation_vi":"<c5>Phòng điều khiển Core</c> nằm\nở phía bên kia Largo Bridge,","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":780227,"translation_vi":"<c5>Thang nâng trung tâm tầng 4</c> trong pháo đài\nsẽ dẫn xuống tầng dưới cùng.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":780283,"translation_vi":"Có lẽ thang nâng tới phòng điều khiển\nđang ngừng hoạt động,","status":"draft_needs_context"}
@@ -210,6 +218,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":780551,"translation_vi":"Không sao đâu.\nNgười Audital\nnhất định sẽ tái thiết được.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":780606,"translation_vi":"Ngày trước khi từ phương đông đến đây,\nchúng tôi cũng đã bắt đầu từ con số không mà.<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":780704,"translation_vi":"Plectrum","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":780717,"translation_vi":"Nghe nói trong số học viên quân sự người Naval trước đây\ncó một người lái tàu rất giỏi.\nPhụ nữ Naval khéo léo thật đấy.<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":780896,"translation_vi":"Throat","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":780905,"translation_vi":"Dùng <c3>Bone Slide bên phải</c> tính từ vị trí của mình,\ncác vị có thể xuống <c5>bên ngoài</c> ạ!","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":780991,"translation_vi":"Đi qua cửa bên trái\nlà đến <c5>nhà chứa số 1</c> ạ!","status":"draft_needs_context"}
