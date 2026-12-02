@@ -1,4 +1,4 @@
-# Soma Bringer — Ma trận nhân vật và ngôi xưng v0.5
+# Soma Bringer — Ma trận nhân vật và ngôi xưng v0.6
 Quy chuẩn biên tập, không phải mapping speaker từ bytecode. 8 tên chính theo Nintendo; cách xưng hô Việt là lựa chọn biên tập, cập nhật theo cảnh. Không suy tuổi hay tình cảm chưa xác nhận.
 
 | JP | EN | Vai trò và giọng | Xưng hô |
@@ -87,3 +87,9 @@ Nếu speaker/listener/nhánh chưa rõ, giữ needs_context, ghi khóa và cả
 - Cảnh riêng Einsatz–Jadis (1412004–1418987) xác nhận nỗi mất mát em gái フェージュ (Feju, tên EN tạm), theo mạch thoại là em của Einsatz. Giữ tôi/anh/cậu và gọi chức vụ khi phù hợp; nỗi day dứt là động lực gia nhập Secundadei, không áp tiếng lóng vào cảnh này. Tuổi 17–18 chỉ là phỏng đoán ngoại hình Idea trong thoại, không ghi thành tuổi chính thức.
 - Eleos sau khi bị Soma nuốt linh hồn trở thành Umbras; lời nói của thực thể trong thân xác Eleos không dùng giọng lịch sự của Eleos trước đây (1313069–1313915, 1407721–1408453). Cadenza gọi Eleos tôi/cậu, giữ cảm xúc mất mát. Không suy diễn rằng Idea đã cố tình điều khiển Welt; đây là lời cáo buộc của Adonis.
 - Idea và Welt thân thiết hơn; ở cảnh riêng xin lỗi, dùng tớ/cậu (1324109–1324396), với đội trưởng vẫn tôi/đội trưởng. Trong lời tuyên bố bảo vệ Idea trước Einsatz, Welt em/đội trưởng (1417534–1418681).
+
+## Điều chỉnh CP009: Ring Tower / Cremona
+- Ishtar là người của phòng điều tra nội bộ thuộc ban an ninh Secundadei, giám sát Raban theo lệnh các Master chi nhánh; chức giám sát viên là vỏ bọc (1436123–1436684). Duy trì tôi/chức vụ trong nhiệm vụ; Millers vẫn gọi chị. Ishtar gọi Einsatz 'Ein' trong liên lạc ở 1528171, giữ tên gọi thân mật rút gọn, không tự kết luận quan hệ tình cảm.
+- Raban dùng ta/con hoặc ta/ngươi theo tình huống với Idea; khi nhớ lại hội nghị các Master dùng tôi/các ngài. Giữ sự khác biệt giữa mục tiêu ông tự tuyên bố và lời cáo buộc của Adonis/Fedelta. Raban thừa nhận mình đã chết, tồn tại nhờ Apocrypha; không dịch thành người sống bình thường (1506350–1506581).
+- Fedelta nữ tính, châm chọc, dùng ta/cô hoặc ta/cậu với đối thủ; với đồng bọn giữ tôi/cậu theo cảnh. Ambicon trang trọng, thích ví von sân khấu và nói 'chúng ta' khi nói về nhóm; Goode kéo dài âm theo nguyên tác. Viola/VIOLA Unit là hệ thống điều khiển Cremona, thiết bị bị phá hủy chỉ là đầu cuối (1486457–1486555, 1529378–1529424); giữ cô ấy khi nói về hình tượng nhân vật, không tự gán thân phận người thật.
+- Idea–Welt giữ tớ/cậu ở cảnh 1438844–1440047 và 1523556–1523691; khi báo cáo vẫn tôi/đội trưởng. Orpheus giữ ta, nàng/con tùy sắc thái đã có; hạn chế đổi xưng hô vô cớ. Không dùng hiểu biết về nguồn gốc Idea để tiết lộ trước thời điểm trong thoại.

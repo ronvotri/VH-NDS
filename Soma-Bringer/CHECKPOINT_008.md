@@ -6,3 +6,5 @@
 - Cumulative: 521 menu (507 translated +14 keep_original) +5890 scenario =6411 processed keys. Tracking denominator 13877, 46.20%; scenario 5890/9641, 61.09%. 23 structure-review candidates CP004–008 excluded. 838 credits unchanged. These are candidate records, not percentage of full ROM.
 - 10 ruby-bearing records preserved exactly: 1282002, 1303649, 1309513, 1309573, 1310113, 1310167, 1315271, 1321661, 1324771, 1408453. All scenario drafts remain draft_needs_context; unresolved speaker mapping and ruby/font/import compatibility. No in-game verification.
 - Continue at 1425505, immediately after identifying Häschen. Keep earlier batches and main unchanged.
+
+- CP009 cross-scene correction: offset 1407662 now reads 'Quả nhiên, không phải Adonis.' after checking Raban's question about the intruder and the subsequent Eleos speaker. The preceding CP008 interpretation of ではないか as affirmative identification is superseded here. Token digest and all CP008 counts unchanged.

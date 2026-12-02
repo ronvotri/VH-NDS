@@ -106,7 +106,8 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1540907,"translation_vi":"Vài ngày sau, khi tỉnh dậy,\nDominus nhận ra\nnhững vết thương của mình đã lành.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1540988,"translation_vi":"Hóa ra nước từng được rồng chạm vào\ncó chứa ma lực.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1541030,"translation_vi":"Về sau, nơi ấy được đặt theo tên vị dũng sĩ,\ngọi là <c5>Dominus Falls</c>,","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1541156,"translation_vi":"Và thế là, <c3>Dragon's Tear</c> trở thành vật phẩm phải mang về\ntrong “Thử thách của Rồng” để nhận\ndanh hiệu dũng sĩ và chiếc nhẫn.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1541096,"translation_vi":"Và <c3>Dragon's Tear</c> là tên người ta đặt\ncho thứ nước được rồng chạm vào.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1541156,"translation_vi":"Và thế là, <c3>Dragon's Tear</c> trở thành vật phẩm phải mang về\nđể được trao danh hiệu dũng sĩ cùng chiếc nhẫn\ntrong “Thử thách của Rồng”.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1541255,"translation_vi":"Bạn có đủ can đảm\nđể vượt qua thử thách này không?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1541304,"translation_vi":"Nhận nhiệm vụ?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1541327,"translation_vi":"Có\nKhông","status":"draft_needs_context"}

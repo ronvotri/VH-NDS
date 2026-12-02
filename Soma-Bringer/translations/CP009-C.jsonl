@@ -9,7 +9,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1473850,"translation_vi":"“Mình tồn tại vì điều gì,\n　vì ai?”","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1473895,"translation_vi":"Điều cô thực sự muốn hỏi\nchẳng phải là những chuyện này sao?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1473958,"translation_vi":"Ta cũng có thể nói cho cô biết đấy,\nnhưng mà này,","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1474004,"translation_vi":"chuyện như thế, hãy hỏi trực tiếp người ấy[アドニス]\nđi nhé.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1474004,"translation_vi":"Những chuyện như thế, hãy hỏi chính người ấy[アドニス]\nđi nhé.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1474056,"translation_vi":"Có điều――\nchẳng cần phải cất công hỏi,","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1474104,"translation_vi":"chính bản thân cô\nthật ra đã biết rồi, đúng không?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1474147,"translation_vi":"Cô tồn tại “vì điều gì”.\nNhỉ, “Orpheus”?","status":"draft_needs_context"}
@@ -42,7 +42,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1479177,"translation_vi":"Fedelta","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1479188,"translation_vi":"――Thấy chưa?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1479198,"translation_vi":"Đó chính là “cô”.\nCon người thật của cô.","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1479232,"translation_vi":"T-tôi<wc15>――","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1479232,"translation_vi":"T-<wc15>tôi――","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1479249,"translation_vi":"Welt","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1479258,"translation_vi":"Idea!?<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1479273,"translation_vi":"Dừng lại!","status":"draft_needs_context"}
@@ -81,7 +81,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1486470,"translation_vi":"Cỗ máy đang nằm ở đó.\nChính là tàn tích của VIOLA Unit.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1486519,"translation_vi":"Einsatz","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1486532,"translation_vi":"VIOLA Unit sao!?","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1486555,"translation_vi":"Tên hệ thống điều khiển thành phố của Cremona.\nNgươi tưởng đó là một người phụ nữ bằng xương bằng thịt à?","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1486555,"translation_vi":"Đó là tên hệ thống điều khiển thành phố của Cremona.\nNgươi tưởng cô ta là người bằng xương bằng thịt sao?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1486620,"translation_vi":"Viola――<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1486637,"translation_vi":"Vì bị thứ đó cản trở,","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1486668,"translation_vi":"nên bọn ta mất khá nhiều thời gian\nđể giải phong ấn trên tháp.","status":"draft_needs_context"}

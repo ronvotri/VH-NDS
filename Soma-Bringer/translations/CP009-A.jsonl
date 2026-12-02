@@ -26,8 +26,8 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1426240,"translation_vi":"Đại úy Ostinato, đại đội trưởng Đại đội 7,\ncùng toàn bộ thành viên tàu Schildkrote","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1426298,"translation_vi":"sẽ được đưa vào phòng cách ly.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1426321,"translation_vi":"Cái gì!?<ed>","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1426340,"translation_vi":"Tôi nhận được báo cáo\nvề việc tiếp xúc lâu dài với Apocrypha và Guardian Soma,","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1426386,"translation_vi":"khiến một thành viên\ncó biểu hiện bất thường về sức khỏe.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1426340,"translation_vi":"Sau khi tiếp xúc lâu dài với Apocrypha\nvà Guardian Soma,","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1426386,"translation_vi":"đã có người xuất hiện dấu hiệu bất thường về sức khỏe.\nTôi đã nhận được báo cáo về việc đó.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1426438,"translation_vi":"Chẳng lẽ là em sao――!?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1426483,"translation_vi":"Bassuis","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1426492,"translation_vi":"Lối này, đi mau! <ed>","status":"draft_needs_context"}
@@ -130,7 +130,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1436181,"translation_vi":"Phòng điều tra nội bộ? <wc30>\nRa vậy, chức giám sát viên chỉ là vỏ bọc à.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1436238,"translation_vi":"Vâng.<wc30> Kể từ khi có trong tay\nnhững di vật được gọi là di sản Cremona vài năm trước,","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1436306,"translation_vi":"Master Raban bắt đầu\ncó nhiều hành động đáng ngờ.","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1436362,"translation_vi":"Thực tế, ngay trong năm nay, chiếc do Secundadei khai quật\nlà chìa khóa[アポクリファ] đã","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1436362,"translation_vi":"Thực tế, ngay trong năm nay,\nchiếc chìa khóa[アポクリファ] do Secundadei khai quật","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1436424,"translation_vi":"bị kẻ nào đó lấy đi.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1436459,"translation_vi":"Secundadei cũng có Apocrypha sao!?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1436497,"translation_vi":"Chẳng lẽ đó là thứ ở Audital――","status":"draft_needs_context"}

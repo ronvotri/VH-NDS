@@ -21,8 +21,8 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1446904,"translation_vi":"Idea","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1446911,"translation_vi":"Orpheus, “phong ấn Cremona”\ncó liên quan gì đến thiết bị khổng lồ này sao?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1446983,"translation_vi":"Orpheus","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1446996,"translation_vi":"Phải.<wc30> Muốn vận hành thiết bị dịch chuyển,\nphải chuyển đổi từng loại Soma trong bốn loại chảy qua địa mạch","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1447068,"translation_vi":"sang bước sóng nhất định, rồi dẫn chúng\nđến thiết bị dịch chuyển――","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1446996,"translation_vi":"Phải.<wc30> Để vận hành thiết bị dịch chuyển,\nphải lấy từng loại trong bốn thuộc tính Soma chảy qua địa mạch,","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1447068,"translation_vi":"chuyển đổi chúng sang bước sóng nhất định\nrồi dẫn đến thiết bị dịch chuyển――","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1447132,"translation_vi":"Millers","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1447141,"translation_vi":"Bốn loại Soma ấy là cái đó hả? \nTức là đất, nước, lửa, gió ấy?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1447191,"translation_vi":"Đúng vậy.","status":"draft_needs_context"}
@@ -32,7 +32,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1447390,"translation_vi":"Trước hết, ở phía bắc Ginas Tuning Fork\ncó <c3>Tada Tuning Fork</c>.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1447446,"translation_vi":"Ngoài ra, đi xuống phía tây nam\nGinas Tuning Fork sẽ gặp <c3>Thebe Tuning Fork</c>.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1447514,"translation_vi":"Từ Thebe Tuning Fork, đi tiếp về phía bắc\nsẽ gặp <c3>Nemu Tuning Fork</c>.","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1447574,"translation_vi":"<c3>Thiết bị dịch chuyển Ring Tower</c>\nnằm ngay dưới chân tháp, ở phía trước.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1447574,"translation_vi":"<c3>Thiết bị dịch chuyển Ring Tower</c>\nnằm ngay dưới chân tháp ở phía trước.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1447628,"translation_vi":"Welt","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1447637,"translation_vi":"Tốt quá! \nMau đi tìm những âm thoa[ハルモニア] thôi.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1447678,"translation_vi":"Trước khi Master hay Adonis\nbắt đầu làm gì đó!","status":"draft_needs_context"}
@@ -83,7 +83,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1456024,"translation_vi":"Millers","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1456033,"translation_vi":"Con quái vật đó mà là Soma sao!?<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1456068,"translation_vi":"Thời gian không chờ đợi ai.\nTa đi đây.","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1456104,"translation_vi":"Idea, Apocrypha mà ngươi mang trong cơ thể.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1456104,"translation_vi":"Idea, về những Apocrypha mà con mang trong cơ thể.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1456143,"translation_vi":"Ta không định để chúng trở nên vô ích.\nCũng là vì thế giới này――","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1456197,"translation_vi":"V-vì <wc15>thế giới,<wc30> sao――?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1456232,"translation_vi":"Đúng vậy.","status":"draft_needs_context"}
@@ -142,7 +142,7 @@
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1465192,"translation_vi":"Orpheus","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1465205,"translation_vi":"Một thiết bị chiếu ảnh hologram cổ.\nCó lẽ vẫn còn khởi động được.<ed>","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1465263,"translation_vi":"Này, những ký tự hiện lên\ntrên hologram kia là tiếng gì thế?<ed>","status":"draft_needs_context"}
-{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1465315,"translation_vi":"Tiếng Cremona.\nMột đô thị văn minh đã lụi tàn từ rất lâu.","status":"draft_needs_context"}
+{"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1465315,"translation_vi":"Tiếng Cremona.\nCremona là một đô thị văn minh đã lụi tàn từ rất lâu.","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1465355,"translation_vi":"Họ đã xây tòa tháp và tạo nên Ring――","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1465384,"translation_vi":"Ring mà chúng ta vẫn thấy ấy hả?","status":"draft_needs_context"}
 {"resource":"data/cf/scda.sd","group":"scenario_unresolved","offset":1465401,"translation_vi":"Đúng vậy.<ed>","status":"draft_needs_context"}
