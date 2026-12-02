@@ -1,13 +1,15 @@
-# CP001 — Pilot Việt hóa ngôn ngữ (02/12/2026)
+# CP002 — 02/12/2026
 
-CP000: xem docs/CHARACTERS.md, docs/GLOSSARY.md, AGENTS.md.
-- Đọc lại ZIP gốc, SHA256SUMS, BAN_GIAO_KY_THUAT, PROMPT_CLOUD, QA_CHECKLIST và quy chuẩn CP000.
-- ROM YOGE rev 0; hash c45e5df17c006268506af0371d0c811048e118220e9297967a1e283c6c65deb9. Template gốc SHA-256 7921aec2a8c4b2851a81ce1defb0826c4870cd181441550c0f38621392b5826b.
-- Tổng 31.208 đoạn; CP001 xử lý 295, trong đó 205 đoạn thực sự thay đổi text (201 source khác nhau), 79 giữ nguyên theo glossary hoặc cấu trúc, 11 để lại kiểm tra ngữ cảnh (10 chuỗi Nhật và 1 chuỗi dấu chấm Nhật). Đã dịch 0,657% theo tổng đoạn gốc; đây không phải % nội dung phát hành hoàn thiện.
-- CP001_compact.jsonl là bản overlay chỉ chứa bản dịch, không đăng nguyên corpus tiếng Anh lên repo public. Mỗi hàng là [basename resource, ordinal zero-based trong resource, record_index, message_id, segment_index, translation_vi]. Tất cả basename resource trong template gốc được xác nhận duy nhất. Dùng tools/apply_overlay.py để dựng full template hoặc overlay chuẩn có đủ source và identity từ file gốc. Không chèn trực tiếp JSON compact vào ROM.
-- Kiểm định local: 205 khóa ghép duy nhất, metadata và source không đổi; kiểm tra chữ NFC, token ^...^/%...%, xuống dòng, ký tự cấu trúc, số; 0 mismatch đối với tập token kiểm tra. Chưa khẳng định đầy đủ mọi opcode, ngữ nghĩa hay layout.
-- Phạm vi đã đọc/biên tập (ordinal zero-based, bao gồm giữ nguyên/chờ): mg04_backup_N.msd 0–23,400,431; mg04_book_tutorial_N.msd 0–39; mg04_common_N.msd 36–42; mg04_final_N.msd 0–2; ev02_00.msd 0–46; ev03_00.msd 0–21; fm00_00_00.msd 90–139; fm00_01_00.msd 0–99.
-- Retained: những ordinal trong phạm vi trên nhưng không có bản dịch, trừ deferred. Deferred riêng fm00_01_00.msd ordinal 31,34,35,37,39,41,44,45,46,49,50 (record_index 26,29,30,32,34,36,39,40,41,44,45). Không xóa hay tự đổi những đoạn này; đối chiếu nhánh script để biết text Nhật còn dùng không.
-- Thuật ngữ bổ sung giữ EN: Mental Map, Special Move, Four Great Schools, Creation World, Rusted Battle Sword, ILL Code. Spirit đối thoại với người chơi dùng tớ/cậu hoặc tôi/cậu theo ma trận, khi đối đầu dùng ta/ngươi.
-- Cần kiểm chứng runtime nghĩa của Save Clear Data? / Clear Save Data / Clear Data (đang chọn nghĩa dữ liệu sau khi phá đảo theo context cuối game), tên menu Continue, và kích thước dòng. Chưa đủ bằng chứng để xem đây là bản build chơi được.
-- CP002: tiếp fm00_01_00.msd ordinal 100 trở đi, rà các scene kế tiếp theo resource; không bỏ quên ordinal 0–89 và 140+ ở fm00_00_00.msd; không dịch lại 205 khóa CP001. Ưu tiên kỹ thuật pilot với ROM đúng hash khi Codex có ROM, trước khi tích hợp hàng loạt. Chưa test font / emulator / importer / rebuild / patch.
+Tiếp tục CP001 (09f1725551bd033f6e88800aa5911795f5a0dd2f). 2.565 đoạn dịch mới, 230 chuỗi nguồn khác nhau, 232 quy tắc theo resource/ID/nguồn. Tổng 2.770/31.208 = 8,88%, chưa tính các nhãn giữ tiếng Anh, đoạn trống hoặc debug là dịch. 1.850 map, 72 gimmick, 615 Spirit hint, 28 fm00_01_00.msd (ordinal 100–135, trừ tên/trích dẫn speaker). Không chồng CP001. 11 mục deferred CP001 vẫn cần rà.
+
+## Khôi phục dữ liệu CP002
+Giữ đúng segments_template.jsonl gốc SHA-256 7921aec2a8c4b2851a81ce1defb0826c4870cd181441550c0f38621392b5826b. File translations/cp002_rules.b64 là UTF-8 rule table gzip + base64, không phải ROM; rules hash sau giải nén e467d114f2fe2095d5ffd2791567b3916f00a971ef96b524cf56de77620af9be. Chạy từ games/avalon-code:
+```sh
+python tools/expand_cp002.py /path/to/segments_template.jsonl translations/cp002_rules.b64 translations/CP001_compact.jsonl out/cp002
+```
+Tạo CP002_compact.jsonl (SHA-256 2eedd6571b67afa6293085bd0831c6144358c8872081cab728453ac8e8994d4e), CP002_translations.jsonl và CP002_report.json. Gộp compact CP001 và CP002, kiểm tra key riêng, rồi áp dụng bằng tools/apply_overlay.py với template gốc. Không ghi đè source.
+
+## Quy tắc và giới hạn
+- Chỉ tái sử dụng mục tiêu nhiệm vụ giống nhau trong map/gimmick cùng nội dung và các hint trùng nguồn trong đúng family. Không dịch hàng loạt hội thoại theo chuỗi lặp. Giữ tên skill, Code, School, vũ khí, tên nhân vật/địa danh tiếng Anh. Duran tớ/cậu; Spirit theo ma trận CP000.
+- Đã kiểm định source hash, không trùng key, không đè CP001, NFC, thứ tự token, số, dấu ngoặc ngoài, khoảng trắng cuối; chưa test font, độ rộng chữ, ROM hoặc runtime. Rà lại ngữ cảnh 'silver enemies' và các mục tiêu đặc thù khi chạy game.
+- CP003 ưu tiên các mẫu hint còn thiếu, resource Spirit đối thoại hướng dẫn, UI, bản đồ lore, rồi scene. Đọc nguồn gốc để xác định context; không tính giữ nguyên là đã dịch. Tăng batch theo cụm chức năng có thể xác minh, không ép số lượng với hội thoại dài.

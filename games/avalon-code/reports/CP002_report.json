@@ -1,0 +1,21 @@
+{
+  "source_sha256": "7921aec2a8c4b2851a81ce1defb0826c4870cd181441550c0f38621392b5826b",
+  "translated": 2565,
+  "distinct_source": 230,
+  "rule_count": 232,
+  "rules_used": 232,
+  "unused_rules": [],
+  "by_category": {
+    "map": 1850,
+    "gimmick": 72,
+    "spirit_hint": 615,
+    "story": 28
+  },
+  "previous_translated": 205,
+  "cumulative_translated": 2770,
+  "total_segments": 31208,
+  "runtime_tested": false,
+  "checked": "source hash, key uniqueness, CP001 overlap, NFC, token sequence, numeric tokens, parentheses, trailing spaces",
+  "compact_sha256": "2eedd6571b67afa6293085bd0831c6144358c8872081cab728453ac8e8994d4e",
+  "rules_sha256": "e467d114f2fe2095d5ffd2791567b3916f00a971ef96b524cf56de77620af9be"
+}
