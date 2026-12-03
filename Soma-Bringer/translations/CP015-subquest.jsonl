@@ -1,0 +1,60 @@
+{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":292,"translation_vi":"Act.1　Nước thần kỳ","status":"draft_needs_context"}
+{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":308,"translation_vi":"[Người nhờ]<br>Fidel<br>（Act.1　Rinel Great Tree）<br>[Nội dung]<br>Vì người mẹ đang bị bệnh, Fidel muốn bạn đến Porul Spring<br>lấy nước từ suối mang về.","status":"draft_needs_context"}
+{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":444,"translation_vi":"★Đến Porul Spring lấy nước<br>từ suối.","status":"draft_needs_context"}
+{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":488,"translation_vi":"★Đã nhận được Porul Water.<br>★Trở về gặp Fidel.","status":"draft_needs_context"}
+{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":550,"translation_vi":"★Đã giao Porul Water cho Fidel và nhận phần thưởng.","status":"draft_needs_context"}
+{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":602,"translation_vi":"Act.1　Việc vặt của thợ đá","status":"draft_needs_context"}
+{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":624,"translation_vi":"[Người nhờ]<br>Purfling<br>（Act.1　Downtown）<br>[Nội dung]<br>Máy chế tác bị hỏng trong lúc làm việc.<br>Hãy đến Palma Cave lấy linh kiện mang về.","status":"draft_needs_context"}
+{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":762,"translation_vi":"★Đến Palma Cave lấy Machine Repair Parts.","status":"draft_needs_context"}
+{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":812,"translation_vi":"★Đã nhận được Machine Repair Parts.<br>★Trở về gặp Purfling.","status":"draft_needs_context"}
+{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":884,"translation_vi":"★Đã giao Machine Repair Parts cho Purfling và nhận phần thưởng.","status":"draft_needs_context"}
+{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":946,"translation_vi":"Act.1　Từ cha truyền cho con","status":"draft_needs_context"}
+{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":964,"translation_vi":"[Người nhờ]<br>Leste<br>（Act.1　Rinel Temple）<br>[Nội dung]<br>Leste đánh rơi tấm ảnh quý giá được cha tặng.<br>Hãy đến Gabon Cavern nhặt lại giúp.","status":"draft_needs_context"}
+{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":1108,"translation_vi":"★Đến Gabon Cavern nhặt lại tấm ảnh.","status":"draft_needs_context"}
+{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":1152,"translation_vi":"★Đã nhận được Miss Amati Photograph.<br>★Trở về gặp Leste.","status":"draft_needs_context"}
+{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":1228,"translation_vi":"★Đã giao Miss Amati Photograph cho Leste và nhận phần thưởng.","status":"draft_needs_context"}
+{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":1294,"translation_vi":"Act.2　Tâm nguyện của lính bảo trì","status":"draft_needs_context"}
+{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":1314,"translation_vi":"[Người nhờ]<br>Gestop<br>（Act.2　Nhà chứa trung tâm）<br>[Nội dung]<br>Gestop muốn chế tạo bản sao Gezel Gun.<br>Hãy đến Grave Fortress lấy nguyên liệu cuối cùng là Chimera Heart.","status":"draft_needs_context"}
+{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":1486,"translation_vi":"★Đến Grave Fortress lấy Chimera Heart.","status":"draft_needs_context"}
+{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":1536,"translation_vi":"★Đã nhận được Chimera Heart.<br>★Trở về gặp Gestop.","status":"draft_needs_context"}
+{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":1604,"translation_vi":"★Đã giao Chimera Heart cho Gestop<br>và nhận phần thưởng.","status":"draft_needs_context"}
+{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":1666,"translation_vi":"Act.3　Thứ thuộc về thánh nhân","status":"draft_needs_context"}
+{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":1688,"translation_vi":"[Người nhờ]<br>Chang Hao<br>（Act.3　Trung tâm Maran Atha）<br>[Nội dung]<br>Khả năng bói toán suy yếu, không thể làm ăn được nữa.<br>Hãy đến vùng đất phía bên kia Agbaba Mausoleum lấy Saint's Blood.","status":"draft_needs_context"}
+{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":1862,"translation_vi":"★Đến vùng đất phía bên kia Agbaba Mausoleum lấy Saint's Blood.","status":"draft_needs_context"}
+{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":1918,"translation_vi":"★Đã nhận được Saint's Blood.<br>★Trở về gặp Chang Hao.","status":"draft_needs_context"}
+{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":1978,"translation_vi":"★Đã giao Saint's Blood cho Chang Hao và nhận phần thưởng.","status":"draft_needs_context"}
+{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":2028,"translation_vi":"Act.3　Đóa hoa tình yêu","status":"draft_needs_context"}
+{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":2050,"translation_vi":"[Người nhờ]<br>Sampler<br>（Act.3　Trước trụ sở Secundadei）<br>[Nội dung]<br>Hãy đến Kebura Oasis hái Peraponna Flower.","status":"draft_needs_context"}
+{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":2180,"translation_vi":"★Đến Kebura Oasis hái Peraponna Flower.","status":"draft_needs_context"}
+{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":2232,"translation_vi":"★Đã nhận được Peraponna Flower.<br>★Trở về gặp Sampler.","status":"draft_needs_context"}
+{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":2298,"translation_vi":"★Đã giao Peraponna Flower cho Sampler và nhận phần thưởng.","status":"draft_needs_context"}
+{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":2354,"translation_vi":"Act.3　Ancient Forest","status":"draft_needs_context"}
+{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":2372,"translation_vi":"[Người nhờ]<br>Dampit<br>（Act.3　Hành lang Giáo đình）<br>[Nội dung]<br>Hãy điều tra manh mối về Ancient Forest được cho là nằm ở Sage's Coffin.","status":"draft_needs_context"}
+{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":2500,"translation_vi":"★Đến Sage's Coffin điều tra manh mối về Ancient Forest.","status":"draft_needs_context"}
+{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":2554,"translation_vi":"★Đã nhận được Mahar's Seven Books.<br>★Trở về gặp Dampit.","status":"draft_needs_context"}
+{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":2618,"translation_vi":"★Đã giao Mahar's Seven Books cho Dampit.<br>★Benes Cocoon đã được thêm vào danh sách điểm đến của Schildkrote!","status":"draft_needs_context"}
+{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":2710,"translation_vi":"Act.4　Thương nhân vũ khí chợ đen","status":"draft_needs_context"}
+{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":2730,"translation_vi":"[Người nhờ]<br>Chalumeau<br>（Act.4　Tiệm Pota）<br>[Nội dung]<br>Hãy lấy món hàng đáng ngờ đã giấu ở Hil Snow Cave về đây.","status":"draft_needs_context"}
+{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":2838,"translation_vi":"★Đến Hil Snow Cave lấy món hàng.","status":"draft_needs_context"}
+{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":2872,"translation_vi":"★Đã nhận được Very Heavy Toolbox.<br>★Trở về gặp Chalumeau.","status":"draft_needs_context"}
+{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":2942,"translation_vi":"★Đã giao Very Heavy Toolbox cho Chalumeau.<br>★Tiệm Pota đã mở cửa.","status":"draft_needs_context"}
+{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":3012,"translation_vi":"Act.4　Vụ án bí ẩn sáng sớm","status":"draft_needs_context"}
+{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":3032,"translation_vi":"[Người nhờ]<br>Bayan<br>（Act.4　Trạm cưỡi Puckle）<br>[Nội dung]<br>Thức ăn của đàn Puckle biến mất khỏi kho.<br>Hãy đến Kirill Snow Cliff lấy Pejenta Fruit.","status":"draft_needs_context"}
+{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":3198,"translation_vi":"★Đến Kirill Snow Cliff lấy Pejenta Fruit.","status":"draft_needs_context"}
+{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":3244,"translation_vi":"★Đã nhận được Pejenta Fruit.<br>★Trở về gặp Bayan.","status":"draft_needs_context"}
+{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":3306,"translation_vi":"★Đã giao Pejenta Fruit cho Bayan và nhận phần thưởng.","status":"draft_needs_context"}
+{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":3358,"translation_vi":"Act.5　Điều tra sinh vật chưa xác định","status":"draft_needs_context"}
+{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":3382,"translation_vi":"[Người nhờ]<br>Octobass<br>（Act.5　Reef）<br>[Nội dung]<br>Octobass muốn nghiên cứu rồng đỏ thẫm.<br>Hãy mang trứng rồng đỏ thẫm về.","status":"draft_needs_context"}
+{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":3502,"translation_vi":"★Đi lấy trứng rồng đỏ thẫm.","status":"draft_needs_context"}
+{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":3538,"translation_vi":"★Đã nhận được Burning Egg Fragment.<br>★Trở về gặp Octobass.","status":"draft_needs_context"}
+{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":3610,"translation_vi":"★Đã giao Burning Egg Fragment cho Octobass và nhận phần thưởng.","status":"draft_needs_context"}
+{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":3672,"translation_vi":"Act.6　Bí mật người Cremona","status":"draft_needs_context"}
+{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":3696,"translation_vi":"[Người nhờ]<br>VIOLA-C05<br>（Act.6　Thành phố trên không Cremona 1）<br>[Nội dung]<br>Ngâm tinh thể vào Mystic Water, bạn sẽ được ban sức mạnh của người Cremona.","status":"draft_needs_context"}
+{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":3824,"translation_vi":"★Đến Oasis of Giant Island ngâm tinh thể.","status":"draft_needs_context"}
+{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":3872,"translation_vi":"★Đã ngâm tinh thể vào Mystic Water.<br>★Trở về gặp VIOLA-C05.","status":"draft_needs_context"}
+{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":3938,"translation_vi":"★Đã giao tinh thể cho VIOLA-C05 và nhận phần thưởng.","status":"draft_needs_context"}
+{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":3988,"translation_vi":"Act.6　Thử thách của rồng","status":"draft_needs_context"}
+{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":4004,"translation_vi":"[Người nhờ]<br>VIOLA-A01<br>（Act.6　Vườn Cremona）<br>[Nội dung]<br>Mang Dragon's Tear từ Dominus Falls về, bạn sẽ được trao danh hiệu anh hùng và một chiếc nhẫn.","status":"draft_needs_context"}
+{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":4136,"translation_vi":"★Đến Dominus Falls lấy Dragon's Tear.","status":"draft_needs_context"}
+{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":4180,"translation_vi":"★Đã nhận được Dragon's Tear.<br>★Trở về gặp VIOLA-A01.","status":"draft_needs_context"}
+{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":4240,"translation_vi":"★Đã giao Dragon's Tear cho VIOLA-A01 và nhận phần thưởng.","status":"draft_needs_context"}
