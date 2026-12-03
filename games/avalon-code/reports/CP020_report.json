@@ -1,0 +1,459 @@
+{
+  "source_sha256": "7921aec2a8c4b2851a81ce1defb0826c4870cd181441550c0f38621392b5826b",
+  "prior_overlay_sha256": "63c7e5e99a71faad1004b3d8418d3b6136d52d4677756ee5dcc0e1106280f2b4",
+  "new": 429,
+  "distinct_new_source": 417,
+  "source_segments_examined": 710,
+  "retained_not_translated": 277,
+  "retained_by_reason": {
+    "speaker_label": 169,
+    "punctuation": 11,
+    "official_name": 4,
+    "vocalization": 15,
+    "player_placeholder_only": 10,
+    "official_code_name": 36,
+    "official_quiz_answer_name": 32
+  },
+  "deferred": 4,
+  "same_id_source_translation_in_prior": 1,
+  "old_revised": 0,
+  "total_draft_translated": 14270,
+  "total_segments": 31208,
+  "by_resource": {
+    "ev04_00.msd": {
+      "source_segments": 7,
+      "new": 3,
+      "retained": 4,
+      "deferred": 0
+    },
+    "ev05_00.msd": {
+      "source_segments": 52,
+      "new": 31,
+      "retained": 21,
+      "deferred": 0
+    },
+    "ev06_00.msd": {
+      "source_segments": 30,
+      "new": 16,
+      "retained": 14,
+      "deferred": 0
+    },
+    "ev07_00.msd": {
+      "source_segments": 37,
+      "new": 27,
+      "retained": 10,
+      "deferred": 0
+    },
+    "ev08_00.msd": {
+      "source_segments": 45,
+      "new": 25,
+      "retained": 20,
+      "deferred": 0
+    },
+    "ev08_01.msd": {
+      "source_segments": 20,
+      "new": 11,
+      "retained": 9,
+      "deferred": 0
+    },
+    "ev08_03.msd": {
+      "source_segments": 37,
+      "new": 19,
+      "retained": 18,
+      "deferred": 0
+    },
+    "ev08_20.msd": {
+      "source_segments": 68,
+      "new": 17,
+      "retained": 51,
+      "deferred": 0
+    },
+    "ev09_00.msd": {
+      "source_segments": 32,
+      "new": 20,
+      "retained": 12,
+      "deferred": 0
+    },
+    "ev10_00.msd": {
+      "source_segments": 15,
+      "new": 10,
+      "retained": 5,
+      "deferred": 0
+    },
+    "ev11_00.msd": {
+      "source_segments": 24,
+      "new": 16,
+      "retained": 8,
+      "deferred": 0
+    },
+    "ev11_01.msd": {
+      "source_segments": 33,
+      "new": 21,
+      "retained": 12,
+      "deferred": 0
+    },
+    "ev12_00.msd": {
+      "source_segments": 4,
+      "new": 2,
+      "retained": 2,
+      "deferred": 0
+    },
+    "ev13_00.msd": {
+      "source_segments": 25,
+      "new": 14,
+      "retained": 11,
+      "deferred": 0
+    },
+    "ev14_00.msd": {
+      "source_segments": 21,
+      "new": 12,
+      "retained": 9,
+      "deferred": 0
+    },
+    "ev15_00.msd": {
+      "source_segments": 2,
+      "new": 0,
+      "retained": 0,
+      "deferred": 2
+    },
+    "ev50_00_00.msd": {
+      "source_segments": 3,
+      "new": 1,
+      "retained": 0,
+      "deferred": 2
+    },
+    "mg04_book_flower_N.msd": {
+      "source_segments": 60,
+      "new": 60,
+      "retained": 0,
+      "deferred": 0
+    },
+    "mg04_book_theater_N.msd": {
+      "source_segments": 28,
+      "new": 26,
+      "retained": 2,
+      "deferred": 0
+    },
+    "mg04_book_icon_N.msd": {
+      "source_segments": 89,
+      "new": 53,
+      "retained": 36,
+      "deferred": 0
+    },
+    "mg04_book_mini_game_N.msd": {
+      "source_segments": 43,
+      "new": 10,
+      "retained": 33,
+      "deferred": 0
+    },
+    "mg04_book_new_world_N.msd": {
+      "source_segments": 27,
+      "new": 27,
+      "retained": 0,
+      "deferred": 0
+    },
+    "mg04_book_spirit_N.msd": {
+      "source_segments": 8,
+      "new": 8,
+      "retained": 0,
+      "deferred": 0
+    }
+  },
+  "space_padding_restored": 18,
+  "checks": [
+    "source/prior SHA-256",
+    "compound key uniqueness",
+    "no overlap with CP001-019",
+    "metadata and source unchanged",
+    "NFC",
+    "known tokens including square brackets, literal percent, Hero marker, numbers, LF/CR, parentheses, per-line trailing spaces, Japanese punctuation",
+    "prior entries unchanged"
+  ],
+  "runtime_tested": false,
+  "context_limits": [
+    "All 17 remaining nonempty event resources plus six book resources read; explicit per-ordinal translations.",
+    "Book icon and quiz names retained pending runtime mapping; no automatic source-string expansion.",
+    "Four Japanese test-message rows deferred; 35 prior deferred Japanese rows unchanged. CP002 1922 map/gimmick entries and CP003 15 hints still pending context. No ROM/font/importer test."
+  ],
+  "needs_runtime": [
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::ev05_00.msd",
+      "ordinal": 34,
+      "note": "Boy and body identity follow the explicit source; verify scene.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::ev05_00.msd",
+      "ordinal": 35,
+      "note": "Preserve body distinction, not a literal claim about the original body.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::ev05_00.msd",
+      "ordinal": 39,
+      "note": "Dictator wording kept.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::ev05_00.msd",
+      "ordinal": 46,
+      "note": "Fort treated as contextual common noun; verify displayed location.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::ev06_00.msd",
+      "ordinal": 10,
+      "note": "Age wording child explicitly present in source; no inference elsewhere.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::ev07_00.msd",
+      "ordinal": 16,
+      "note": "Keep source 4 Great Schools spelling and numeral.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::ev07_00.msd",
+      "ordinal": 30,
+      "note": "Flying hammer in lowercase described as flying hammer; verify if referring to Skill Flying Hammer.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::ev08_00.msd",
+      "ordinal": 1,
+      "note": "Heath duty line lacks addressee; neutral pronoun.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::ev08_00.msd",
+      "ordinal": 24,
+      "note": "Mixed punctuation and parentheses preserved.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::ev08_00.msd",
+      "ordinal": 26,
+      "note": "Ur speaks to former companion Kullervo.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::ev08_03.msd",
+      "ordinal": 28,
+      "note": "Heath addresses unknown creature, changed register in scene.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::ev08_03.msd",
+      "ordinal": 22,
+      "note": "Book power and body distinction preserved.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::ev08_20.msd",
+      "ordinal": 31,
+      "note": "Explicit him in Nanai branch retained as anh ay.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::ev08_20.msd",
+      "ordinal": 55,
+      "note": "Explicit her in Duran branch retained as co ay.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::ev08_20.msd",
+      "ordinal": 47,
+      "note": "Interrupted prove myself preserved, two line endings.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::ev09_00.msd",
+      "ordinal": 2,
+      "note": "Explicit male referent in Lauca line, Rex in adjacent scene.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::ev09_00.msd",
+      "ordinal": 31,
+      "note": "Incomplete dialogue kept incomplete.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::ev11_00.msd",
+      "ordinal": 18,
+      "note": "Keep split Book of Prophecy name across line break.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::ev11_00.msd",
+      "ordinal": 22,
+      "note": "Conditional wording and original thought parentheses.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::ev11_01.msd",
+      "ordinal": 1,
+      "note": "Data about loved ones, not people physically erased by this sentence.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::ev11_01.msd",
+      "ordinal": 25,
+      "note": "Stars plural in source.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::ev13_00.msd",
+      "ordinal": 12,
+      "note": "Body restored after thousands of years.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::ev13_00.msd",
+      "ordinal": 24,
+      "note": "Book name spans original line break.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::ev50_00_00.msd",
+      "ordinal": 2,
+      "note": "Same source, message_id and segment_index as fm13_02 training; event resource may be test; verify display.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/mg04_book_flower_N.msd",
+      "ordinal": 18,
+      "note": "Large stalk like fruit; retain unusual source description.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/mg04_book_flower_N.msd",
+      "ordinal": 37,
+      "note": "Trailing comma retained.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/mg04_book_flower_N.msd",
+      "ordinal": 55,
+      "note": "Sharp-edged petals described without guessing item name.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/mg04_book_theater_N.msd",
+      "ordinal": 2,
+      "note": "Title retained as official Spirit label.",
+      "translated": false
+    },
+    {
+      "resource": "MESSAGE/mg04_book_theater_N.msd",
+      "ordinal": 15,
+      "note": "Keep loss description without adding events.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/mg04_book_icon_N.msd",
+      "ordinal": 36,
+      "note": "Bracketed labels retained for all icon help entries until display mapping confirmed.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/mg04_book_icon_N.msd",
+      "ordinal": 52,
+      "note": "Trash described as unequipping, not deletion.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/mg04_book_icon_N.msd",
+      "ordinal": 55,
+      "note": "Fullwidth blank line retained.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/mg04_book_icon_N.msd",
+      "ordinal": 59,
+      "note": "Combo count, not damage.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/mg04_book_icon_N.msd",
+      "ordinal": 60,
+      "note": "Height, not combo count.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/mg04_book_mini_game_N.msd",
+      "ordinal": 28,
+      "note": "Role labels in quiz answer list kept as source until Book identity linkage confirmed.",
+      "translated": false
+    },
+    {
+      "resource": "MESSAGE/mg04_book_mini_game_N.msd",
+      "ordinal": 37,
+      "note": "Percentage sign preserved; verify UI spacing.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/mg04_book_new_world_N.msd",
+      "ordinal": 4,
+      "note": "Majesty in eyes is poetic; retain broad meaning.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/mg04_book_new_world_N.msd",
+      "ordinal": 6,
+      "note": "Ambiguous category; do not guess objects.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/mg04_book_new_world_N.msd",
+      "ordinal": 20,
+      "note": "Keep literal ●Hero● marker.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/mg04_book_new_world_N.msd",
+      "ordinal": 21,
+      "note": "Keep literal ●Hero● marker, fullwidth parentheses and ideographic space.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/mg04_book_spirit_N.msd",
+      "ordinal": 2,
+      "note": "Source says cannot speak, then describes her speech; preserve contradiction.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/mg04_book_spirit_N.msd",
+      "ordinal": 4,
+      "note": "Character profile ditzy/spazzy rendered playful rather than clinical.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/mg04_book_spirit_N.msd",
+      "ordinal": 5,
+      "note": "Sealed/unsealed branch distinct.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/mg04_book_spirit_N.msd",
+      "ordinal": 6,
+      "note": "Still and moving metaphor retained.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/mg04_book_spirit_N.msd",
+      "ordinal": 7,
+      "note": "Past/future vision preserved.",
+      "translated": true
+    }
+  ],
+  "sha256": {
+    "CP020_combined_overlay.jsonl": "b8051e35020a97bd8d6a0f092d7fa8560f0e69a0e02846a905a87d3f9063d015",
+    "CP020_deferred.jsonl": "ae57140bc49bedd877bc279b4e43f8b7784cdb13f40ab29a937d1d05199374fe",
+    "CP020_new.jsonl": "9e48cecf783128203355bfc4ee35eccfb6884e799d6e459bf7f09a09f9059821",
+    "CP020_patch.jsonl": "1561b2ae61049948b65f44d91f999cc014a38ca1b49e7e3bd88ca1603fe1b30c",
+    "CP020_patch.jsonl.xz.b64": "bc1ac53585914cc74fec53cff4ad17a3dff3685d44db82560ed7669827228c03",
+    "CP020_retained.jsonl": "b0ffbdc8847bc29a39f5c02f53f4b8f389413fff4b480ef7cf3f85dd2a97591e",
+    "CP020_review_ledger.jsonl": "3eba6ed97b38c362a8d6f386005c8246878863224066e6c12fabd9bd866df8dd"
+  }
+}
