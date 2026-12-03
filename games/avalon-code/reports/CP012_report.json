@@ -1,0 +1,200 @@
+{
+  "source_sha256": "7921aec2a8c4b2851a81ce1defb0826c4870cd181441550c0f38621392b5826b",
+  "prior_overlay_sha256": "73ca0150d8b1d010021b37da02df050090277ac77c4479c3a45843e78b8d82b6",
+  "new": 585,
+  "distinct_new_source": 482,
+  "source_segments_examined": 897,
+  "retained_not_translated": 310,
+  "retained_by_reason": {
+    "speaker_label": 258,
+    "punctuation": 9,
+    "blank": 34,
+    "player_placeholder_only": 1,
+    "official_mechanic": 5,
+    "animal_vocalization": 3
+  },
+  "deferred": 2,
+  "japanese_translated": 0,
+  "same_id_source_translation_in_prior": 122,
+  "old_revised": 0,
+  "total_draft_translated": 10436,
+  "total_segments": 31208,
+  "by_resource": {
+    "fm03_00_00.msd": {
+      "source_segments": 127,
+      "retained": 52,
+      "new": 75
+    },
+    "fm03_01_00.msd": {
+      "source_segments": 43,
+      "retained": 10,
+      "new": 32,
+      "deferred": 1
+    },
+    "fm03_02_00.msd": {
+      "source_segments": 12,
+      "retained": 2,
+      "new": 10
+    },
+    "fm03_03_00.msd": {
+      "source_segments": 39,
+      "retained": 14,
+      "new": 25
+    },
+    "fm03_04_00.msd": {
+      "source_segments": 14,
+      "retained": 6,
+      "new": 8
+    },
+    "fm03_05_00.msd": {
+      "source_segments": 6,
+      "retained": 2,
+      "new": 4
+    },
+    "fm03_06_00.msd": {
+      "source_segments": 7,
+      "retained": 1,
+      "new": 6
+    },
+    "fm03_07_00.msd": {
+      "source_segments": 10,
+      "retained": 2,
+      "new": 7,
+      "deferred": 1
+    },
+    "fm03_12_00.msd": {
+      "source_segments": 43,
+      "retained": 15,
+      "new": 28
+    },
+    "fm03_13_00.msd": {
+      "source_segments": 3,
+      "new": 3
+    },
+    "fm03_14_00.msd": {
+      "source_segments": 50,
+      "retained": 20,
+      "new": 30
+    },
+    "fm03_15_00.msd": {
+      "source_segments": 4,
+      "new": 4
+    },
+    "fm03_16_00.msd": {
+      "source_segments": 5,
+      "retained": 1,
+      "new": 4
+    },
+    "fm03_17_00.msd": {
+      "source_segments": 3,
+      "new": 3
+    },
+    "fm03_26_00.msd": {
+      "source_segments": 424,
+      "retained": 143,
+      "new": 281
+    },
+    "fm03_29_00.msd": {
+      "source_segments": 66,
+      "retained": 25,
+      "new": 41
+    },
+    "fm03_31_00.msd": {
+      "source_segments": 3,
+      "new": 3
+    },
+    "fm03_40_00.msd": {
+      "source_segments": 38,
+      "retained": 17,
+      "new": 21
+    }
+  },
+  "checks": [
+    "source and prior SHA-256",
+    "compound ID uniqueness",
+    "no overlap with CP001-011",
+    "source and metadata unchanged",
+    "NFC",
+    "known token sequence, numeric strings, LF/CR, outer parentheses, trailing spaces, Japanese punctuation",
+    "prior overlay entries unchanged"
+  ],
+  "runtime_tested": false,
+  "context_limits": [
+    "Explicit per-ordinal translation after reading each of 18 resources; repeated scenes compared with prior dialogue and shared UI function.",
+    "Speaker attribution, branch triggers and quest mechanics not verified in game.",
+    "fm03_27_00.msd (460 source segments) not processed this checkpoint.",
+    "Two new Japanese developer-style lines deferred; 26 prior Japanese lines not changed.",
+    "CP002 1922 map/gimmick rows and CP003 15 hints remain awaiting mechanic/context review."
+  ],
+  "needs_runtime": [
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm03_00_00.msd",
+      "ordinal": 56,
+      "note": "The preceding text identifies a male person entering the castle; Sylphy/Georg context suggests father, but check exact scene trigger."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm03_00_00.msd",
+      "ordinal": 45,
+      "note": "Check rain/Spirit power mechanic in gameplay; preserve original statement."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm03_00_00.msd",
+      "ordinal": 46,
+      "note": "Book Spirits rendered as Spirit cua cuon sach; confirm UI terminology."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm03_01_00.msd",
+      "ordinal": 17,
+      "note": "Verify scratch-card matching condition in minigame; preserve three matching images."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm03_01_00.msd",
+      "ordinal": 25,
+      "note": "Same matching condition in repeat tutorial; verify minigame."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm03_03_00.msd",
+      "ordinal": 21,
+      "note": "Keep Desert's Curse as named curse; check displayed terminology."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm03_12_00.msd",
+      "ordinal": 35,
+      "note": "No immediate speaker label; neutral command preserved; verify actual speaker."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm03_26_00.msd",
+      "ordinal": 141,
+      "note": "Source uses she; preserve gendered reference without assigning identity."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm03_26_00.msd",
+      "ordinal": 144,
+      "note": "Preserve trailing ASCII space after closing parenthesis; verify displayed thought."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm03_26_00.msd",
+      "ordinal": 249,
+      "note": "Xenoncross described as royal insignia passed among Holy Kings; confirm quest identity."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm03_29_00.msd",
+      "ordinal": 64,
+      "note": "Preserve correct Metalize return condition, check actual quest requirement."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm03_29_00.msd",
+      "ordinal": 65,
+      "note": "Source says infamy, not fame; preserve negative meaning, confirm intended joke/typo."
+    }
+  ],
+  "sha256": {
+    "CP012_combined_overlay.jsonl": "4240d582386a423fdd9ac7a99ed154cd24c5b03589ed54132ba2ad2b96bcbab6",
+    "CP012_new.jsonl": "eee75a313227f3a94f38224266d44f31446095a5c91c99ef16327cdaf0cee438",
+    "CP012_patch.jsonl": "d375d2c5ce673bbea3b45c91a2328844fffcabcbf79677424354a2a1f9ae817d",
+    "CP012_retained.jsonl": "ff1ae78a63a83ae3377d1cc00748e81e0b1b82f0faafe173added984a10e7a08",
+    "CP012_deferred.jsonl": "7beec15c671d9a7a35b830a9265bd86c8799bd8aa6aa786c996d7c16835827c9",
+    "CP012_review_ledger.jsonl": "2292a4034288fe4ea29a513a0d7b7a37cc54a83ce5c54e00c8c4ca64b8114aad",
+    "CP012_patch.jsonl.xz.b64": "6dc8f915aef52acf2f81758975e1a5935c9774d9f2b89fd055a84b23a29b5461"
+  }
+}
