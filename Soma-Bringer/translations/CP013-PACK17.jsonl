@@ -1,0 +1,90 @@
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":864,"translation_vi":"Attack Orb","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":875,"translation_vi":"Công cộng thêm","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":886,"translation_vi":"Tăng Công của vũ khí.\r\nNâng cấp tối đa Lv3","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":924,"translation_vi":"Fire Orb","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":933,"translation_vi":"Công lửa","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":940,"translation_vi":"Thêm sát thương lửa khi tấn công vật lý.\r\nNâng cấp tối đa Lv3","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":990,"translation_vi":"Water Orb","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":999,"translation_vi":"Công nước","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":1006,"translation_vi":"Thêm sát thương nước khi tấn công vật lý.\r\nTỷ lệ đóng băng 2%\r\nHiệu lực 2 giây\r\nNâng cấp tối đa Lv3","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":1085,"translation_vi":"Wind Orb","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":1094,"translation_vi":"Công gió","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":1101,"translation_vi":"Thêm sát thương gió khi tấn công vật lý.\r\nNâng cấp tối đa Lv3","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":1151,"translation_vi":"Earth Orb","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":1162,"translation_vi":"Công đất","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":1169,"translation_vi":"Thêm sát thương đất khi tấn công vật lý.\r\nTỷ lệ hóa đá 2%\r\nHiệu lực 2 giây\r\nNâng cấp tối đa Lv3","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":1248,"translation_vi":"Holy Orb","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":1259,"translation_vi":"Công ánh sáng","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":1266,"translation_vi":"Thêm sát thương ánh sáng khi tấn công vật lý.\r\nTỷ lệ choáng 4%\r\nHiệu lực 1 giây\r\nNâng cấp tối đa Lv3","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":1345,"translation_vi":"Dark Orb","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":1354,"translation_vi":"Công bóng tối","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":1361,"translation_vi":"Thêm sát thương bóng tối khi tấn công vật lý.\r\nTăng sát thương các hiệu ứng độc.\r\nNâng cấp tối đa Lv3","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":1437,"translation_vi":"Defense Orb","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":1448,"translation_vi":"Thủ cộng thêm","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":1459,"translation_vi":"Tăng Thủ của giáp.\r\nNâng cấp tối đa Lv3","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":1497,"translation_vi":"Red Orb","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":1506,"translation_vi":"Kháng lửa","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":1513,"translation_vi":"Tăng kháng lửa.\r\nNâng cấp tối đa Lv3","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":1551,"translation_vi":"Blue Orb","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":1560,"translation_vi":"Kháng nước","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":1567,"translation_vi":"Tăng kháng nước.\r\nNâng cấp tối đa Lv3","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":1605,"translation_vi":"Green Orb","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":1614,"translation_vi":"Kháng gió","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":1621,"translation_vi":"Tăng kháng gió.\r\nNâng cấp tối đa Lv3","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":1659,"translation_vi":"Brown Orb","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":1668,"translation_vi":"Kháng đất","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":1675,"translation_vi":"Tăng kháng đất.\r\nNâng cấp tối đa Lv3","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":1713,"translation_vi":"White Orb","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":1722,"translation_vi":"Kháng ánh sáng","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":1729,"translation_vi":"Tăng kháng ánh sáng.\r\nNâng cấp tối đa Lv3","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":1767,"translation_vi":"Black Orb","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":1776,"translation_vi":"Kháng bóng tối","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":1783,"translation_vi":"Tăng kháng bóng tối.\r\nNâng cấp tối đa Lv3","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":1821,"translation_vi":"Rainbow Orb","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":1830,"translation_vi":"Toàn bộ kháng","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":1841,"translation_vi":"Tăng kháng mọi thuộc tính.\r\nNâng cấp tối đa Lv5","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":1879,"translation_vi":"Strength Orb","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":1890,"translation_vi":"Sức mạnh","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":1895,"translation_vi":"Tăng Sức mạnh.\r\nNâng cấp tối đa Lv5","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":1925,"translation_vi":"Magic Orb","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":1936,"translation_vi":"Ma lực","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":1941,"translation_vi":"Tăng Ma lực.\r\nNâng cấp tối đa Lv5","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":1971,"translation_vi":"Vitality Orb","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":1982,"translation_vi":"Thể lực","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":1987,"translation_vi":"Tăng Thể lực.\r\nNâng cấp tối đa Lv5","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":2017,"translation_vi":"Dexterity Orb","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":2028,"translation_vi":"Khéo léo","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":2035,"translation_vi":"Tăng Khéo léo.\r\nNâng cấp tối đa Lv5","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":2067,"translation_vi":"Life Orb","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":2078,"translation_vi":"HP tối đa","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":2085,"translation_vi":"Tăng HP tối đa.\r\nNâng cấp tối đa Lv5","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":2117,"translation_vi":"Energy Orb","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":2128,"translation_vi":"SP tối đa","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":2135,"translation_vi":"Tăng SP tối đa.\r\nNâng cấp tối đa Lv5","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":2167,"translation_vi":"Vampire Orb","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":2178,"translation_vi":"Hấp thu HP","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":2185,"translation_vi":"Hấp thu HP của địch.\r\nNâng cấp tối đa Lv3","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":2217,"translation_vi":"Dream Eater Orb","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":2228,"translation_vi":"Hấp thu SP","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":2235,"translation_vi":"Hấp thu SP của địch.\r\nNâng cấp tối đa Lv3","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":2267,"translation_vi":"Lion Orb","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":2278,"translation_vi":"Tốc đánh","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":2287,"translation_vi":"Tăng tốc đánh và\r\ntốc thi triển phép.\r\nNâng cấp tối đa Lv5","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":2329,"translation_vi":"Agility Orb","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":2340,"translation_vi":"Tốc di chuyển","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":2349,"translation_vi":"Tăng tốc di chuyển.\r\nNâng cấp tối đa Lv5","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":2383,"translation_vi":"Gold Orb","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":2392,"translation_vi":"Tăng tiền nhận được","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":2401,"translation_vi":"Tăng lượng tiền nhận được khi hạ địch.\r\nNâng cấp tối đa Lv5","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":2445,"translation_vi":"EXP Orb","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":2456,"translation_vi":"EXP cộng thêm","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":2464,"translation_vi":"Tăng EXP nhận được khi hạ địch.\r\nNâng cấp tối đa Lv5","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":2510,"translation_vi":"Treasure Orb","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":2519,"translation_vi":"Tìm báu vật","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":2528,"translation_vi":"Tăng chất lượng vật phẩm trong hòm báu vật.\r\nNâng cấp tối đa Lv3","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":2576,"translation_vi":"Divine Spirit Orb","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":2587,"translation_vi":"Toàn bộ kỹ năng","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":2598,"translation_vi":"Tăng Lv kỹ năng của mọi Class.\r\nNâng cấp tối đa Lv1","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":2646,"translation_vi":"Separation Orb","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":2657,"translation_vi":"Tỷ lệ tách thành công","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":2668,"translation_vi":"Tháo Orb đã gắn trên vật phẩm.\r\nNâng cấp tối đa Lv1","status":"draft_needs_context"}

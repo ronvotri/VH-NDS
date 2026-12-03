@@ -1,0 +1,66 @@
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":1044,"translation_vi":"One-Handed Weapon Mastery","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":1057,"translation_vi":"Kỹ năng tự động: Nâng cao kỹ thuật sử dụng kiếm, rìu và gậy một tay.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":1132,"translation_vi":"Two-Handed Weapon Mastery","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":1145,"translation_vi":"Kỹ năng tự động: Nâng cao kỹ thuật sử dụng kiếm, rìu và búa hai tay.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":1218,"translation_vi":"Dual Weapon Mastery","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":1231,"translation_vi":"Kỹ năng tự động: Nâng cao kỹ thuật sử dụng song kiếm và song rìu.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":1296,"translation_vi":"Counter Rage","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":1313,"translation_vi":"Kỹ năng tự động: Có xác suất vào trạng thái Rage\r\nkhi bị tấn công.\r\nKhông kích hoạt nếu Rage ở Lv0.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":1409,"translation_vi":"Iron Will","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":1418,"translation_vi":"Kỹ năng tự động: Càng ít kỹ năng được gán nút, các kỹ năng đã gán càng mạnh (hiệu quả tính theo số lượng kỹ năng đang gán).","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":1531,"translation_vi":"Break Recovery","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":1548,"translation_vi":"Kỹ năng tự động: Tăng tốc hồi phục độ bền Break bị giảm do sát thương Break.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":1635,"translation_vi":"Evasion Up","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":1646,"translation_vi":"Kỹ năng tự động: Tăng xác suất đỡ đòn và né tránh.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":1697,"translation_vi":"Resist Up","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":1712,"translation_vi":"Kỹ năng tự động: Tăng kháng lửa, nước, gió, đất, ánh sáng và bóng tối.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":1771,"translation_vi":"Reverse Scale","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":1776,"translation_vi":"Kỹ năng tự động: Khi bị tấn công, có xác suất vào trạng thái phẫn nộ: tăng Công, tốc đánh và tốc di chuyển, miễn nhiễm Break, giảm toàn bộ kháng 30％.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":1897,"translation_vi":"Shield Master","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":1914,"translation_vi":"Kỹ năng tự động: Tăng tỷ lệ chặn đòn bằng khiên và phản lại tên, đạn.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":1975,"translation_vi":"Omnidirectional Reflect","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":1986,"translation_vi":"Kỹ năng tự động: Khi đã học Shield Guard, dùng Shield Guard sẽ phản tên và đạn về phía mục tiêu chỉ định.　","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":2081,"translation_vi":"Knight Guard","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":2094,"translation_vi":"Kỹ năng tự động: Mỗi lần đỡ đòn thành công có xác suất thấp tích Charge.　Tăng sức mạnh đòn cận chiến kế tiếp.　Tối đa 1 Charge","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":2206,"translation_vi":"Light Magic Mastery","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":2217,"translation_vi":"Kỹ năng tự động: Tăng sát thương phép ánh sáng.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":2268,"translation_vi":"Dark Magic Mastery","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":2279,"translation_vi":"Kỹ năng tự động: Tăng sát thương phép bóng tối.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":2326,"translation_vi":"Boiling Blood","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":2341,"translation_vi":"Kỹ năng tự động: Chỉ khi dùng Dark Slash hoặc Dark Spike, cộng một phần HP đã mất vào sát thương (hiệu quả hiển thị theo HP hiện tại).","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":2460,"translation_vi":"Blood Contract","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":2469,"translation_vi":"Kỹ năng tự động: HP còn lại càng thấp, tỷ lệ chí mạng càng cao.　 (Không tác dụng với hiệu ứng Dark và Re-dark.　Hiệu quả hiển thị theo HP hiện tại.)","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":2584,"translation_vi":"Trap Mastery","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":2591,"translation_vi":"Kỹ năng tự động: Tăng sát thương của bẫy.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":2644,"translation_vi":"Trigger Chain","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":2653,"translation_vi":"Kỹ năng tự động: Khi bẫy kích hoạt, có xác suất sát thương lan sang địch lân cận.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":2730,"translation_vi":"Piercing","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":2735,"translation_vi":"Kỹ năng tự động: Tên và đạn có xác suất\r\nxuyên qua địch.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":2790,"translation_vi":"Bow Mastery","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":2795,"translation_vi":"Kỹ năng tự động: Nâng cao kỹ thuật sử dụng cung.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":2838,"translation_vi":"Gun Mastery","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":2845,"translation_vi":"Kỹ năng tự động: Nâng cao kỹ thuật sử dụng súng.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":2888,"translation_vi":"Butterfly","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":2899,"translation_vi":"Super Venom","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":2916,"translation_vi":"Kỹ năng tự động: Khi tấn công bằng độc, có xác suất gây kịch độc khiến địch xung quanh bị trúng độc.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":3013,"translation_vi":"Guard SP Heal","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":3028,"translation_vi":"Kỹ năng tự động: Khi đỡ đòn thành công,\r\nbản thân được hồi SP.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":3085,"translation_vi":"Martial Arts Mastery","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":3092,"translation_vi":"Kỹ năng tự động: Nâng cao kỹ thuật sử dụng vũ khí võ thuật Bagh Nakh, Katar và Knuckle.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":3171,"translation_vi":"Dual Wield Mastery","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":3178,"translation_vi":"Staff Mastery","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":3183,"translation_vi":"Kỹ năng tự động: Nâng cao kỹ thuật sử dụng gậy và trượng thuộc nhóm gậy hai tay.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":3250,"translation_vi":"Spell Blast","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":3265,"translation_vi":"Kỹ năng tự động: Phép tấn công có xác suất chí mạng.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":3320,"translation_vi":"Fire Magic Mastery","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":3331,"translation_vi":"Kỹ năng tự động: Tăng sát thương phép lửa.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":3378,"translation_vi":"Water Magic Mastery","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":3389,"translation_vi":"Kỹ năng tự động: Tăng sát thương phép nước.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":3436,"translation_vi":"Chain","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":3445,"translation_vi":"Kỹ năng tự động: Đòn đánh tầm xa đơn mục tiêu có xác suất lan sang địch lân cận.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":3510,"translation_vi":"Wind Magic Mastery","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":3521,"translation_vi":"Kỹ năng tự động: Tăng sát thương phép gió.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":3568,"translation_vi":"Land Force","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":3583,"translation_vi":"Kỹ năng tự động: Tăng tốc\r\nhồi SP của bản thân.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":3632,"translation_vi":"Earth Magic Mastery","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[5]","group":"database_unresolved","offset":3643,"translation_vi":"Kỹ năng tự động: Tăng sát thương phép đất.","status":"draft_needs_context"}
