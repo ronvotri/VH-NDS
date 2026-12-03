@@ -1,0 +1,178 @@
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":0,"offset":1856,"translation_vi":"NULL","status":"keep_original"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":1,"offset":1861,"translation_vi":"Chơi một người","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":2,"offset":1873,"translation_vi":"Chơi nhiều người","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":3,"offset":1884,"translation_vi":"Mời bạn bè vào đội của bạn.\nBạn sẽ làm trưởng nhóm và cùng mọi người\nhợp tác để tiến triển cốt truyện.","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":4,"offset":1985,"translation_vi":"Tham gia đội của bạn bè.\nNếu trưởng nhóm có cùng tiến độ với bạn,\ncả hai có thể cùng tiến triển cốt truyện.","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":5,"offset":2088,"translation_vi":"<e8>NHÂN VẬT","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":6,"offset":2102,"translation_vi":"<e8>CLASS","status":"keep_original"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":7,"offset":2112,"translation_vi":"<e8>VŨ KHÍ","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":8,"offset":2123,"translation_vi":"<e8>TÊN NGƯỜI CHƠI","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":9,"offset":2139,"translation_vi":"Hiragana","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":10,"offset":2144,"translation_vi":"Katakana","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":11,"offset":2149,"translation_vi":"Chữ/số","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":12,"offset":2154,"translation_vi":"Khác","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":13,"offset":2158,"translation_vi":"<e8>CHỈ SỐ","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":14,"offset":2169,"translation_vi":"HP","status":"keep_original"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":15,"offset":2172,"translation_vi":"SP","status":"keep_original"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":16,"offset":2175,"translation_vi":"Sức mạnh","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":17,"offset":2180,"translation_vi":"Ma lực","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":18,"offset":2185,"translation_vi":"Thể lực","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":19,"offset":2190,"translation_vi":"Khéo léo","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":20,"offset":2197,"translation_vi":"あいうえおぁぃぅぇぉ\nかきくけこがぎぐげご\nさしすせそざじずぜぞ\nたちつてとだぢづでど\nなにぬねのばびぶべぼ\nはひふへほぱぴぷぺぽ\nまみむめもやゆよわん\nらりるれろゃゅょっー","status":"keep_original"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":21,"offset":2365,"translation_vi":"アイウエオァィゥェォ\nカキクケコガギグゲゴ\nサシスセソザジズゼゾ\nタチツテトダヂヅデド\nナニヌネノバビブベボ\nハヒフヘホパピプペポ\nマミムメモヤユヨワン\nラリルレロャュョッー","status":"keep_original"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":22,"offset":2533,"translation_vi":"ABCDEFGHIJ\nKLMNOPQRST\nUVWXYZ    \nabcdefghij\nklmnopqrst\nuvwxyz    \n1234567890","status":"keep_original"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":23,"offset":2610,"translation_vi":"　、。・：？！々―／\n～“”（）【】％★※\nヲヴ　　　　　　　　","status":"keep_original"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":24,"offset":2673,"translation_vi":"Welt","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":25,"offset":2682,"translation_vi":"Idea","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":26,"offset":2689,"translation_vi":"Millers","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":27,"offset":2698,"translation_vi":"Cadenza","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":28,"offset":2709,"translation_vi":"Jadis","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":29,"offset":2720,"translation_vi":"Einsatz","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":30,"offset":2733,"translation_vi":"Forte","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":31,"offset":2742,"translation_vi":"Granada","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":32,"offset":2753,"translation_vi":"Welt\n<c6>？？？<c1>\nEinsatz\nJadis\nMillers\nCadenza\nForte\nGranada","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":33,"offset":2841,"translation_vi":"Welt\nIdea\nEinsatz\nJadis\nMillers\nCadenza\nForte\nGranada","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":34,"offset":2921,"translation_vi":"Tạo nhân vật với thông số này?","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":35,"offset":2952,"translation_vi":"Kiểm tra hoạt động","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":36,"offset":2961,"translation_vi":"Battlers\nCorps\nDarks\nGunners\nKampfs\nSomas","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":37,"offset":3015,"translation_vi":"Battlers","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":38,"offset":3024,"translation_vi":"Corps","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":39,"offset":3033,"translation_vi":"Darks","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":40,"offset":3042,"translation_vi":"Gunners","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":41,"offset":3051,"translation_vi":"Kampfs","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":42,"offset":3060,"translation_vi":"Somas","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":43,"offset":3069,"translation_vi":"Chọn nhân vật điều khiển","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":44,"offset":3090,"translation_vi":"Chọn Class","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":45,"offset":3103,"translation_vi":"Chọn vũ khí ban đầu","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":46,"offset":3122,"translation_vi":"Phân bổ điểm CP","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":47,"offset":3153,"translation_vi":"Đăng ký tên người chơi","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":48,"offset":3174,"translation_vi":"Xác nhận dữ liệu tạo mới","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":49,"offset":3191,"translation_vi":"Xác nhận dữ liệu nhân vật","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":50,"offset":3216,"translation_vi":"Chọn dữ liệu","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":51,"offset":3229,"translation_vi":"Tham gia nhóm","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":52,"offset":3244,"translation_vi":"Tạo nhóm","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":53,"offset":3259,"translation_vi":"Chọn độ khó","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":54,"offset":3272,"translation_vi":"Chơi không dây DS","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":55,"offset":3291,"translation_vi":"Chọn cốt truyện","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":56,"offset":3304,"translation_vi":"Trái/phải để đổi màu","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":57,"offset":3317,"translation_vi":"Bạn muốn xóa\ndữ liệu đã chọn?","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":58,"offset":3361,"translation_vi":"Bạn thực sự muốn xóa?","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":59,"offset":3394,"translation_vi":"Nhân vật đã chọn\nhiện chưa thể sử dụng","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":60,"offset":3444,"translation_vi":"Normal\nExpert","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":61,"offset":3466,"translation_vi":"Normal\nExpert\nMaster","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":62,"offset":3497,"translation_vi":"Normal","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":63,"offset":3506,"translation_vi":"Expert","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":64,"offset":3519,"translation_vi":"Master","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":65,"offset":3528,"translation_vi":"Hãy chọn cốt truyện","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":66,"offset":3553,"translation_vi":"Cốt truyện chính\nHầm ngục EX　Espiral Wind Cave\nHầm ngục EX　Mermaid Cove\nHầm ngục EX　Mount Winnipeg","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":67,"offset":3655,"translation_vi":"<c5>Act:<c1>","status":"keep_original"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":68,"offset":3668,"translation_vi":"Chưa có dữ liệu","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":69,"offset":3676,"translation_vi":"<c3>★","status":"keep_original"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":70,"offset":3683,"translation_vi":"<c5>Nhân vật:<c1>%s","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":71,"offset":3707,"translation_vi":"<c5>Lv:<c1>%d","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":72,"offset":3725,"translation_vi":"<c5>Class:<c1>%s","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":73,"offset":3743,"translation_vi":"Junel Forest","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":74,"offset":3758,"translation_vi":"Ancient City Amati","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":75,"offset":3774,"translation_vi":"Thành phố di động Audital","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":76,"offset":3798,"translation_vi":"Giáo quốc Maran Atha","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":77,"offset":3818,"translation_vi":"Núi tuyết Zorya","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":78,"offset":3834,"translation_vi":"Ginas Lava Belt","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":79,"offset":3848,"translation_vi":"Thành phố trên không Cremona","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":80,"offset":3866,"translation_vi":"Benes Cocoon","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":81,"offset":3877,"translation_vi":"Espiral Wind Cave","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":82,"offset":3892,"translation_vi":"Mermaid Cove","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":83,"offset":3911,"translation_vi":"Mount Winnipeg","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":84,"offset":3924,"translation_vi":"EX","status":"keep_original"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":85,"offset":3927,"translation_vi":"Chơi mới","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":86,"offset":3936,"translation_vi":"<c5>Dữ liệu lưu:<c1>%s\n<c3>đã được xóa","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":87,"offset":3979,"translation_vi":"Hãy chọn dữ liệu lưu","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":88,"offset":4008,"translation_vi":"<c5>Độ khó:","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":89,"offset":4020,"translation_vi":"Tạo nhân vật này?","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":90,"offset":4053,"translation_vi":"Sức mạnh\nMa lực\nThể lực\nKhéo léo","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":91,"offset":4075,"translation_vi":"<c5>CP còn lại <c1>%2d","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":92,"offset":4094,"translation_vi":"<c3>【Sức mạnh】<c1>\nTăng sát thương\ncận chiến bằng vũ khí\nnhư kiếm và rìu.\n<c5>Class cần Sức mạnh<c1>\n・Battlers・Darks\n・Corps・Kampfs","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":93,"offset":4235,"translation_vi":"<c3>【Ma lực】<c1>\nTăng sát thương\ncủa đòn phép\nvà SP tối đa.\n<c5>Class cần Ma lực<c1>\n・Corps・Darks\n・Gunners・Somas","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":94,"offset":4368,"translation_vi":"<c3>【Thể lực】<c1>\nTăng HP tối đa\nvà Thủ, giúp\nkhó bị Break hơn.\n<c5>Class cần Thể lực<c1>\n・Battlers・Corps\n・Darks・Kampfs","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":95,"offset":4507,"translation_vi":"<c3>【Khéo léo】<c1>\nTăng sát thương tầm xa\ncủa cung, súng, cùng\nChính xác và Né tránh.\n<c5>Class cần Khéo léo<c1>\n・Gunners","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":96,"offset":4619,"translation_vi":"Đặt lại","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":97,"offset":4628,"translation_vi":"Trái/phải để tăng giảm","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":98,"offset":4639,"translation_vi":"<c5>【Thưởng hoàn thành】\n<c3>Đã có dữ liệu phá đảo,\nbạn có thể chọn Idea!","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":99,"offset":4720,"translation_vi":"Đang lưu","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":100,"offset":4733,"translation_vi":"Bắt đầu kết nối không dây?","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":101,"offset":4764,"translation_vi":"Bắt đầu kết nối","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":102,"offset":4773,"translation_vi":"Đang tìm người tham gia","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":103,"offset":4786,"translation_vi":"1P","status":"keep_original"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":104,"offset":4789,"translation_vi":"Cốt truyện chính","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":105,"offset":4802,"translation_vi":"EX Espiral Wind Cave","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":106,"offset":4820,"translation_vi":"EX Mermaid Cove","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":107,"offset":4842,"translation_vi":"EX Mount Winnipeg","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":108,"offset":4858,"translation_vi":"Đang tìm nhóm","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":109,"offset":4871,"translation_vi":"Chơi mới","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":110,"offset":4879,"translation_vi":"Ｌv","status":"keep_original"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":111,"offset":4883,"translation_vi":"Act. ？？？","status":"keep_original"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":112,"offset":4895,"translation_vi":"Hãy chọn host (nhóm).\n<c3>(Nên chọn người có tiến độ cốt truyện chậm hơn)","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":113,"offset":4973,"translation_vi":"Tham gia","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":114,"offset":4978,"translation_vi":"<c5>Đã tham gia nhóm.<c1>\nĐang chờ bắt đầu chơi nhiều người.","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":115,"offset":5044,"translation_vi":"<c3>Đã mất kết nối","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":116,"offset":5069,"translation_vi":"Độ khó:","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":117,"offset":5077,"translation_vi":"Trưởng nhóm đang chơi\nở độ khó cao hơn bạn,\nnên không thể lập đội.\nHãy chọn người chơi ở\nđộ khó bằng hoặc thấp hơn.","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":118,"offset":5214,"translation_vi":"Trưởng nhóm đã đi xa hơn bạn\ntrong cốt truyện, nên\ncốt truyện của bạn sẽ không tiến triển.\nBạn nên chọn trưởng nhóm\ncó tiến độ chậm hơn.","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":119,"offset":5357,"translation_vi":"Host đã ngừng tuyển thành viên","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":120,"offset":5382,"translation_vi":"Bạn đã bị loại khỏi đội","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":121,"offset":5407,"translation_vi":"Đội đã đầy.\nKhông thể tham gia.","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":122,"offset":5455,"translation_vi":"Đội vừa đủ người.\nKhông thể tham gia.","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":123,"offset":5511,"translation_vi":"Đang chờ thành viên tham gia.","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":124,"offset":5542,"translation_vi":"Đã có thành viên vào đội.\n<c5>Nhấn <ia> để bắt đầu chơi nhiều người.","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":125,"offset":5618,"translation_vi":"Nhấn <iy> để loại thành viên đã chọn.\n<c5>Nhấn <ia> để bắt đầu chơi nhiều người.","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":126,"offset":5696,"translation_vi":"<c3>Đã loại thành viên.","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":127,"offset":5723,"translation_vi":"Bắt đầu","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":128,"offset":5728,"translation_vi":"Xem tiến độ","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":129,"offset":5739,"translation_vi":"Xem đội","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":130,"offset":5752,"translation_vi":"Đang hiển thị tiến độ của bạn","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":131,"offset":5781,"translation_vi":"Kiếm một tay","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":132,"offset":5788,"translation_vi":"Rìu một tay","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":133,"offset":5795,"translation_vi":"Chùy một tay","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":134,"offset":5804,"translation_vi":"Kiếm hai tay","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":135,"offset":5811,"translation_vi":"Rìu hai tay","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":136,"offset":5818,"translation_vi":"Búa hai tay","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":137,"offset":5825,"translation_vi":"Giáo","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":138,"offset":5828,"translation_vi":"Gậy hai tay","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":139,"offset":5837,"translation_vi":"Trượng","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":140,"offset":5840,"translation_vi":"Kiếm đôi","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":141,"offset":5847,"translation_vi":"Rìu đôi","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":142,"offset":5854,"translation_vi":"Võ thuật","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":143,"offset":5859,"translation_vi":"Cung","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":144,"offset":5862,"translation_vi":"Súng","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":145,"offset":5865,"translation_vi":"　　<c3>【Welt】<c1>\nTân binh Đại đội 7.\nXuất thân vùng biên viễn.\nÍt kinh nghiệm thực chiến,\nnhưng năng động, chính trực\nvà có khả năng cảm nhận\nSoma thiên bẩm rất cao.","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":146,"offset":6010,"translation_vi":"　　<c3>【Idea】<c1>\nCô gái mất trí nhớ,\ntừng ngủ trong kén\nở Junel Forest.\nDù bất an về số phận\nđang chờ mình phía trước,\ncô vẫn vui vẻ, kiên cường.","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":147,"offset":6153,"translation_vi":"　　<c3>【Millers】<c1>\nNữ đội viên Đại đội 7.\nNóng tính, hiếu thắng.\nHay ra vẻ đàn chị\ntrước mặt Welt,\nnhưng thực ra rất thích\nchăm lo cho đồng đội.","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":148,"offset":6298,"translation_vi":" 　<c3>【Cadenza】<c1>\nNam đội viên Đại đội 7.\nÔn hòa, tử tế,\nlời nói và hành động\nđều toát lên sự nhã nhặn.\nHam tìm tòi, hiểu biết\nsâu rộng về khảo cổ.","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":149,"offset":6440,"translation_vi":"　 <c3>【Jadis】<c1>\nĐội phó Đại đội 7.\nTính tình cởi mở,\nluôn xông vào chiến đấu\nkhông hề nao núng trước\nbất cứ kẻ địch nào, nên\nrất được đội viên quý mến.","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":150,"offset":6578,"translation_vi":"　<c3>【Einsatz】<c1>\nĐội trưởng Đại đội 7.\nBình tĩnh khi làm nhiệm vụ,\nsắc sảo trong việc giữ kỷ luật.\nĐồng thời, anh rất quan tâm\nđến sức khỏe và tinh thần\ncủa các đội viên.","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":151,"offset":6721,"translation_vi":"　　<c3>【Forte】<c1>\nNữ đội viên Đại đội 7.\nVui vẻ, hoạt bát.\nHễ gặp Millers là\nlại cãi nhau, nhưng\nchính cảnh tượng ấy\nlàm mọi người thư giãn.","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":152,"offset":6866,"translation_vi":"　 <c3>【Granada】<c1>\nNữ đội viên Đại đội 7.\nÍt nói, lý trí,\ncó niềm tin vững chắc.\nCô kính trọng người quen cũ\nlà Cadenza và âm thầm\ndõi theo hành động của anh.","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":153,"offset":7010,"translation_vi":"？？？","status":"keep_original"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":154,"offset":7017,"translation_vi":"<c3>【Battlers】\n<c5>Đặc điểm Class:<c1>\n・HP cao nhất,\n　giỏi cận chiến,\n　là Class đa năng.\n・Học kỹ năng\n　tăng cường bản thân.","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":155,"offset":7146,"translation_vi":"<c3>【Corps】\n<c5>Đặc điểm Class:<c1>\n・Dùng được kỹ năng khiên,\n　cân bằng giữa\n　tấn công và phòng thủ.\n・Dùng phép ánh sáng\n　hỗ trợ đồng đội.","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":156,"offset":7287,"translation_vi":"<c3>【Darks】\n<c5>Đặc điểm Class:<c1>\n・Dùng phép bóng tối\n　để tấn công, làm yếu địch.\n・Tiêu hao HP bản thân\n　để tung đòn uy lực,\n　đồng thời có thể hồi phục.","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":157,"offset":7428,"translation_vi":"<c3>【Gunners】\n<c5>Đặc điểm Class:<c1>\n・Giỏi tấn công từ xa.\n・Học cách đặt bẫy\n　và gây trạng thái bất lợi.\n・Đảm nhiệm linh hoạt\n　tấn công và hỗ trợ.","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":158,"offset":7563,"translation_vi":"<c3>【Kampfs】\n<c5>Đặc điểm Class:<c1>\n・Tấn công cận chiến\n　với sức sát thương cao.\n・Dùng Combo đặc trưng\n　của Class để tạo ra\n　nhiều đòn đánh uy lực.","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":159,"offset":7700,"translation_vi":"<c3>【Somas】\n<c5>Đặc điểm Class:<c1>\n・Bậc thầy phép thuật.\n　Điều khiển phép 4 hệ.\n・Tấn công diện rộng\n　để quét sạch địch.","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":160,"offset":7825,"translation_vi":"<c3>【Vũ khí một tay】<c1>\n<c5>Loại vũ khí:<c1>\n3 loại: kiếm, rìu, chùy\n<c5>Đặc điểm:<c1>\n・Trang bị cùng khiên,\n　cân bằng công thủ,\n　chiến đấu ổn định.","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":161,"offset":7965,"translation_vi":"<c3>【Vũ khí hai tay】<c1>\n<c5>Loại vũ khí:<c1>\n3 loại: đại kiếm, đại rìu, đại búa\n<c5>Đặc điểm:<c1>\n・Tốc đánh chậm nhưng\n　mỗi đòn rất mạnh.\n・Phạm vi đánh rộng.","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":162,"offset":8105,"translation_vi":"<c3>【Giáo】<c1>\n<c5>Loại vũ khí:<c1>\n2 loại: Lance, Spear\n<c5>Đặc điểm:<c1>\n・So với vũ khí khác,\n　tầm đánh xa hơn.\n・Phạm vi đánh rộng.","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":163,"offset":8229,"translation_vi":"<c3>【Gậy hai tay】<c1>\n<c5>Đặc điểm:<c1>\n・Tầm đánh xa,\n　Công khá cao.\n・Vũ khí dạng đánh\n　cân bằng nhiều mặt.","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":164,"offset":8337,"translation_vi":"<c3>【Trượng】<c1>\n<c5>Đặc điểm:<c1>\n・Thường có hiệu ứng\n　tăng khả năng phép thuật\n　và tăng kháng\n　thuộc tính.","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":165,"offset":8441,"translation_vi":"<c3>【Song vũ khí】<c1>\n<c5>Loại vũ khí:<c1>\n2 loại: kiếm, rìu\n<c5>Đặc điểm:<c1>\n・Công thấp nhưng\n　ra đòn rất nhanh.\n・Trang bị riêng từng tay.","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":166,"offset":8571,"translation_vi":"<c3>【Võ thuật】<c1>\n<c5>Loại vũ khí:<c1>\nKnuckle, Katar,\nBaghnakh (3 loại)\n<c5>Đặc điểm:<c1>\n・Tầm ngắn nhưng mạnh.\n・Trang bị riêng từng tay.","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":167,"offset":8703,"translation_vi":"<c3>【Cung】<c1>\n<c5>Đặc điểm:<c1>\n・Tấn công từ xa.\n・Công thấp.\n・Dùng được nhiều loại\n　mũi tên thuộc tính.","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":168,"offset":8813,"translation_vi":"<c3>【Súng】<c1>\n<c5>Đặc điểm:<c1>\n・Tấn công từ xa.\n・Mạnh hơn cung.\n・Dùng được kỹ năng\n　gây trạng thái bất lợi\n　cho kẻ địch.","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":169,"offset":8942,"translation_vi":"<c3>【Vũ khí sở trường】<c1>\n・Vũ khí một tay・hai tay\n・Song vũ khí\n<c5>Đặc điểm vũ khí:<c1>\nHọc được 3 nhóm kỹ năng\nvũ khí, có thể chiến đấu\ntheo nhiều phong cách.","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":170,"offset":9072,"translation_vi":"<c3>【Vũ khí sở trường】<c1>\n・Vũ khí một tay\n・Giáo\n<c5>Đặc điểm vũ khí:<c1>\nKhác các Class khác,\nvũ khí một tay có thể học\nkỹ năng chủ yếu dùng khiên.","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":171,"offset":9181,"translation_vi":"<c3>【Vũ khí sở trường】<c1>\n・Vũ khí hai tay\n・Giáo\n<c5>Đặc điểm vũ khí:<c1>\nHọc nhiều kỹ năng\nthiên về tấn công,\ntiêu hao cả HP bản thân.","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":172,"offset":9282,"translation_vi":"<c3>【Vũ khí sở trường】<c1>\n・Cung\n・Súng\n<c5>Đặc điểm vũ khí:<c1>\nDù cùng là vũ khí tầm xa,\ntác dụng của kỹ năng\nhọc được hoàn toàn khác.","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":173,"offset":9385,"translation_vi":"<c3>【Vũ khí sở trường】<c1>\n・Song vũ khí・Võ thuật\n・Gậy hai tay\n<c5>Đặc điểm vũ khí:<c1>\nCombo có thể kích hoạt\nsẽ thay đổi tùy theo\nvũ khí sở trường đang dùng.","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":174,"offset":9506,"translation_vi":"<c3>【Vũ khí sở trường】<c1>\n・Trượng\n<c5>Đặc điểm vũ khí:<c1>\nVẫn có thể dùng phép\nkhi trang bị vũ khí khác,\nnhưng trượng mang lại\nlợi ích cho phép thuật.","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":175,"offset":9627,"translation_vi":"<c5>Normal:<c1>\nĐộ khó thông thường, không có hiệu chỉnh.\nTận hưởng trận chiến vừa sức.","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":176,"offset":9702,"translation_vi":"<c5>Expert:<c1>\nChỉ số thuộc tính của bạn được hiệu chỉnh,\nsức mạnh kẻ địch tăng lên.","status":"draft_needs_context"}
+{"resource":"data/layout/jp/titstr.db","group":"db_text_pool","pool_index":177,"offset":9779,"translation_vi":"<c5>Master:<c1>\nĐộ khó cao nhất, kẻ địch mạnh hơn hẳn,\nchỉ số thuộc tính được hiệu chỉnh rất lớn.","status":"draft_needs_context"}
