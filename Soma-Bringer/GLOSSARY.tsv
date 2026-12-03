@@ -1517,3 +1517,18 @@ EXシナリオ	cốt truyện EX	ui	editorial
 パルマ川　東	East　Palma River	map_label	provisional_cp014
 モイラの断崖　南	South　Moira Cliff	map_label	provisional_cp014
 モイラの断崖　北	North　Moira Cliff	map_label	provisional_cp014
+キメラのハート	Chimera Heart	item	provisional_existing_cp005
+工作機の修理用部品	Machine Repair Parts	item	provisional_existing_cp003
+ミス・アマティーのブロマイド	Miss Amati Photograph	item	provisional_existing_cp003
+ポルルの水	Porul Water	item	provisional_existing_cp003
+フィーデル	Fidel	character	provisional_existing_cp003
+パーフリング	Purfling	character	provisional_existing_cp003
+ゲシュトップ	Gestop	character	provisional_existing_cp005
+民兵	dân quân	faction	editorial_existing_cp003
+大森林の任務	Nhiệm vụ trong Junel Forest	quest_title	editorial_cp015
+クエスト	Nhiệm vụ	ui	editorial_cp015
+依頼人	Người nhờ	ui	editorial_cp015
+内容	Nội dung	ui	editorial_cp015
+アビリティの登録	Gán kỹ năng	ui	editorial_cp015
+弱点属性	Thuộc tính điểm yếu	ui	editorial_cp015
+エンディング	Kết thúc	event_title	editorial_cp015
