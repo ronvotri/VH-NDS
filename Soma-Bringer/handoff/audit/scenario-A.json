@@ -1,0 +1,151 @@
+{
+  "checks": [
+    {
+      "part": "CP012-A",
+      "n": 192,
+      "start": 374964,
+      "end": 458348,
+      "kh": "d77f38de",
+      "th": "6d606ecb"
+    },
+    {
+      "part": "CP012-B",
+      "n": 146,
+      "start": 459984,
+      "end": 509405,
+      "kh": "d956a2cc",
+      "th": "785b3149"
+    },
+    {
+      "part": "CP002-scenario",
+      "n": 298,
+      "start": 510680,
+      "end": 557071,
+      "kh": "59db84b1",
+      "th": "ca8c5078"
+    },
+    {
+      "part": "CP003-scenario",
+      "n": 421,
+      "start": 557164,
+      "end": 646594,
+      "kh": "2f456a2d",
+      "th": "ec9efc2e"
+    },
+    {
+      "part": "CP004-A",
+      "n": 299,
+      "start": 646621,
+      "end": 673901,
+      "kh": "ace20ff4",
+      "th": "1c4f2404"
+    },
+    {
+      "part": "CP004-B",
+      "n": 297,
+      "start": 673965,
+      "end": 713788,
+      "kh": "2b5bcfa3",
+      "th": "15f00b29"
+    },
+    {
+      "part": "CP004-C",
+      "n": 313,
+      "start": 713801,
+      "end": 745276,
+      "kh": "479747ef",
+      "th": "d12d09ad"
+    },
+    {
+      "part": "CP005-A",
+      "n": 247,
+      "start": 747376,
+      "end": 787031,
+      "kh": "77fe6b8c",
+      "th": "45d54baa"
+    },
+    {
+      "part": "CP005-B",
+      "n": 300,
+      "start": 792344,
+      "end": 861358,
+      "kh": "ff669551",
+      "th": "aee56e42"
+    },
+    {
+      "part": "CP005-C",
+      "n": 318,
+      "start": 861937,
+      "end": 895161,
+      "kh": "e59f9c78",
+      "th": "4e802391"
+    },
+    {
+      "part": "CP005-D",
+      "n": 283,
+      "start": 897968,
+      "end": 932193,
+      "kh": "3315d910",
+      "th": "688a4478"
+    },
+    {
+      "part": "CP005-E",
+      "n": 110,
+      "start": 932202,
+      "end": 939253,
+      "kh": "db16a6d0",
+      "th": "2c13f26a"
+    }
+  ],
+  "superseded": [
+    {
+      "offset": 510704,
+      "covered": true
+    },
+    {
+      "offset": 510758,
+      "covered": true
+    },
+    {
+      "offset": 510819,
+      "covered": true
+    },
+    {
+      "offset": 510845,
+      "covered": true
+    },
+    {
+      "offset": 511032,
+      "covered": true
+    },
+    {
+      "offset": 513395,
+      "covered": true
+    },
+    {
+      "offset": 513464,
+      "covered": true
+    },
+    {
+      "offset": 513581,
+      "covered": true
+    },
+    {
+      "offset": 513678,
+      "covered": true
+    },
+    {
+      "offset": 515719,
+      "covered": true
+    },
+    {
+      "offset": 515773,
+      "covered": true
+    },
+    {
+      "offset": 515887,
+      "covered": true
+    }
+  ],
+  "source": "CP000 sample is not imported."
+}
