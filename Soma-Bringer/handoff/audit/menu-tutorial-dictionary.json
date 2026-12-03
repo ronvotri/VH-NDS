@@ -1,0 +1,96 @@
+{
+  "checks": [
+    {
+      "part": "tuto1",
+      "name": "data/menu/tuto/tuto1.dat",
+      "n": 15,
+      "kh": "5a89a960",
+      "th": "e81c0fde"
+    },
+    {
+      "part": "tuto2",
+      "name": "data/menu/tuto/tuto2.dat",
+      "n": 21,
+      "kh": "df1e1a2d",
+      "th": "eb019f31"
+    },
+    {
+      "part": "tuto3",
+      "name": "data/menu/tuto/tuto3.dat",
+      "n": 29,
+      "kh": "2558f129",
+      "th": "4ba9485b"
+    },
+    {
+      "part": "tuto4",
+      "name": "data/menu/tuto/tuto4.dat",
+      "n": 13,
+      "kh": "487cf82b",
+      "th": "11dc5557"
+    },
+    {
+      "part": "tuto5",
+      "name": "data/menu/tuto/tuto5.dat",
+      "n": 11,
+      "kh": "7079e5d7",
+      "th": "703943a5"
+    },
+    {
+      "part": "tuto6",
+      "name": "data/menu/tuto/tuto6.dat",
+      "n": 9,
+      "kh": "a2cfcc98",
+      "th": "3d128d9e"
+    },
+    {
+      "part": "dic",
+      "name": "data/menu/dic/dic.dat",
+      "n": 84,
+      "kh": "45f2406d",
+      "th": "3bcd6197"
+    },
+    {
+      "part": "dic1",
+      "name": "data/menu/dic/dic1.dat",
+      "n": 60,
+      "kh": "0981d396",
+      "th": "8e1f5fa0"
+    },
+    {
+      "part": "dic2",
+      "name": "data/menu/dic/dic2.dat",
+      "n": 45,
+      "kh": "e255046b",
+      "th": "dff41ec3"
+    },
+    {
+      "part": "dic3",
+      "name": "data/menu/dic/dic3.dat",
+      "n": 42,
+      "kh": "dfe65795",
+      "th": "b520069b"
+    },
+    {
+      "part": "dic4",
+      "name": "data/menu/dic/dic4.dat",
+      "n": 37,
+      "kh": "f6fac7d4",
+      "th": "c94255ce"
+    },
+    {
+      "part": "dic5",
+      "name": "data/menu/dic/dic5.dat",
+      "n": 15,
+      "kh": "01bfdcc4",
+      "th": "1b9cf068"
+    },
+    {
+      "part": "dic6",
+      "name": "data/menu/dic/dic6.dat",
+      "n": 14,
+      "kh": "ca63927d",
+      "th": "cc52f91f"
+    }
+  ],
+  "token_exception": "tuto3.dat offset 10386: % followed by Vietnamese prose is literal percent, not printf % c. Normalized for signature only; text unchanged."
+}
