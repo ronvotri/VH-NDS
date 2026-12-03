@@ -1,0 +1,198 @@
+{
+  "source_sha256": "7921aec2a8c4b2851a81ce1defb0826c4870cd181441550c0f38621392b5826b",
+  "prior_overlay_sha256": "23696f9fca86efd27b6ba438fae824d5a4a5a16ce6209573b708882610b9388f",
+  "new": 269,
+  "distinct_new_source": 260,
+  "source_segments_examined": 513,
+  "retained_not_translated": 244,
+  "retained_by_reason": {
+    "proper_name_or_named_distractor_quiz_choice": 211,
+    "numeric_quiz_choice": 21,
+    "code_quiz_choice": 7,
+    "speaker_label": 5
+  },
+  "deferred": 0,
+  "old_revised": 0,
+  "total_draft_translated": 16584,
+  "total_segments": 31208,
+  "cumulative_confirmed_retained": 14139,
+  "remaining_unclassified_or_pending": 485,
+  "audited_adjusted_denominator": 17069,
+  "by_resource": {
+    "mg04_minigame01_N.msd": {
+      "source_segments": 448,
+      "new": 208,
+      "retained": 240,
+      "deferred": 0
+    },
+    "mg04_minigame03_N.msd": {
+      "source_segments": 43,
+      "new": 40,
+      "retained": 3,
+      "deferred": 0
+    },
+    "mg04_minigame05_N.msd": {
+      "source_segments": 22,
+      "new": 21,
+      "retained": 1,
+      "deferred": 0
+    }
+  },
+  "quiz_questions": 100,
+  "quiz_choices": 340,
+  "explicit_context_pairs": 6,
+  "space_padding_restored": 0,
+  "runtime_tested": false,
+  "checks": [
+    "source/prior/retained SHA-256",
+    "compound key uniqueness",
+    "metadata and source unchanged",
+    "NFC",
+    "known tokens, Code, LF/CR, numbers, parentheses, per-line padding",
+    "quiz question and choice IDs/order, five-star rating preserved",
+    "same-function merchant rule pairs",
+    "prior entries unchanged"
+  ],
+  "needs_runtime": [
+    {
+      "resource": "MESSAGE/MINIGAME/mg04_minigame01_N.msd",
+      "message_id": 1070,
+      "note": "Judgment Link and invented alternative names kept English."
+    },
+    {
+      "resource": "MESSAGE/MINIGAME/mg04_minigame01_N.msd",
+      "message_id": 1180,
+      "note": "Roan spelling retained as source variant of Rhoan."
+    },
+    {
+      "resource": "MESSAGE/MINIGAME/mg04_minigame01_N.msd",
+      "message_id": 1210,
+      "note": "Pick-up Sack and other answer names retained."
+    },
+    {
+      "resource": "MESSAGE/MINIGAME/mg04_minigame01_N.msd",
+      "message_id": 1220,
+      "note": "Source calls siblings twins and younger sister; retain both."
+    },
+    {
+      "resource": "MESSAGE/MINIGAME/mg04_minigame01_N.msd",
+      "message_id": 1320,
+      "note": "All item-like choices kept EN, including Water/Poison distractors."
+    },
+    {
+      "resource": "MESSAGE/MINIGAME/mg04_minigame01_N.msd",
+      "message_id": 1340,
+      "note": "Haochy vocalization matches prior fm01_10 and fm02_12 dialogue."
+    },
+    {
+      "resource": "MESSAGE/MINIGAME/mg04_minigame01_N.msd",
+      "message_id": 1410,
+      "note": "Fortune-Teller Alley retains original split name."
+    },
+    {
+      "resource": "MESSAGE/MINIGAME/mg04_minigame01_N.msd",
+      "message_id": 1440,
+      "note": "Genesis answer kept despite earlier Rusted Battle Sword tutorial; do not fix quiz logic."
+    },
+    {
+      "resource": "MESSAGE/MINIGAME/mg04_minigame01_N.msd",
+      "message_id": 1480,
+      "note": "Keep all answer meanings including odd animal-speech distractor."
+    },
+    {
+      "resource": "MESSAGE/MINIGAME/mg04_minigame01_N.msd",
+      "message_id": 1500,
+      "note": "Translate all descriptive options; Shark's Jaw proper name kept."
+    },
+    {
+      "resource": "MESSAGE/MINIGAME/mg04_minigame01_N.msd",
+      "message_id": 1550,
+      "note": "Keep trailing ASCII space and FRST/ICE/FIRE choices."
+    },
+    {
+      "resource": "MESSAGE/MINIGAME/mg04_minigame01_N.msd",
+      "message_id": 1580,
+      "note": "Room labels and alternate label Armory kept EN together."
+    },
+    {
+      "resource": "MESSAGE/MINIGAME/mg04_minigame01_N.msd",
+      "message_id": 1660,
+      "note": "Flower meaning checked against Kamui dialogue and NPC profiles."
+    },
+    {
+      "resource": "MESSAGE/MINIGAME/mg04_minigame01_N.msd",
+      "message_id": 1710,
+      "note": "Generic objects translated together; Dragon Helmet used as descriptive distractor."
+    },
+    {
+      "resource": "MESSAGE/MINIGAME/mg04_minigame01_N.msd",
+      "message_id": 1750,
+      "note": "Control matches flower meaning from prior Kamui dialogue."
+    },
+    {
+      "resource": "MESSAGE/MINIGAME/mg04_minigame01_N.msd",
+      "message_id": 1760,
+      "note": "All Great Spear alternate names preserved."
+    },
+    {
+      "resource": "MESSAGE/MINIGAME/mg04_minigame01_N.msd",
+      "message_id": 1870,
+      "note": "Flower meaning checked against earlier Golden Plant dialogue."
+    },
+    {
+      "resource": "MESSAGE/MINIGAME/mg04_minigame01_N.msd",
+      "message_id": 1880,
+      "note": "Giving you support follows Kamui flower dialogue; profile uses shorter su ung ho."
+    },
+    {
+      "resource": "MESSAGE/MINIGAME/mg04_minigame01_N.msd",
+      "message_id": 1940,
+      "note": "Name meaning translated as common phrases, Desert Wind consistent with Anwar dialogue."
+    },
+    {
+      "resource": "MESSAGE/MINIGAME/mg04_minigame01_N.msd",
+      "message_id": 1970,
+      "note": "Gold Cup origin matches fm01_10 yellowing leaves."
+    },
+    {
+      "resource": "MESSAGE/MINIGAME/mg04_minigame01_N.msd",
+      "message_id": 4000,
+      "note": "Unusual expected so much wording interpreted as Georg expecting more."
+    },
+    {
+      "resource": "MESSAGE/MINIGAME/mg04_minigame03_N.msd",
+      "message_id": 2000,
+      "note": "Stake amounts 100/200/400/800/1600 and double-or-lose condition unchanged."
+    },
+    {
+      "resource": "MESSAGE/MINIGAME/mg04_minigame03_N.msd",
+      "message_id": 4003,
+      "note": "Filled slot translated nonempty slot, verify target type."
+    },
+    {
+      "resource": "MESSAGE/MINIGAME/mg04_minigame05_N.msd",
+      "message_id": 1010,
+      "note": "Erase one interpreted as scratch one cell based on Zeno-9 description."
+    },
+    {
+      "resource": "MESSAGE/MINIGAME/mg04_minigame05_N.msd",
+      "message_id": 1050,
+      "note": "Match 3 unchanged; verify card-game wording."
+    },
+    {
+      "resource": "MESSAGE/MINIGAME/mg04_minigame05_N.msd",
+      "message_id": 1081,
+      "note": "Out of cards implied by surrounding card messages."
+    }
+  ],
+  "sha256": {
+    "CP026_combined_overlay.jsonl": "63208aa8b0de70ff2db8bb5262953d09dc598d487ba568341ec2b2f9c1b923eb",
+    "CP026_confirmed_retained_index.jsonl": "24531476b8e3237b9feb3b75f00920ce0e23ba247bede4efd900c4b572a610ad",
+    "CP026_context_pairs.jsonl": "54bc959197c5d2358881dc47944f59f3ebcdba448fb44df0aa4ed68ed7d5493b",
+    "CP026_new.jsonl": "6362c9bba5c82a0b770af052c978edfefa42f3c32fc7c0c8b2ff10bfc02c0fbd",
+    "CP026_patch.jsonl": "f3fa90a1ffd54c21eea0f54075c88dc7c0834be93fe6d2d1e1d2ffb9c7ddd754",
+    "CP026_retained.jsonl": "423c0960b1e00a971fcde2916adb681973d7d26c3f1199dc77a60f97fc2d2de5",
+    "CP026_review_ledger.jsonl": "f99fb609452e2cf013339338191508fe33eee6f90b7e7202afd4f8ee5e234707",
+    "CP026_patch.jsonl.xz.b64": "289a73061baf0b7a68db00025b7a4700172b7d9e526827dddcc1bacd9e4ffb17"
+  }
+}
