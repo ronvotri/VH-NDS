@@ -1,0 +1,186 @@
+{
+  "source_sha256": "7921aec2a8c4b2851a81ce1defb0826c4870cd181441550c0f38621392b5826b",
+  "prior_overlay_sha256": "63208aa8b0de70ff2db8bb5262953d09dc598d487ba568341ec2b2f9c1b923eb",
+  "new": 375,
+  "distinct_new_source": 374,
+  "source_segments_examined": 414,
+  "retained_not_translated": 38,
+  "retained_by_reason": {
+    "speaker_label": 36,
+    "vocalization": 1,
+    "punctuation": 1
+  },
+  "deferred": 1,
+  "old_revised": 0,
+  "total_draft_translated": 16959,
+  "total_segments": 31208,
+  "cumulative_confirmed_retained": 14177,
+  "remaining_unclassified_or_pending": 72,
+  "audited_adjusted_denominator": 17031,
+  "by_resource": {
+    "mg04_new_world_N.msd": {
+      "source_segments": 414,
+      "new": 375,
+      "retained": 38,
+      "deferred": 1
+    }
+  },
+  "ambient_dialogue_groups": 141,
+  "companion_dialogue_groups": 56,
+  "space_padding_restored": 1,
+  "runtime_tested": false,
+  "checks": [
+    "source/prior/retained SHA-256",
+    "compound key uniqueness",
+    "metadata and source unchanged",
+    "NFC",
+    "known tokens, Code, LF/CR, numbers, parentheses, per-line padding",
+    "explicit ordinal coverage of all 414 New World records",
+    "prior entries unchanged"
+  ],
+  "needs_runtime": [
+    {
+      "ordinal": 38,
+      "message_id": 320,
+      "segment_index": 0,
+      "note": "waking up to town appears to be a typo for walking up to town; provisional movement wording."
+    },
+    {
+      "ordinal": 51,
+      "message_id": 420,
+      "segment_index": 0,
+      "note": "Dynamic dead-end is deliberately odd; keep joke."
+    },
+    {
+      "ordinal": 70,
+      "message_id": 530,
+      "segment_index": 0,
+      "note": "Perkele here is explicitly a dog name, not a boss."
+    },
+    {
+      "ordinal": 91,
+      "message_id": 650,
+      "segment_index": 0,
+      "note": "Deferred: sister age unspecified; adjacent little sister line has no proven same speaker. Verify speaker mapping."
+    },
+    {
+      "ordinal": 98,
+      "message_id": 700,
+      "segment_index": 1,
+      "note": "Earthworm on tree kept as source."
+    },
+    {
+      "ordinal": 134,
+      "message_id": 830,
+      "segment_index": 5,
+      "note": "Abrupt contradictory dismissal kept."
+    },
+    {
+      "ordinal": 155,
+      "message_id": 930,
+      "segment_index": 0,
+      "note": "Cover ears while hearing wind, source paradox retained."
+    },
+    {
+      "ordinal": 168,
+      "message_id": 1010,
+      "segment_index": 1,
+      "note": "Speaker uses royal subjects; role inferred only for this group, identity unknown."
+    },
+    {
+      "ordinal": 207,
+      "message_id": 1200,
+      "segment_index": 0,
+      "note": "Trailing source space kept."
+    },
+    {
+      "ordinal": 215,
+      "message_id": 1240,
+      "segment_index": 0,
+      "note": "Flash and missing memories of growing old retained."
+    },
+    {
+      "ordinal": 218,
+      "message_id": 1250,
+      "segment_index": 0,
+      "note": "Fantasy grass lore, no new item identification."
+    },
+    {
+      "ordinal": 241,
+      "message_id": 1400,
+      "segment_index": 0,
+      "note": "Haochy-like vocalization consistent with CP026; identity unconfirmed."
+    },
+    {
+      "ordinal": 250,
+      "message_id": 1440,
+      "segment_index": 1,
+      "note": "Young one explicitly supports older-to-younger register."
+    },
+    {
+      "ordinal": 270,
+      "message_id": 1520,
+      "segment_index": 1,
+      "note": "Element names Fire/Forest/Ice/Lightning retained; not assigned extra lore."
+    },
+    {
+      "ordinal": 276,
+      "message_id": 1550,
+      "segment_index": 0,
+      "note": "Her personifies flower as clarified in same group."
+    },
+    {
+      "ordinal": 299,
+      "message_id": 1630,
+      "segment_index": 1,
+      "note": "Soft and quiet both preserved."
+    },
+    {
+      "ordinal": 319,
+      "message_id": 2020,
+      "segment_index": 1,
+      "note": "Source typo the you read as then you."
+    },
+    {
+      "ordinal": 337,
+      "message_id": 2320,
+      "segment_index": 0,
+      "note": "Intimate one wording kept, no extra marriage implication."
+    },
+    {
+      "ordinal": 358,
+      "message_id": 3130,
+      "segment_index": 0,
+      "note": "Elf lifespan and uncertainty preserved."
+    },
+    {
+      "ordinal": 374,
+      "message_id": 3400,
+      "segment_index": 0,
+      "note": "Explicit strong guys kept; no global player gender assumption."
+    },
+    {
+      "ordinal": 401,
+      "message_id": 4230,
+      "segment_index": 1,
+      "note": "Value and irreplaceable existences interpreted as things that matter."
+    },
+    {
+      "ordinal": 409,
+      "message_id": 4330,
+      "segment_index": 0,
+      "note": "Finish line means journey continues, not a gameplay completion flag."
+    }
+  ],
+  "sha256": {
+    "CP027_combined_overlay.jsonl": "fa8416291052ad6a5b87d818b049a56e37b3b8621b2dfa7cfba9071dbf7c34f9",
+    "CP027_confirmed_retained_index.jsonl": "56b93935e3405e5919233e7e7feacdf86c5ab6dc57746d6101f83000f95d485a",
+    "CP027_deferred.jsonl": "b810383206ced08e2250b15183b5025f2b297b624656bdefe0e7c1140d1025bd",
+    "CP027_new.jsonl": "ded95be70f4f14ee8845f361e9f6ad9d482557e19e162fc2014fa39c7edce43a",
+    "CP027_patch.jsonl": "c568d795d55bf25eef4360532adefd9673cc7bb4563db0fee31887fecad33c7b",
+    "CP027_remaining_pending.jsonl": "440ab3d4514b4968ef8d2e789b7acb61a88430247fcb9e30a76d7d010472e1e8",
+    "CP027_retained.jsonl": "93377cba9399df11e58053f30b7bf3bc2a5493f2f0850a16f03e71c3ce5cfbda",
+    "CP027_review_ledger.jsonl": "0fec62614a9f6b28ad75b9a4911e7468a28a954f97902d5026e14c1501279e5e",
+    "CP027_patch.jsonl.xz.b64": "fea9c21144e51de365a95c4405ebebf8efd9c8dd67340ac8bd7531a053237dc2"
+  }
+}
