@@ -1,48 +1,48 @@
 {"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":640,"translation_vi":"Life Bottle","status":"draft_needs_context"}
-{"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":653,"translation_vi":"Hồi dần một ít HP.\r\nTồn trữ tối đa　99\r\nHồi chiêu 5 giây","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":653,"translation_vi":"Hồi dần một ít HP.\r\nSố lượng tối đa　99\r\nHồi chiêu 5 giây","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":705,"translation_vi":"Middle Bottle","status":"draft_needs_context"}
-{"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":718,"translation_vi":"Hồi dần HP.\r\nTồn trữ tối đa　80\r\nHồi chiêu 5 giây","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":718,"translation_vi":"Hồi dần HP.\r\nSố lượng tối đa　80\r\nHồi chiêu 5 giây","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":768,"translation_vi":"Large Bottle","status":"draft_needs_context"}
-{"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":781,"translation_vi":"Hồi dần lượng HP vừa phải.\r\nTồn trữ tối đa　70\r\nHồi chiêu 5 giây","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":781,"translation_vi":"Hồi dần lượng HP vừa phải.\r\nSố lượng tối đa　70\r\nHồi chiêu 5 giây","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":833,"translation_vi":"High Bottle","status":"draft_needs_context"}
-{"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":844,"translation_vi":"Hồi dần lượng HP lớn.\r\nTồn trữ tối đa　60\r\nHồi chiêu 5 giây","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":844,"translation_vi":"Hồi dần lượng HP lớn.\r\nSố lượng tối đa　60\r\nHồi chiêu 5 giây","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":896,"translation_vi":"Ex Bottle","status":"draft_needs_context"}
-{"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":909,"translation_vi":"Hồi dần lượng HP cực lớn.\r\nTồn trữ tối đa　50\r\nHồi chiêu 5 giây","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":909,"translation_vi":"Hồi dần lượng HP cực lớn.\r\nSố lượng tối đa　50\r\nHồi chiêu 5 giây","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":961,"translation_vi":"Soma Crystal","status":"draft_needs_context"}
-{"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":976,"translation_vi":"Hồi dần một ít SP.\r\nTồn trữ tối đa　99\r\nHồi chiêu 5 giây","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":976,"translation_vi":"Hồi dần một ít SP.\r\nSố lượng tối đa　99\r\nHồi chiêu 5 giây","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":1028,"translation_vi":"Middle Crystal","status":"draft_needs_context"}
-{"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":1043,"translation_vi":"Hồi dần SP.\r\nTồn trữ tối đa　80\r\nHồi chiêu 5 giây","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":1043,"translation_vi":"Hồi dần SP.\r\nSố lượng tối đa　80\r\nHồi chiêu 5 giây","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":1093,"translation_vi":"Large Crystal","status":"draft_needs_context"}
-{"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":1108,"translation_vi":"Hồi dần lượng SP vừa phải.\r\nTồn trữ tối đa　70\r\nHồi chiêu 5 giây","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":1108,"translation_vi":"Hồi dần lượng SP vừa phải.\r\nSố lượng tối đa　70\r\nHồi chiêu 5 giây","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":1160,"translation_vi":"High Crystal","status":"draft_needs_context"}
-{"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":1173,"translation_vi":"Hồi dần lượng SP lớn.\r\nTồn trữ tối đa　60\r\nHồi chiêu 5 giây","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":1173,"translation_vi":"Hồi dần lượng SP lớn.\r\nSố lượng tối đa　60\r\nHồi chiêu 5 giây","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":1225,"translation_vi":"Ex Crystal","status":"draft_needs_context"}
-{"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":1240,"translation_vi":"Hồi dần lượng SP cực lớn.\r\nTồn trữ tối đa　50\r\nHồi chiêu 5 giây","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":1240,"translation_vi":"Hồi dần lượng SP cực lớn.\r\nSố lượng tối đa　50\r\nHồi chiêu 5 giây","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":1292,"translation_vi":"Magic Stone","status":"draft_needs_context"}
-{"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":1299,"translation_vi":"Hồi ngay 25% HP và SP.\r\nTồn trữ tối đa　30\r\nHồi chiêu 15 giây","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":1299,"translation_vi":"Hồi ngay 25% HP và SP.\r\nSố lượng tối đa　30\r\nHồi chiêu 15 giây","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":1357,"translation_vi":"Holy Stone","status":"draft_needs_context"}
-{"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":1362,"translation_vi":"Hồi ngay 50% HP và SP.\r\nTồn trữ tối đa　30\r\nHồi chiêu 30 giây","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":1362,"translation_vi":"Hồi ngay 50% HP và SP.\r\nSố lượng tối đa　30\r\nHồi chiêu 30 giây","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":1420,"translation_vi":"Philosopher's Stone","status":"draft_needs_context"}
-{"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":1429,"translation_vi":"Hồi đầy HP và SP ngay lập tức.\r\nTồn trữ tối đa　30\r\nHồi chiêu 1 phút","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":1429,"translation_vi":"Hồi đầy HP và SP ngay lập tức.\r\nSố lượng tối đa　30\r\nHồi chiêu 1 phút","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":1487,"translation_vi":"Soma Gate","status":"draft_needs_context"}
-{"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":1500,"translation_vi":"Tạo Soma Gate dẫn về căn cứ.\r\nTồn trữ tối đa　99","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":1500,"translation_vi":"Tạo Soma Gate dẫn về căn cứ.\r\nSố lượng tối đa　99","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":1553,"translation_vi":"Life Drop","status":"draft_needs_context"}
-{"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":1566,"translation_vi":"Tăng HP tối đa thêm 100.\r\nTồn trữ tối đa　1","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":1566,"translation_vi":"Tăng HP tối đa thêm 100.\r\nSố lượng tối đa　1","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":1603,"translation_vi":"Soma Drop","status":"draft_needs_context"}
-{"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":1618,"translation_vi":"Tăng SP tối đa thêm 50.\r\nTồn trữ tối đa　1","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":1618,"translation_vi":"Tăng SP tối đa thêm 50.\r\nSố lượng tối đa　1","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":1654,"translation_vi":"Healing Bell","status":"draft_needs_context"}
-{"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":1667,"translation_vi":"Hồi ngay 20% HP cho đồng đội trong một phạm vi nhất định.\r\nTồn trữ tối đa　30\r\nHồi chiêu 24 giây","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":1667,"translation_vi":"Hồi ngay 20% HP cho đồng đội trong một phạm vi nhất định.\r\nSố lượng tối đa　30\r\nHồi chiêu 24 giây","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":1739,"translation_vi":"Joy Bell","status":"draft_needs_context"}
-{"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":1754,"translation_vi":"Hồi ngay 30% HP cho đồng đội trong một phạm vi nhất định.\r\nTồn trữ tối đa　20\r\nHồi chiêu 36 giây","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":1754,"translation_vi":"Hồi ngay 30% HP cho đồng đội trong một phạm vi nhất định.\r\nSố lượng tối đa　20\r\nHồi chiêu 36 giây","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":1826,"translation_vi":"Happiness Bell","status":"draft_needs_context"}
-{"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":1841,"translation_vi":"Hồi ngay 40% HP cho đồng đội trong một phạm vi nhất định.\r\nTồn trữ tối đa　10\r\nHồi chiêu 48 giây","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":1841,"translation_vi":"Hồi ngay 40% HP cho đồng đội trong một phạm vi nhất định.\r\nSố lượng tối đa　10\r\nHồi chiêu 48 giây","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":1913,"translation_vi":"Fighting Spirit Drink","status":"draft_needs_context"}
-{"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":1926,"translation_vi":"Hồi ngay 100％ lượng sát thương Break.\r\nTồn trữ tối đa　24\r\nHồi chiêu 28 giây","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":1926,"translation_vi":"Hồi ngay 100％ lượng sát thương Break.\r\nSố lượng tối đa　24\r\nHồi chiêu 28 giây","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":1998,"translation_vi":"Sands of Time","status":"draft_needs_context"}
-{"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":2005,"translation_vi":"Đặt lại toàn bộ thời gian hồi chiêu của vật phẩm tiêu hao.\r\nTồn trữ tối đa　9\r\nHồi chiêu 2 phút","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":2005,"translation_vi":"Đặt lại toàn bộ thời gian hồi chiêu của vật phẩm tiêu hao.\r\nSố lượng tối đa　9\r\nHồi chiêu 2 phút","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":2078,"translation_vi":"Attack Speed Pot","status":"draft_needs_context"}
-{"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":2093,"translation_vi":"Nhận hiệu ứng hỗ trợ Accel, tăng tốc đánh và tốc thi triển phép 20％.\r\nHiệu lực　60 giây\r\nTồn trữ tối đa　20\r\nHồi chiêu 5 giây","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":2093,"translation_vi":"Nhận hiệu ứng hỗ trợ Accel, tăng tốc đánh và tốc thi triển phép 20％.\r\nHiệu lực　60 giây\r\nSố lượng tối đa　20\r\nHồi chiêu 5 giây","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":2195,"translation_vi":"Movement Speed Pot","status":"draft_needs_context"}
-{"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":2210,"translation_vi":"Nhận hiệu ứng hỗ trợ Speed, tăng tốc di chuyển 20％.\r\nHiệu lực　60 giây\r\nTồn trữ tối đa　20\r\nHồi chiêu 5 giây","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":2210,"translation_vi":"Nhận hiệu ứng hỗ trợ Speed, tăng tốc di chuyển 20％.\r\nHiệu lực　60 giây\r\nSố lượng tối đa　20\r\nHồi chiêu 5 giây","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":2306,"translation_vi":"Resistance Pot","status":"draft_needs_context"}
-{"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":2317,"translation_vi":"Nhận hiệu ứng hỗ trợ Divine Magic, tăng kháng 20％.\r\nHiệu lực　60 giây\r\nTồn trữ tối đa　20\r\nHồi chiêu 5 giây","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[16]","group":"database_unresolved","offset":2317,"translation_vi":"Nhận hiệu ứng hỗ trợ Divine Magic, tăng kháng 20％.\r\nHiệu lực　60 giây\r\nSố lượng tối đa　20\r\nHồi chiêu 5 giây","status":"draft_needs_context"}

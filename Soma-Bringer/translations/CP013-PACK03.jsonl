@@ -86,12 +86,12 @@
 {"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":8684,"translation_vi":"Gây hiệu ứng mệt mỏi, giảm Thủ của địch xung quanh bản thân.","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":8737,"translation_vi":"Provoke","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":8742,"translation_vi":"Thu hút sự chú ý của địch xung quanh về phía mình.\r\nHồi chiêu 2 giây","status":"draft_needs_context"}
-{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":8790,"translation_vi":"Fighting Spirit","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":8790,"translation_vi":"Warrior's Cry","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":8801,"translation_vi":"Tăng HP tối đa và\r\nSP tối đa của bản thân và đồng đội xung quanh.\r\nHồi chiêu 20 giây","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":8884,"translation_vi":"Rage","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":8891,"translation_vi":"Mỗi lần tấn công trúng địch sẽ tích Charge,\r\ntăng sức mạnh đòn kế tiếp.\r\nTối đa 5 Charge　Hiệu lực 15 giây　Hồi chiêu 2 phút","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":9000,"translation_vi":"Holy Aura","status":"draft_needs_context"}
-{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":9015,"translation_vi":"Khi dùng Shield Guard, trở nên vô địch trước\r\nmọi đòn tấn công từ phía trước.　Trong lúc\r\ngiữ nút, liên tục tiêu hao SP.　Hồi chiêu 2 phút","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":9015,"translation_vi":"Khi dùng Shield Guard, miễn nhiễm\r\nmọi đòn tấn công từ phía trước.　Trong lúc\r\ngiữ nút, liên tục tiêu hao SP.　Hồi chiêu 2 phút","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":9139,"translation_vi":"Taunt","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":9148,"translation_vi":"Thu hút sự chú ý của địch trong vùng chỉ định về phía mình.\r\nHồi chiêu 2 giây","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":9204,"translation_vi":"Heal","status":"draft_needs_context"}

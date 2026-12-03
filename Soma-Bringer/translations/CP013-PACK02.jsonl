@@ -16,7 +16,7 @@
 {"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":7253,"translation_vi":"Triple Attack","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":7270,"translation_vi":"Chỉ dùng vũ khí một tay: Dùng vũ khí và khiên tấn công nhanh 3 lần.","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":7312,"translation_vi":"Emergency Dodge","status":"draft_needs_context"}
-{"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":7321,"translation_vi":"Chỉ dùng vũ khí một tay: Vô địch trong lúc lộn nhanh về trước.\r\nHồi chiêu 2 giây","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":7321,"translation_vi":"Chỉ dùng vũ khí một tay: Miễn nhiễm sát thương khi lộn nhanh về trước.\r\nHồi chiêu 2 giây","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":7383,"translation_vi":"Heavy Swing","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":7398,"translation_vi":"Chỉ dùng vũ khí hai tay: Tung một đòn cực mạnh.\r\nKhi Break: đập xuống nhẹ","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":7455,"translation_vi":"Spin Swing","status":"draft_needs_context"}
@@ -52,7 +52,7 @@
 {"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":8554,"translation_vi":"Stepping Dual Slash","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":8571,"translation_vi":"Chỉ dùng song vũ khí: Bước tới một bước và chém.\r\nKhi Break: đẩy lùi nhẹ","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":8636,"translation_vi":"Falcon Dash","status":"draft_needs_context"}
-{"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":8649,"translation_vi":"Chỉ dùng song vũ khí: Trong lúc lao đi với tốc độ cao,\r\nduy trì trạng thái vô địch.\r\nHồi chiêu 2 giây","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":8649,"translation_vi":"Chỉ dùng song vũ khí: Trong lúc lao đi với tốc độ cao,\r\nduy trì trạng thái miễn nhiễm sát thương.\r\nHồi chiêu 2 giây","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":8717,"translation_vi":"Double Strike","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":8734,"translation_vi":"Crescent Moon","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":8751,"translation_vi":"Shield Guard","status":"draft_needs_context"}
@@ -65,25 +65,25 @@
 {"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":8986,"translation_vi":"Shield Rush","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":9003,"translation_vi":"Chỉ dùng khiên: Vung khiên tấn công 2 lần.","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":9031,"translation_vi":"Double Thrust","status":"draft_needs_context"}
-{"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":9046,"translation_vi":"Chỉ dùng thương: Tấn công 2 lần liên tiếp.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":9046,"translation_vi":"Chỉ dùng giáo: Tấn công 2 lần liên tiếp.","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":9072,"translation_vi":"Heavy Thrust","status":"draft_needs_context"}
-{"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":9087,"translation_vi":"Chỉ dùng thương: Tung một đòn cực mạnh.\r\nKhi Break: đẩy lùi mạnh","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":9087,"translation_vi":"Chỉ dùng giáo: Tung một đòn cực mạnh.\r\nKhi Break: đẩy lùi mạnh","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":9142,"translation_vi":"High Thrust","status":"draft_needs_context"}
-{"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":9151,"translation_vi":"Chỉ dùng thương: Đâm chéo lên trên.\r\nKhi Break: hất văng nhẹ","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":9151,"translation_vi":"Chỉ dùng giáo: Đâm chéo lên trên.\r\nKhi Break: hất văng nhẹ","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":9202,"translation_vi":"Thrust Upper","status":"draft_needs_context"}
-{"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":9219,"translation_vi":"Chỉ dùng thương: Đâm hất địch lên.\r\nKhi Break: hất tung mạnh","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":9219,"translation_vi":"Chỉ dùng giáo: Đâm hất địch lên.\r\nKhi Break: hất tung mạnh","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":9268,"translation_vi":"Skewer","status":"draft_needs_context"}
-{"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":9279,"translation_vi":"Chỉ dùng thương: Lao tới, đâm địch 3 lần.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":9279,"translation_vi":"Chỉ dùng giáo: Lao tới, đâm địch 3 lần.","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":9319,"translation_vi":"High Skewer","status":"draft_needs_context"}
-{"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":9334,"translation_vi":"Chỉ dùng thương: Lao tới rồi đâm hất lên, tấn công 3 lần.\r\nĐòn 3 khi Break: hất tung mạnh","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":9334,"translation_vi":"Chỉ dùng giáo: Lao tới rồi đâm hất lên, tấn công 3 lần.\r\nĐòn 3 khi Break: hất tung mạnh","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":9395,"translation_vi":"Bee Stinger","status":"draft_needs_context"}
-{"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":9412,"translation_vi":"Chỉ dùng thương: Nhảy lên tung một đòn cực mạnh.\r\nKhi Break: đập xuống nhẹ","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":9412,"translation_vi":"Chỉ dùng giáo: Nhảy lên tung một đòn cực mạnh.\r\nKhi Break: đập xuống nhẹ","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":9475,"translation_vi":"Double Loop","status":"draft_needs_context"}
-{"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":9488,"translation_vi":"Chỉ dùng thương: Xoay người vung thương tấn công 2 lần.\r\nKhi Break: đẩy lùi mạnh","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":9488,"translation_vi":"Chỉ dùng giáo: Xoay người vung giáo tấn công 2 lần.\r\nKhi Break: đẩy lùi mạnh","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":9550,"translation_vi":"Sweep","status":"draft_needs_context"}
-{"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":9559,"translation_vi":"Chỉ dùng thương: Tấn công nhiều địch phía trước.\r\nKhi Break: đẩy lùi mạnh","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":9559,"translation_vi":"Chỉ dùng giáo: Tấn công nhiều địch phía trước.\r\nKhi Break: đẩy lùi mạnh","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":9622,"translation_vi":"Back Thrust","status":"draft_needs_context"}
-{"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":9637,"translation_vi":"Chỉ dùng thương: Nhảy lùi về sau rồi tấn công.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":9637,"translation_vi":"Chỉ dùng giáo: Nhảy lùi về sau rồi tấn công.","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":9676,"translation_vi":"Dark Slash","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":9693,"translation_vi":"Chỉ dùng vũ khí hai tay: Giữ nút để tích Charge, tiêu hao HP của bản thân để tấn công.\r\nKhi Break: đập xuống mạnh　Tối đa 5 Charge","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":9809,"translation_vi":"Spin Slash","status":"draft_needs_context"}
@@ -98,10 +98,10 @@
 {"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":10114,"translation_vi":"Hammer Shake","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":10131,"translation_vi":"Skull Breaker","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":10148,"translation_vi":"Dark Spike","status":"draft_needs_context"}
-{"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":10163,"translation_vi":"Chỉ dùng thương: Giữ nút để tích Charge, tiêu hao HP của bản thân để tấn công.　Khi Break: đẩy lùi mạnh　Tối đa 5 Charge","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":10163,"translation_vi":"Chỉ dùng giáo: Giữ nút để tích Charge, tiêu hao HP của bản thân để tấn công.　Khi Break: đẩy lùi mạnh　Tối đa 5 Charge","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":10277,"translation_vi":"Double Spike","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":10292,"translation_vi":"Triple Spike","status":"draft_needs_context"}
-{"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":10309,"translation_vi":"Chỉ dùng thương: Tấn công 3 lần liên tiếp.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":10309,"translation_vi":"Chỉ dùng giáo: Tấn công 3 lần liên tiếp.","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":10335,"translation_vi":"Death Crimson","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":10350,"translation_vi":"Death Skewer","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":10365,"translation_vi":"Upper Spike","status":"draft_needs_context"}
@@ -149,8 +149,8 @@
 {"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":11669,"translation_vi":"Chỉ dùng súng: Bắn đạn lửa mạnh với tốc độ cao.","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":11706,"translation_vi":"Burst Shot","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":11723,"translation_vi":"Chỉ dùng súng: Bắn đạn tỏa cực mạnh ở cự ly gần.\r\nKhi Break: đẩy lùi mạnh","status":"draft_needs_context"}
-{"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":11790,"translation_vi":"Chỉ dùng cung: Vô địch trong lúc lộn nhanh về trước.\r\nHồi chiêu 2 giây","status":"draft_needs_context"}
-{"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":11846,"translation_vi":"Chỉ dùng súng: Vô địch trong lúc lộn nhanh về trước.\r\nHồi chiêu 2 giây","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":11790,"translation_vi":"Chỉ dùng cung: Miễn nhiễm sát thương khi lộn nhanh về trước.\r\nHồi chiêu 2 giây","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":11846,"translation_vi":"Chỉ dùng súng: Miễn nhiễm sát thương khi lộn nhanh về trước.\r\nHồi chiêu 2 giây","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":11902,"translation_vi":"Low Kick","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":11913,"translation_vi":"Chỉ dùng vũ khí võ thuật: Combo 1　Sau đòn này, đánh trúng combo\r\n2 và 3 theo thứ tự sẽ thêm thuộc tính vào combo 3,\r\ntạo Element Combo.","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":12022,"translation_vi":"Bullet Kick","status":"draft_needs_context"}
@@ -170,10 +170,10 @@
 {"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":12669,"translation_vi":"Dragon Blow","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":12684,"translation_vi":"Chỉ dùng vũ khí võ thuật: Combo 3　Áp sát thật nhanh để tấn công.\r\nElement Combo: thêm thuộc tính lửa.\r\nKhi Break: đẩy lùi mạnh","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":12768,"translation_vi":"Shadow Step","status":"draft_needs_context"}
-{"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":12785,"translation_vi":"Chỉ dùng vũ khí võ thuật: Trong lúc lao đi với tốc độ cao,\r\nduy trì trạng thái vô địch.\r\nHồi chiêu 2 giây","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":12785,"translation_vi":"Chỉ dùng vũ khí võ thuật: Trong lúc lao đi với tốc độ cao,\r\nduy trì trạng thái miễn nhiễm sát thương.\r\nHồi chiêu 2 giây","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":12849,"translation_vi":"Twin Edge","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":12862,"translation_vi":"Chỉ dùng song vũ khí: Combo 1　Tấn công 2 lần.　Sau đòn này, đánh trúng combo 2 và 3 theo thứ tự sẽ tạo Element Combo, thêm thuộc tính vào combo 3.","status":"draft_needs_context"}
-{"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":12980,"translation_vi":"Assassination","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":12980,"translation_vi":"Assassinate","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":12993,"translation_vi":"Chỉ dùng song vũ khí: Combo 1　Sau đòn này, đánh trúng combo 2 và 3 theo thứ tự sẽ khiến combo 3 phát sinh chí mạng hoặc\r\nxung kích (Deadly Combo).","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":13110,"translation_vi":"Sting","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":13121,"translation_vi":"Chỉ dùng song vũ khí: Combo 2　Nhảy lên rồi bổ xuống.\r\nKhi Break: đập xuống nhẹ","status":"draft_needs_context"}
@@ -190,25 +190,25 @@
 {"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":13658,"translation_vi":"Cannon Raid","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":13673,"translation_vi":"Chỉ dùng song vũ khí: Combo 3　Tấn công 3 lần.\r\nElement Combo: thêm thuộc tính lửa","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":13728,"translation_vi":"Double Hit","status":"draft_needs_context"}
-{"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":13737,"translation_vi":"Chỉ dùng côn hai tay: Combo 1　Tấn công 2 lần.　Sau đòn này, đánh trúng combo 2 và 3 theo thứ tự sẽ tạo Element Combo, thêm thuộc tính vào combo 3.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":13737,"translation_vi":"Chỉ dùng gậy hai tay: Combo 1　Tấn công 2 lần.　Sau đòn này, đánh trúng combo 2 và 3 theo thứ tự sẽ tạo Element Combo, thêm thuộc tính vào combo 3.","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":13855,"translation_vi":"Curse Strike","status":"draft_needs_context"}
-{"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":13864,"translation_vi":"Chỉ dùng côn hai tay: Combo 1　Sau đòn này, đánh trúng combo 2 và 3 theo thứ tự sẽ tạo Devil Combo, thêm hiệu ứng bất lợi vào combo 3.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":13864,"translation_vi":"Chỉ dùng gậy hai tay: Combo 1　Sau đòn này, đánh trúng combo 2 và 3 theo thứ tự sẽ tạo Devil Combo, thêm hiệu ứng bất lợi vào combo 3.","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":13973,"translation_vi":"Rising Strike","status":"draft_needs_context"}
-{"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":13986,"translation_vi":"Chỉ dùng côn hai tay: Combo 2　Vung từ dưới lên\r\nđể tấn công.\r\nKhi Break: hất tung nhẹ","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":13986,"translation_vi":"Chỉ dùng gậy hai tay: Combo 2　Vung từ dưới lên\r\nđể tấn công.\r\nKhi Break: hất tung nhẹ","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":14054,"translation_vi":"Helmet Crusher","status":"draft_needs_context"}
-{"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":14065,"translation_vi":"Chỉ dùng côn hai tay: Combo 2　Nhảy lên đồng thời bổ xuống tấn công.\r\nKhi Break: đập xuống nhẹ","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":14065,"translation_vi":"Chỉ dùng gậy hai tay: Combo 2　Nhảy lên đồng thời bổ xuống tấn công.\r\nKhi Break: đập xuống nhẹ","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":14141,"translation_vi":"Double Wheel Strike","status":"draft_needs_context"}
-{"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":14154,"translation_vi":"Chỉ dùng côn hai tay: Combo 2　Tiến về trước và tấn công 2 lần.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":14154,"translation_vi":"Chỉ dùng gậy hai tay: Combo 2　Tiến về trước và tấn công 2 lần.","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":14199,"translation_vi":"Hell Thrust","status":"draft_needs_context"}
-{"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":14208,"translation_vi":"Chỉ dùng côn hai tay: Combo 3　Đâm thẳng.\r\nElement Combo: thêm thuộc tính gió.　Devil Combo: thêm hiệu ứng mù.　Khi Break: đẩy lùi mạnh","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":14208,"translation_vi":"Chỉ dùng gậy hai tay: Combo 3　Đâm thẳng.\r\nElement Combo: thêm thuộc tính gió.　Devil Combo: thêm hiệu ứng mù.　Khi Break: đẩy lùi mạnh","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":14310,"translation_vi":"Kusanagi","status":"draft_needs_context"}
-{"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":14319,"translation_vi":"Chỉ dùng côn hai tay: Combo 3　Tấn công xoay 1 vòng.\r\nElement Combo: thêm thuộc tính nước.　Devil Combo: thêm hiệu ứng đóng băng","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":14319,"translation_vi":"Chỉ dùng gậy hai tay: Combo 3　Tấn công xoay 1 vòng.\r\nElement Combo: thêm thuộc tính nước.　Devil Combo: thêm hiệu ứng đóng băng","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":14398,"translation_vi":"Rising Dragon","status":"draft_needs_context"}
-{"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":14407,"translation_vi":"Chỉ dùng côn hai tay: Combo 3　Bổ xuống tấn công.\r\nElement Combo: thêm thuộc tính đất.　Devil Combo: thêm hiệu ứng hóa đá.　Khi Break: đập xuống mạnh","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":14407,"translation_vi":"Chỉ dùng gậy hai tay: Combo 3　Bổ xuống tấn công.\r\nElement Combo: thêm thuộc tính đất.　Devil Combo: thêm hiệu ứng hóa đá.　Khi Break: đập xuống mạnh","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":14513,"translation_vi":"Triple Bash","status":"draft_needs_context"}
-{"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":14522,"translation_vi":"Chỉ dùng côn hai tay: Combo 3　Tấn công 3 lần.\r\nElement Combo: thêm thuộc tính lửa.　Devil Combo: thêm hiệu ứng suy yếu.　Đòn 3 khi Break: đẩy lùi nhẹ","status":"draft_needs_context"}
-{"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":14630,"translation_vi":"Chỉ dùng côn hai tay: Trong lúc lộn nhanh về trước,\r\nduy trì trạng thái vô địch.\r\nHồi chiêu 2 giây","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":14522,"translation_vi":"Chỉ dùng gậy hai tay: Combo 3　Tấn công 3 lần.\r\nElement Combo: thêm thuộc tính lửa.　Devil Combo: thêm hiệu ứng suy yếu.　Đòn 3 khi Break: đẩy lùi nhẹ","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":14630,"translation_vi":"Chỉ dùng gậy hai tay: Trong lúc lộn nhanh về trước,\r\nduy trì trạng thái miễn nhiễm sát thương.\r\nHồi chiêu 2 giây","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":14694,"translation_vi":"Blocking","status":"draft_needs_context"}
-{"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":14707,"translation_vi":"Nhấn nút đúng thời điểm địch tấn công. Khi đỡ thành công sẽ tích Charge, tăng sức mạnh đòn kế tiếp.　Tối đa 5 Charge","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":14707,"translation_vi":"Nhấn nút đúng thời điểm địch tấn công. Đỡ đòn thành công sẽ tích Charge, tăng sức mạnh đòn kế tiếp.　Tối đa 5 Charge","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":14827,"translation_vi":"Guard Stance","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[2]","group":"database_unresolved","offset":14842,"translation_vi":"Giữ nút để duy trì trạng thái đỡ đòn.","status":"draft_needs_context"}

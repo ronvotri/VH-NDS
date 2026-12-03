@@ -21,7 +21,7 @@
 {"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":1361,"translation_vi":"Thêm sát thương bóng tối khi tấn công vật lý.\r\nTăng sát thương các hiệu ứng độc.\r\nNâng cấp tối đa Lv3","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":1437,"translation_vi":"Defense Orb","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":1448,"translation_vi":"Thủ cộng thêm","status":"draft_needs_context"}
-{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":1459,"translation_vi":"Tăng Thủ của giáp.\r\nNâng cấp tối đa Lv3","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":1459,"translation_vi":"Tăng Thủ của trang bị phòng thủ.\r\nNâng cấp tối đa Lv3","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":1497,"translation_vi":"Red Orb","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":1506,"translation_vi":"Kháng lửa","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[17]","group":"database_unresolved","offset":1513,"translation_vi":"Tăng kháng lửa.\r\nNâng cấp tối đa Lv3","status":"draft_needs_context"}
