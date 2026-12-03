@@ -1,0 +1,182 @@
+{
+  "source_sha256": "7921aec2a8c4b2851a81ce1defb0826c4870cd181441550c0f38621392b5826b",
+  "prior_overlay_sha256": "b8aa39becd272e28320c2d3dcfe455c820241ca8a194aa6342df047af06139d8",
+  "new": 319,
+  "distinct_new_source": 277,
+  "source_segments_examined": 568,
+  "retained_not_translated": 248,
+  "retained_by_reason": {
+    "absence_marker": 238,
+    "punctuation": 8,
+    "proper_name_and_punctuation": 2
+  },
+  "deferred": 1,
+  "old_revised": 0,
+  "total_draft_translated": 16315,
+  "total_segments": 31208,
+  "cumulative_confirmed_retained": 13895,
+  "remaining_unclassified_or_pending": 998,
+  "audited_adjusted_denominator": 17313,
+  "by_resource": {
+    "mg04_spirit_fire_hint_N.msd": {
+      "source_segments": 174,
+      "new": 98,
+      "retained": 76,
+      "deferred": 0
+    },
+    "mg04_spirit_forest_hint_N.msd": {
+      "source_segments": 115,
+      "new": 65,
+      "retained": 49,
+      "deferred": 1
+    },
+    "mg04_spirit_ice_hint_N.msd": {
+      "source_segments": 98,
+      "new": 52,
+      "retained": 46,
+      "deferred": 0
+    },
+    "mg04_spirit_ice2_hint_N.msd": {
+      "source_segments": 96,
+      "new": 51,
+      "retained": 45,
+      "deferred": 0
+    },
+    "mg04_spirit_thunder_hint_N.msd": {
+      "source_segments": 85,
+      "new": 53,
+      "retained": 32,
+      "deferred": 0
+    }
+  },
+  "explicit_context_pairs": 48,
+  "space_padding_restored": 0,
+  "runtime_tested": false,
+  "checks": [
+    "source/prior SHA-256",
+    "compound key uniqueness",
+    "metadata and source unchanged",
+    "NFC",
+    "known tokens, Code, LF/CR, numbers, parentheses, per-line padding",
+    "Neaki variants matched by ID and exact body only",
+    "prior entries unchanged"
+  ],
+  "needs_runtime": [
+    {
+      "resource": "MESSAGE/mg04_spirit_fire_hint_N.msd",
+      "message_id": 3500023,
+      "note": "Check training hall basement objective."
+    },
+    {
+      "resource": "MESSAGE/mg04_spirit_fire_hint_N.msd",
+      "message_id": 3500056,
+      "note": "Nose sore is unusual source idiom; interpreted as annoying opponent."
+    },
+    {
+      "resource": "MESSAGE/mg04_spirit_fire_hint_N.msd",
+      "message_id": 3500058,
+      "note": "Pronoun it refers to previously scanned Hammer; keep unspecified object."
+    },
+    {
+      "resource": "MESSAGE/mg04_spirit_fire_hint_N.msd",
+      "message_id": 3500059,
+      "note": "Check hammer route and elevation map."
+    },
+    {
+      "resource": "MESSAGE/mg04_spirit_fire_hint_N.msd",
+      "message_id": 3500103,
+      "note": "Flying Dagger retained as equipment name."
+    },
+    {
+      "resource": "MESSAGE/mg04_spirit_fire_hint_N.msd",
+      "message_id": 3500152,
+      "note": "Preserve eve of tournament, not tournament itself."
+    },
+    {
+      "resource": "MESSAGE/mg04_spirit_forest_hint_N.msd",
+      "message_id": 3500079,
+      "note": "Different monster wording from Rempo; no inference."
+    },
+    {
+      "resource": "MESSAGE/mg04_spirit_forest_hint_N.msd",
+      "message_id": 3500105,
+      "note": "Desert reaction despite ruins objective in other Spirit resources."
+    },
+    {
+      "resource": "MESSAGE/mg04_spirit_forest_hint_N.msd",
+      "message_id": 3500173,
+      "note": "Deferred: double his spin-attack unclear; Ur says avoid Whirlwind Blade."
+    },
+    {
+      "resource": "MESSAGE/mg04_spirit_forest_hint_N.msd",
+      "message_id": 3500295,
+      "note": "Preserve Northeast of cemetery."
+    },
+    {
+      "resource": "MESSAGE/mg04_spirit_ice_hint_N.msd",
+      "message_id": 3500156,
+      "note": "Sealed only; no unsealed counterpart."
+    },
+    {
+      "resource": "MESSAGE/mg04_spirit_ice_hint_N.msd",
+      "message_id": 3500288,
+      "note": "Sealed ellipsis vs unsealed exclamation."
+    },
+    {
+      "resource": "MESSAGE/mg04_spirit_ice_hint_N.msd",
+      "message_id": 3500291,
+      "note": "Sealed ellipsis vs unsealed exclamation."
+    },
+    {
+      "resource": "MESSAGE/mg04_spirit_ice2_hint_N.msd",
+      "message_id": 3500259,
+      "note": "Charge in abbreviated boss hint interpreted as rush, verify trigger."
+    },
+    {
+      "resource": "MESSAGE/mg04_spirit_ice2_hint_N.msd",
+      "message_id": 3500309,
+      "note": "Addresses Kullervo tentatively based on adjacent name; verify referent."
+    },
+    {
+      "resource": "MESSAGE/mg04_spirit_thunder_hint_N.msd",
+      "message_id": 3500108,
+      "note": "Freeze interpreted as immobilize, not necessarily Ice effect; verify."
+    },
+    {
+      "resource": "MESSAGE/mg04_spirit_thunder_hint_N.msd",
+      "message_id": 3500249,
+      "note": "Preserve Northwest and Tornaq Ice Cavern beneath fort."
+    },
+    {
+      "resource": "MESSAGE/mg04_spirit_thunder_hint_N.msd",
+      "message_id": 3500250,
+      "note": "Help! retained as spoken Ur distress, verify trigger."
+    },
+    {
+      "resource": "MESSAGE/mg04_spirit_thunder_hint_N.msd",
+      "message_id": 3500255,
+      "note": "Preserve arms before body."
+    },
+    {
+      "resource": "MESSAGE/mg04_spirit_thunder_hint_N.msd",
+      "message_id": 3500307,
+      "note": "Roll to find an opening, Sword Special Move."
+    },
+    {
+      "resource": "MESSAGE/mg04_spirit_thunder_hint_N.msd",
+      "message_id": 3500309,
+      "note": "Preserve projectile first and exposed hand."
+    }
+  ],
+  "sha256": {
+    "CP025_combined_overlay.jsonl": "23696f9fca86efd27b6ba438fae824d5a4a5a16ce6209573b708882610b9388f",
+    "CP025_confirmed_retained_index.jsonl": "b1312018dfc591451f5abaa6e60da2860c639826be52c2937cdbb59a3d6d39de",
+    "CP025_context_pairs.jsonl": "cab3db5b035341ddcb587fa81ccd731b335af20bb81ff6e6dc4d699b02c88c0b",
+    "CP025_deferred.jsonl": "285983f2ae1eb1207f5f491d799306cfa947fbe7581e7da3ccbb3f3070d8152b",
+    "CP025_new.jsonl": "a13a5c4b619e373b73e493bf8a9b52b9b09ce3406300896a5bc1e7559038dd1f",
+    "CP025_patch.jsonl": "7a4b614e2d66f8eedb4fdafda24af792e10be8f764f9330c6b1d2e16aa697b15",
+    "CP025_retained.jsonl": "3743439291713aa55c0a0a31f057dfed92b0fe1dc9117f95cb889b12a7cd7730",
+    "CP025_review_ledger.jsonl": "d8c4d667712abbc0108ca30f943dc844c84dc24b182c0b98f0211d7d209c6e38",
+    "CP025_patch.jsonl.xz.b64": "5f37c5c81ce6d6da63a4f1b9e136f82d170b6984cdc6b881c3eb007b24d3530f"
+  }
+}
