@@ -1,0 +1,126 @@
+{
+  "source_sha256": "7921aec2a8c4b2851a81ce1defb0826c4870cd181441550c0f38621392b5826b",
+  "prior_overlay_sha256": "4240d582386a423fdd9ac7a99ed154cd24c5b03589ed54132ba2ad2b96bcbab6",
+  "new": 449,
+  "distinct_new_source": 407,
+  "source_segments_examined": 697,
+  "retained_not_translated": 248,
+  "retained_by_reason": {
+    "speaker_label": 175,
+    "player_placeholder_only": 2,
+    "blank": 36,
+    "official_mechanic": 6,
+    "punctuation": 11,
+    "animal_vocalization": 14,
+    "character_nickname": 4
+  },
+  "deferred": 0,
+  "japanese_translated": 2,
+  "same_id_source_translation_in_prior": 95,
+  "old_revised": 0,
+  "total_draft_translated": 10885,
+  "total_segments": 31208,
+  "by_resource": {
+    "fm03_27_00.msd": {
+      "source_segments": 460,
+      "new": 304,
+      "retained": 156
+    },
+    "fm04_00_00.msd": {
+      "source_segments": 237,
+      "new": 145,
+      "retained": 92
+    }
+  },
+  "checks": [
+    "source/prior SHA-256",
+    "compound key uniqueness",
+    "no overlap with CP001-012",
+    "metadata and source unchanged",
+    "NFC",
+    "known tokens, numbers, LF/CR, parentheses, trailing spaces, Japanese punctuation",
+    "prior entries unchanged"
+  ],
+  "runtime_tested": false,
+  "context_limits": [
+    "Full text review of Dorothea and Fro resources; explicit translations per ordinal, repeated branches compared with earlier scenes.",
+    "Runtime speaker association, quest triggers, font and display remain unverified.",
+    "28 prior Japanese deferred rows unchanged. CP002 map/gimmick (1922) and CP003 hints (15) remain awaiting mechanic/context review."
+  ],
+  "needs_runtime": [
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm03_27_00.msd",
+      "ordinal": 23,
+      "note": "Gender-specific king wording preserved; verify romance branch."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm03_27_00.msd",
+      "ordinal": 24,
+      "note": "Gender-specific king wording preserved; verify romance branch."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm03_27_00.msd",
+      "ordinal": 52,
+      "note": "Book title translated as prose; verify whether it also appears as a named item."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm03_27_00.msd",
+      "ordinal": 339,
+      "note": "Verify Dorothean Metalize reward and formula in game."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm03_27_00.msd",
+      "ordinal": 456,
+      "note": "Verify Waiselgand Metalize condition."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm03_27_00.msd",
+      "ordinal": 457,
+      "note": "Verify Waiselgand alternate note."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm04_00_00.msd",
+      "ordinal": 13,
+      "note": "Fro, Sponge, Broccoli names kept aligned with original choice/speaker labels; verify name-choice UI."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm04_00_00.msd",
+      "ordinal": 52,
+      "note": "Japanese line translated directly; check key reward branch in game."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm04_00_00.msd",
+      "ordinal": 53,
+      "note": "Japanese line translated directly; check exit route branch in game."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm04_00_00.msd",
+      "ordinal": 121,
+      "note": "Verify cemetery door/key condition."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm04_00_00.msd",
+      "ordinal": 123,
+      "note": "Verify eastward exit direction."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm04_00_00.msd",
+      "ordinal": 145,
+      "note": "Gender-specific bride joke preserved; verify branch."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm04_00_00.msd",
+      "ordinal": 223,
+      "note": "Verify hidden key and grave interaction."
+    }
+  ],
+  "sha256": {
+    "CP013_combined_overlay.jsonl": "ead7c63dcabd2458b21601f2eccd9f398e23aaee07a9eddbd8c3c29b2c79c909",
+    "CP013_patch.jsonl.xz.b64": "09411a8ddda3a53f1c06ea54ca8d4cb96d1496c4cd5a6bfe6bd6a1fffd5f8311",
+    "CP013_new.jsonl": "8a7d51dbe1b10b9ec4b0c9ae570a0fcabceeeaef929bf95d5d57eaf17410300f",
+    "CP013_deferred.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "CP013_review_ledger.jsonl": "f8d415a50226521050d8ae2578d2a4a68b9ea3dcb392b6f78de0f078cc737fce",
+    "CP013_retained.jsonl": "24401ce1dc3c37d4054501fefd06361b9fd3a5864bcc2ea68794c9af594e7695",
+    "CP013_patch.jsonl": "05c0ca19134b126fdf67deacca37cd2dc72fd61a1b5f2b711ce599071b4725f5"
+  }
+}
