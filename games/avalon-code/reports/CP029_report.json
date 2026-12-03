@@ -1,0 +1,46 @@
+{
+  "checkpoint": "CP029",
+  "source_sha256": "7921aec2a8c4b2851a81ce1defb0826c4870cd181441550c0f38621392b5826b",
+  "prior_overlay_sha256": "b8f7106de92132b4520bdeeee1da41a3ff5dd7888d7eb2082c1230d74a21ea18",
+  "source_segments": 31208,
+  "translated": 16983,
+  "retained": 14179,
+  "pending": 46,
+  "new": 1,
+  "revised": 3,
+  "pending_by_reason": {
+    "equipment_bracket_label_mapping_unverified": 28,
+    "speaker_and_sister_age_unconfirmed": 1,
+    "spin_attack_source_ambiguous": 1,
+    "probable_debug_not_proven_unreachable": 12,
+    "hyou_referent_unconfirmed": 4
+  },
+  "static_audit": {
+    "translated_records_checked": 16983,
+    "metadata_source_order_checked": true,
+    "partition_complete": true,
+    "nfc_token_code_padding_parentheses_jp_punctuation_pass": true,
+    "japanese_prose_inside_translations_excluding_protagonist_marker": 0,
+    "ascii_line_candidates": 53,
+    "book_icon_history_and_mp_markup_candidates": 69,
+    "layout_charcount_candidates": 1029
+  },
+  "runtime_tested": false,
+  "limits": [
+    "English candidate scan is heuristic, not proof of no English fragments or perfect semantics.",
+    "Retained/pending are not deleted; preserve original source.",
+    "No ROM, font changes, binary importer, rebuild, patch or emulator test."
+  ],
+  "sha256": {
+    "CP029_changes.jsonl": "73449acadfe769407d129e744017698594c06b232db78f2835f935b1b9020122",
+    "CP029_combined_overlay.jsonl": "cb3667e16fba076883e4711118be32e2819150a873c677642800fe50dc4b8540",
+    "CP029_confirmed_retained_index.jsonl": "257d258cd80bd0d1d86ab366a54ef473778ac001bd3f05000c71eb1ae6627693",
+    "CP029_english_line_candidates.jsonl": "d757c126e72cf2f7fe999a196523bb7155506a8e16d8feb11ffbd4b48d7dce77",
+    "CP029_full_template.jsonl": "dc152aeb15f29e5c385347e3d94734f4ee8c66500ae09ed326adcf91d131f2cb",
+    "CP029_layout_candidates.jsonl": "d05a976ad8fe7b08ee91b02008e2d4ea33c0055a33338257f0d258b6bb9d1658",
+    "CP029_markup_candidates.jsonl": "9f156042ec5895687cfb0c2b84ec13bb33121b20d9b9243d17ac8849e6736daa",
+    "CP029_patch.jsonl": "2b52f8447f6d3397956e6ad917e716ba9bd4fdaca6190704c4c96720f688c23b",
+    "CP029_patch.jsonl.xz.b64": "cae5826e25a0cbaffa613fdcdaf042ac22078ab43550d01aad9599fe4dc0409d",
+    "CP029_remaining_pending.jsonl": "db68003201ad456c3831a9f3fb4117a5f686792faf1afa08bf6271964d01f67f"
+  }
+}
