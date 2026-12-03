@@ -1,0 +1,477 @@
+{
+  "source_sha256": "7921aec2a8c4b2851a81ce1defb0826c4870cd181441550c0f38621392b5826b",
+  "prior_overlay_sha256": "c18681de80439519869dcc6557b6ae1518ffa0bc2926e5009a5edf93f531b770",
+  "new": 410,
+  "distinct_new_source": 317,
+  "source_segments_examined_new_scope": 8068,
+  "prior_in_scope_not_retranslated": 1902,
+  "source_characters": 37325,
+  "retained_not_translated": 7630,
+  "retained_by_reason": {
+    "absence_marker": 516,
+    "blank": 1,
+    "blank_or_unknown_marker": 48,
+    "code_or_title_name": 2066,
+    "equipment_name": 99,
+    "monster_or_combatant_name": 2616,
+    "npc_name_or_role": 924,
+    "official_mechanic_or_stat": 18,
+    "punctuation": 3,
+    "save_location_name_or_unknown_marker": 406,
+    "shop_item_or_npc_name": 17,
+    "system_token_or_symbol": 6,
+    "weapon_name": 910
+  },
+  "pending_equipment_labels": 28,
+  "old_revised": 0,
+  "total_draft_translated": 15039,
+  "total_segments": 31208,
+  "prior_confirmed_retained": 6004,
+  "cumulative_confirmed_retained": 13634,
+  "remaining_unclassified_or_pending": 2535,
+  "audited_adjusted_denominator": 17574,
+  "retained_archive_counts": {
+    "Avalon_Code_CP003": 306,
+    "Avalon_Code_CP004": 516,
+    "Avalon_Code_CP005": 392,
+    "Avalon_Code_CP006": 267,
+    "Avalon_Code_CP007": 380,
+    "Avalon_Code_CP008": 744,
+    "Avalon_Code_CP009": 348,
+    "Avalon_Code_CP010": 395,
+    "Avalon_Code_CP011": 356,
+    "Avalon_Code_CP012": 310,
+    "Avalon_Code_CP013": 248,
+    "Avalon_Code_CP014": 206,
+    "Avalon_Code_CP015": 224,
+    "Avalon_Code_CP016": 248,
+    "Avalon_Code_CP017": 305,
+    "Avalon_Code_CP018": 268,
+    "Avalon_Code_CP019": 64,
+    "Avalon_Code_CP020": 277,
+    "Avalon_Code_CP021": 0,
+    "Avalon_Code_CP022": 150
+  },
+  "by_resource": {
+    "mg04_backup_N.msd": {
+      "source_segments": 432,
+      "new": 0,
+      "retained": 409,
+      "pending": 0,
+      "prior": 23
+    },
+    "mg04_book_map00_N.msd": {
+      "source_segments": 174,
+      "new": 16,
+      "retained": 148,
+      "pending": 0,
+      "prior": 10
+    },
+    "mg04_book_map01_N.msd": {
+      "source_segments": 172,
+      "new": 14,
+      "retained": 148,
+      "pending": 0,
+      "prior": 10
+    },
+    "mg04_book_map02_N.msd": {
+      "source_segments": 495,
+      "new": 18,
+      "retained": 350,
+      "pending": 2,
+      "prior": 125
+    },
+    "mg04_book_map03_N.msd": {
+      "source_segments": 494,
+      "new": 17,
+      "retained": 350,
+      "pending": 2,
+      "prior": 125
+    },
+    "mg04_book_map04_N.msd": {
+      "source_segments": 502,
+      "new": 25,
+      "retained": 350,
+      "pending": 2,
+      "prior": 125
+    },
+    "mg04_book_map05_N.msd": {
+      "source_segments": 483,
+      "new": 6,
+      "retained": 350,
+      "pending": 2,
+      "prior": 125
+    },
+    "mg04_book_map06_N.msd": {
+      "source_segments": 168,
+      "new": 10,
+      "retained": 148,
+      "pending": 0,
+      "prior": 10
+    },
+    "mg04_book_map07_N.msd": {
+      "source_segments": 478,
+      "new": 1,
+      "retained": 350,
+      "pending": 2,
+      "prior": 125
+    },
+    "mg04_book_map08_N.msd": {
+      "source_segments": 478,
+      "new": 1,
+      "retained": 350,
+      "pending": 2,
+      "prior": 125
+    },
+    "mg04_book_map09_N.msd": {
+      "source_segments": 478,
+      "new": 1,
+      "retained": 350,
+      "pending": 2,
+      "prior": 125
+    },
+    "mg04_book_map10_N.msd": {
+      "source_segments": 172,
+      "new": 14,
+      "retained": 148,
+      "pending": 0,
+      "prior": 10
+    },
+    "mg04_book_map11_N.msd": {
+      "source_segments": 481,
+      "new": 4,
+      "retained": 350,
+      "pending": 2,
+      "prior": 125
+    },
+    "mg04_book_map12_N.msd": {
+      "source_segments": 488,
+      "new": 11,
+      "retained": 350,
+      "pending": 2,
+      "prior": 125
+    },
+    "mg04_book_map13_N.msd": {
+      "source_segments": 490,
+      "new": 13,
+      "retained": 350,
+      "pending": 2,
+      "prior": 125
+    },
+    "mg04_book_map14_N.msd": {
+      "source_segments": 491,
+      "new": 14,
+      "retained": 350,
+      "pending": 2,
+      "prior": 125
+    },
+    "mg04_book_map15_N.msd": {
+      "source_segments": 176,
+      "new": 18,
+      "retained": 148,
+      "pending": 0,
+      "prior": 10
+    },
+    "mg04_book_map16_N.msd": {
+      "source_segments": 481,
+      "new": 4,
+      "retained": 350,
+      "pending": 2,
+      "prior": 125
+    },
+    "mg04_book_map17_N.msd": {
+      "source_segments": 173,
+      "new": 15,
+      "retained": 148,
+      "pending": 0,
+      "prior": 10
+    },
+    "mg04_book_map18_N.msd": {
+      "source_segments": 483,
+      "new": 6,
+      "retained": 350,
+      "pending": 2,
+      "prior": 125
+    },
+    "mg04_book_map19_N.msd": {
+      "source_segments": 479,
+      "new": 2,
+      "retained": 350,
+      "pending": 2,
+      "prior": 125
+    },
+    "mg04_book_map21_N.msd": {
+      "source_segments": 161,
+      "new": 3,
+      "retained": 148,
+      "pending": 0,
+      "prior": 10
+    },
+    "mg04_book_map22_N.msd": {
+      "source_segments": 161,
+      "new": 3,
+      "retained": 148,
+      "pending": 0,
+      "prior": 10
+    },
+    "mg04_book_map23_N.msd": {
+      "source_segments": 179,
+      "new": 21,
+      "retained": 148,
+      "pending": 0,
+      "prior": 10
+    },
+    "mg04_book_map24_N.msd": {
+      "source_segments": 161,
+      "new": 3,
+      "retained": 148,
+      "pending": 0,
+      "prior": 10
+    },
+    "mg04_book_player_N.msd": {
+      "source_segments": 101,
+      "new": 2,
+      "retained": 99,
+      "pending": 0,
+      "prior": 0
+    },
+    "mg04_book_tutorial_N.msd": {
+      "source_segments": 40,
+      "new": 0,
+      "retained": 18,
+      "pending": 0,
+      "prior": 22
+    },
+    "mg04_common_N.msd": {
+      "source_segments": 204,
+      "new": 7,
+      "retained": 190,
+      "pending": 0,
+      "prior": 7
+    },
+    "mg04_kiza_shop_N.msd": {
+      "source_segments": 24,
+      "new": 6,
+      "retained": 18,
+      "pending": 0,
+      "prior": 0
+    },
+    "mg04_level_up_N.msd": {
+      "source_segments": 70,
+      "new": 70,
+      "retained": 0,
+      "pending": 0,
+      "prior": 0
+    },
+    "mg04_spirit_absence_hint_N.msd": {
+      "source_segments": 403,
+      "new": 0,
+      "retained": 403,
+      "pending": 0,
+      "prior": 0
+    },
+    "mg04_spirit_absence_N.msd": {
+      "source_segments": 198,
+      "new": 85,
+      "retained": 113,
+      "pending": 0,
+      "prior": 0
+    }
+  },
+  "space_padding_restored": 0,
+  "checks": [
+    "source/prior SHA-256",
+    "compound key uniqueness",
+    "no overlap with CP001-022",
+    "metadata and source unchanged",
+    "NFC",
+    "known tokens, Code, LF/CR, numbers, per-line padding",
+    "complete explicit map description IDs",
+    "exact level-up field mapping scoped to mg04_level_up",
+    "retained compound-key and source verification against original",
+    "prior entries unchanged"
+  ],
+  "runtime_tested": false,
+  "context_limits": [
+    "240 map descriptions, 70 level-up messages, 100 UI/shop/absence messages. Map name, title, monster and item tables inspected by ID and source variants. Reuse limited to exact same function within level-up and map description variants.",
+    "28 arm equip labels remain pending; current MP bracket text remains English until markup mapping confirmed.",
+    "Adjusted denominator excludes only documented retained records found in CP003-022 and CP023; not a final localizable inventory. CP002 map/gimmick 1922 and CP003 hints 15 still require context QA; 39 Japanese deferred. No ROM/font/importer test."
+  ],
+  "needs_runtime": [
+    {
+      "resource": "MESSAGE/mg04_book_map00_N.msd",
+      "message_id": 10004,
+      "note": "Quoted source name repeats to across two lines; preserved."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_map01_N.msd",
+      "message_id": 10112,
+      "note": "Vis road joke rendered as many suitors, not physical beating; retain title."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_map02_N.msd",
+      "message_id": 10213,
+      "note": "2F kept as source floor label."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_map02_N.msd",
+      "message_id": 10215,
+      "note": "Grandfather left unspecified as maternal/paternal; 24 minutes retained."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_map02_N.msd",
+      "message_id": 10227,
+      "note": "Reported assassination distinguished from confirmed event."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_map04_N.msd",
+      "message_id": 10401,
+      "note": "Goblin King retained despite King Goblin in Book."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_map04_N.msd",
+      "message_id": 10402,
+      "note": "Heavenly Spear, Site of Cyril, Mastema Tower and Great Tower retained as source names."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_map04_N.msd",
+      "message_id": 10407,
+      "note": "Giant spear is generic; other variants name Great Spear."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_map05_N.msd",
+      "message_id": 10508,
+      "note": "Water balance and dragon territory lore; no inferred mechanism."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_map06_N.msd",
+      "message_id": 10601,
+      "note": "Rumbles keep road cool is unusual source wording; retain literal sense."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_map06_N.msd",
+      "message_id": 10606,
+      "note": "Supply Goods Captain retained as rank title."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_map07_N.msd",
+      "message_id": 10706,
+      "note": "Verify seal release chronology."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_map10_N.msd",
+      "message_id": 11002,
+      "note": "Dementia in fictional context rendered mental disturbance; verify tone."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_map10_N.msd",
+      "message_id": 11004,
+      "note": "Cover ears to hear sounds is odd source wording; retained."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_map12_N.msd",
+      "message_id": 11210,
+      "note": "Bridge repair and rivalry chronology retained."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_map15_N.msd",
+      "message_id": 11502,
+      "note": "Drowning metaphor in desert preserved."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_map15_N.msd",
+      "message_id": 11511,
+      "note": "Verdict Land title retained."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_map15_N.msd",
+      "message_id": 11516,
+      "note": "New Land retained as location label."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_map17_N.msd",
+      "message_id": 11703,
+      "note": "Desert curse described as legend, not fact."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_map18_N.msd",
+      "message_id": 11800,
+      "note": "Two witches rule is reported rather than confirmed."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_map19_N.msd",
+      "message_id": 11924,
+      "note": "Great Spear description retains ancient weapon as lore."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_map23_N.msd",
+      "message_id": 12305,
+      "note": "One of 100 quicksands: reported cave, not confirmed mechanic."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_map23_N.msd",
+      "message_id": 12309,
+      "note": "Phantom flower not assigned Item name."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_map23_N.msd",
+      "message_id": 12318,
+      "note": "Source missing punctuation between days and Your, read as two sentences."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_map23_N.msd",
+      "message_id": 12320,
+      "note": "Keep 100 years and New Desert title."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_player_N.msd",
+      "message_id": 1100,
+      "note": "Book translated as generic equipment category; verify whether official Book label must remain."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_player_N.msd",
+      "message_id": 1255,
+      "note": "Unarmed translated as generic equipment category."
+    },
+    {
+      "resource": "MESSAGE/mg04_level_up_N.msd",
+      "message_id": 11002,
+      "note": "Increased ATK hits interpreted as increased hit count, not ATK damage. Check all equivalent level fields."
+    },
+    {
+      "resource": "MESSAGE/mg04_level_up_N.msd",
+      "message_id": 11008,
+      "note": "2x-charge kept as 2x; verify charge stages in runtime."
+    },
+    {
+      "resource": "MESSAGE/mg04_spirit_absence_N.msd",
+      "message_id": 3400802,
+      "note": "Bracketed current-MP line kept English pending markup/display mapping; both placeholders preserved."
+    },
+    {
+      "resource": "MESSAGE/mg04_spirit_absence_N.msd",
+      "message_id": 3401544,
+      "note": "SAVE and LOAD kept as source UI button labels."
+    },
+    {
+      "resource": "MESSAGE/mg04_spirit_absence_N.msd",
+      "message_id": 3401563,
+      "note": "Element relation and All kept as official source shorthand."
+    },
+    {
+      "resource": "MESSAGE/mg04_kiza_shop_N.msd",
+      "message_id": 2000000,
+      "note": "Speaker not established from adjacent shop name labels; use neutral toi rather than assigning gender."
+    }
+  ],
+  "sha256": {
+    "CP023_combined_overlay.jsonl": "f66ff24d3408878cbf95f33382748ff93791a7ed651883b20d5d3f8c8b1ce445",
+    "CP023_confirmed_retained_index.jsonl": "9b6a7936cffcacb7d77e242b6628db321a3cdcaf21bd150184daf673d728afef",
+    "CP023_new.jsonl": "e86cfb012ba9e2beb83a8493840759b2754e3a76f2be85b3beb4ff05f425a2be",
+    "CP023_patch.jsonl": "0fc27015b4a2169494eb0c71916839eb64ab7d64c05f308ace10bc07c7614a24",
+    "CP023_patch.jsonl.xz.b64": "046a8201e22a3f6b7a0c960a521c7cac0d37417a46451e680db6de72fc1d05aa",
+    "CP023_pending.jsonl": "69b9f3787b0f56ae2fead6d29292fa3e7e981c900ee1279d06a9f2c09cdf1c73",
+    "CP023_retained.jsonl": "5d576b25f8dc143c51d3d1b4ba3f44149c783927e05be6fe1c999c2c5b7ec990",
+    "CP023_review_ledger.jsonl": "b20b9bbba72d295ca0498165950cd8db954cce6faabc70968674241a9a0fa4b9"
+  }
+}
