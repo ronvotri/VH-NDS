@@ -151,8 +151,8 @@ pack	offset	source_ja	preferred	category	status
 1	26329	アルマドーラ	Armadora	monster_or_target	existing_glossary
 1	26342	アラルガンド	Allargando	monster_or_target	existing_glossary
 1	26355	アルマドーラ・ゴースト	Armadora Ghost	monster_or_target	provisional_cp014
-1	26378	カペルゼーレ	Kapelseele	monster_or_target	provisional_cp014
-1	26391	カペルゼーレ・ゴースト	Kapelseele Ghost	monster_or_target	provisional_cp014
+1	26378	カペルゼーレ	Kapellseele	monster_or_target	provisional_cp014
+1	26391	カペルゼーレ・ゴースト	Kapellseele Ghost	monster_or_target	provisional_cp014
 1	26414	ギリアム	Gilliam	monster_or_target	existing_glossary
 1	26423	マルチアーレ	Marciale	monster_or_target	existing_glossary
 1	26436	ギリアム・ゴースト	Gilliam Ghost	monster_or_target	provisional_cp014

@@ -150,8 +150,8 @@
 {"resource":"data/db/database.dad::PACK[1]","group":"database_unresolved","offset":26329,"translation_vi":"Armadora","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[1]","group":"database_unresolved","offset":26342,"translation_vi":"Allargando","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[1]","group":"database_unresolved","offset":26355,"translation_vi":"Armadora Ghost","status":"draft_needs_context"}
-{"resource":"data/db/database.dad::PACK[1]","group":"database_unresolved","offset":26378,"translation_vi":"Kapelseele","status":"draft_needs_context"}
-{"resource":"data/db/database.dad::PACK[1]","group":"database_unresolved","offset":26391,"translation_vi":"Kapelseele Ghost","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[1]","group":"database_unresolved","offset":26378,"translation_vi":"Kapellseele","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[1]","group":"database_unresolved","offset":26391,"translation_vi":"Kapellseele Ghost","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[1]","group":"database_unresolved","offset":26414,"translation_vi":"Gilliam","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[1]","group":"database_unresolved","offset":26423,"translation_vi":"Marciale","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[1]","group":"database_unresolved","offset":26436,"translation_vi":"Gilliam Ghost","status":"draft_needs_context"}
