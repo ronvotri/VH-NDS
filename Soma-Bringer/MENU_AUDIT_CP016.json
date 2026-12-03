@@ -1,0 +1,88 @@
+{
+  "checkpoint": "CP016",
+  "readback_commit": "258d439eb9cf08a83759fe2f9632690cd08e50db",
+  "translated": 395,
+  "review_only": 1,
+  "source_sha256": "001d83fe2f465bf5f9e128737c8c09827db84ad2edceaf11e20a5f97b2b96f94",
+  "checks": [
+    {
+      "part": "tuto1",
+      "count": 15,
+      "key": "5a89a960",
+      "digest": "18668859"
+    },
+    {
+      "part": "tuto2",
+      "count": 21,
+      "key": "df1e1a2d",
+      "digest": "b4b5bd6e"
+    },
+    {
+      "part": "tuto3",
+      "count": 29,
+      "key": "2558f129",
+      "digest": "e41b4b24"
+    },
+    {
+      "part": "tuto4",
+      "count": 13,
+      "key": "487cf82b",
+      "digest": "f82cdf00"
+    },
+    {
+      "part": "tuto5",
+      "count": 11,
+      "key": "7079e5d7",
+      "digest": "569b426b"
+    },
+    {
+      "part": "tuto6",
+      "count": 9,
+      "key": "a2cfcc98",
+      "digest": "44f75983"
+    },
+    {
+      "part": "dic",
+      "count": 84,
+      "key": "45f2406d",
+      "digest": "3bcd6197"
+    },
+    {
+      "part": "dic1",
+      "count": 60,
+      "key": "0981d396",
+      "digest": "8d4350d8"
+    },
+    {
+      "part": "dic2",
+      "count": 45,
+      "key": "e255046b",
+      "digest": "e7947a8e"
+    },
+    {
+      "part": "dic3",
+      "count": 42,
+      "key": "dfe65795",
+      "digest": "6738557b"
+    },
+    {
+      "part": "dic4",
+      "count": 37,
+      "key": "f6fac7d4",
+      "digest": "c5120462"
+    },
+    {
+      "part": "dic5",
+      "count": 15,
+      "key": "01bfdcc4",
+      "digest": "4478c7ac"
+    },
+    {
+      "part": "dic6",
+      "count": 14,
+      "key": "ca63927d",
+      "digest": "ccf1894f"
+    }
+  ],
+  "validation": "Source key and ordered token digests, NFC and unique keys; documented mappings in STYLE_GUIDE. No runtime QA."
+}

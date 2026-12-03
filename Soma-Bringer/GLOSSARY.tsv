@@ -1532,3 +1532,15 @@ EXシナリオ	cốt truyện EX	ui	editorial
 アビリティの登録	Gán kỹ năng	ui	editorial_cp015
 弱点属性	Thuộc tính điểm yếu	ui	editorial_cp015
 エンディング	Kết thúc	event_title	editorial_cp015
+トルヴェール	Trouvère	world	provisional_cp016
+ギレアデ	Gilead	location	provisional_cp016
+マハ・ウェスタ	Maha Vesta	location	provisional_cp016
+インペリア	Imperia	lore	provisional_cp016
+ダリオ	Dario	character	provisional_cp016
+コンダクター	Conductor	lore	provisional_cp016
+状態異常	Trạng thái bất lợi	ui	editorial_cp016
+支援効果	Hiệu ứng hỗ trợ	ui	editorial_cp016
+特殊支援	Hỗ trợ đặc biệt	ui	editorial_cp016
+付加効果	Hiệu ứng bổ sung	ui	editorial_cp016
+激痛	Đau đớn	status_effect	editorial_cp016
+衝撃	Xung kích	gameplay	editorial_cp016

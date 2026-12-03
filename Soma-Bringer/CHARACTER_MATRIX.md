@@ -1,4 +1,4 @@
-# Soma Bringer — Ma trận nhân vật và ngôi xưng v0.9
+# Soma Bringer — Ma trận nhân vật và ngôi xưng v1.0
 Quy chuẩn biên tập, không phải mapping speaker từ bytecode. 8 tên chính theo Nintendo; cách xưng hô Việt là lựa chọn biên tập, cập nhật theo cảnh. Không suy tuổi hay tình cảm chưa xác nhận.
 
 | JP | EN | Vai trò và giọng | Xưng hô |
@@ -105,7 +105,7 @@ Nếu speaker/listener/nhánh chưa rõ, giữ needs_context, ghi khóa và cả
 - Arethia: ta/ngươi hoặc chúng ta/các ngươi khi nói về tập thể, giọng bình thản, cổ kính; không đánh đồng với lời nguyền hay ác ý được nhân vật khác suy đoán. 1759128–1762305 xác nhận nỗi sợ của con người, Ring và Visitor; giữ từng mốc tiết lộ, không sửa lời thoại trước thành biết trước kết cục.
 - Welt–Idea: tớ/cậu trong lời hứa và chia tay; với đội trưởng và đồng đội lớn tuổi vẫn em/anh/chị, với Orpheus tôi/anh. Không thêm lời tỏ tình. Orpheus–Welt giữ ta/ngươi trong giao ước và cảnh vận dụng sức mạnh. Adonis–Welt ở đoạn kết dùng tôi/cậu, không còn giọng thù địch (1773702–1773944).
 - Ravenrock (Raven) từng cùng Einsatz và Jadis ở Bestiari; cả hai người sau rời tổ chức khi Einsatz 15 tuổi theo lời thoại (1979783–1983987). Einsatz/Jadis gọi Raven, tôi/cậu hoặc cách gọi trực tiếp; Raven nói lạnh, có thể dùng ta/các ngươi trong đối đầu công vụ, tôi/cậu khi nói chuyện quá khứ. Không khẳng định cáo buộc bán đứng là thật; Einsatz phủ nhận (1993227–1993654).
-- Tộc Thiên Sứ ở Mermaid Cove là các em nhỏ, dùng em/bọn em với người lớn; người lớn dùng anh/chị/các em khi phù hợp. 'Thiên sứ' là cách các em gọi sinh thể bảo hộ, không đổi trước khi Idea phát hiện bản chất. Forte nhớ lại sự kiện cứu Millers, khớp CP007; người phụ nữ trong hồi tưởng được Forte nhận xét giống Viola, không tự khẳng định là Viola (2008232–2013133).
+- Tộc Thiên Sứ ở Mermaid Cove có ngoại hình các cô bé nhưng tuổi thật chưa xác định; xưng hô theo cách giao tiếp trong cảnh, không suy tuổi từ ngoại hình. 'Thiên sứ' là cách họ gọi sinh thể bảo hộ, không đổi trước khi Idea phát hiện bản chất. Forte nhớ lại sự kiện cứu Millers, khớp CP007; người phụ nữ trong hồi tưởng được Forte nhận xét giống Viola, không tự khẳng định là Viola (2008232–2013133).
 - Granada và Cadenza đã rời Giáo đình, Cadenza đề nghị bỏ kính ngữ nhưng Granada vẫn dùng ở câu đùa tiếp theo (2037792–2038424). Giữ 'ngài' đúng đến lúc nhân vật thay đổi cách gọi; không suy diễn tình yêu. Idea ở EX tự hỏi thời gian quay ngược hay mình đang mơ (2026940–2045441), giữ mức bất định, không gắn nhãn giải thích chính thức.
 - Angelus là Guardian Soma, giám sát dòng chảy Soma tại Benes; đối thoại riêng với Orpheus dùng ta/ngươi, giọng ngang hàng. Ý định gặp Adonis là suy luận của Orpheus (2070580–2071415), không chuyển thành sự thật đã xác nhận. Giữ giọng nói riêng của Idea trong các đoạn ngoặc độc thoại.
 
@@ -113,3 +113,9 @@ Nếu speaker/listener/nhánh chưa rõ, giữ needs_context, ghi khóa và cả
 - Cụm 428180–458348 là lời trò chuyện tùy tiến độ, không phải một cảnh liên tục. Giữ từng mốc tiết lộ riêng; Welt/Idea độc thoại dùng mình, lời nói với đội hoặc người chơi linh hoạt theo bối cảnh. Cadenza, Granada và Einsatz giữ tôi.
 - Katze, Krähe, Esel, Adler, Löwe, Hirsch, Affe, Falke là tên dự kiến theo katakana. Adler hào hứng về tuần san Pharzuph và bảng xếp hạng kỳ quặc; giữ số hạng và sắc thái hài. Nie xưng tui, Blik dùng chữ hoa ngắn mô phỏng cách nói máy móc; Myrtle mình/bạn thân thiện trong tutorial.
 - Đồng bộ nhãn UI với CP001. Các offset 374964/465508 là fragment đếm số quái, bản nháp dùng ' quái đã bị hạ hết!' với dấu cách đầu; cần xác minh cách engine ghép số. Rà các fragment tương tự CP003–011 khi import.
+
+## CP016 — bổ sung từ Từ điển
+- dic3.dat 10936: tộc Thiên Sứ vẫn mang ngoại hình cô bé ngay cả khi trưởng thành. Không mặc định là trẻ nhỏ, không đổi ngôi xưng hàng loạt.
+- dic1.dat 14982/15646: Welt Neugier là con đầu lòng của Diana (cựu Pharzuph) và Dario (nhà thám hiểm, quan chức chính phủ Barnea). Tên mới chưa xác minh EN là provisional.
+- Orpheus và Angelus là Anti-Master Cage hoàn chỉnh; giữ cách gọi ở từng mốc tiết lộ. Không suy giới tính từ hình dáng.
+- Master Cage chia thành 7 Apocrypha: 5 phần sức mạnh và 2 phần ý chí. Không đưa thông tin phiên bản cuối vào bài viết mở khóa sớm.
