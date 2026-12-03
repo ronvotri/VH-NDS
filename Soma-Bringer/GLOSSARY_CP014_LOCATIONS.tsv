@@ -58,8 +58,8 @@ source_ja	preferred	category	status
 ポルルの水源	Porul Spring	map_label	provisional_cp014
 ラルゴブリッジ入口	Lối vào Largo Bridge	map_label	provisional_cp014
 尾部港湾施設	Khu cảng đuôi tàu	map_label	provisional_cp014
-中央格納庫	Khoang chứa trung tâm	map_label	provisional_cp014
-第一格納庫	Khoang chứa thứ nhất	map_label	provisional_cp014
+中央格納庫	Nhà chứa trung tâm	map_label	provisional_cp014
+第一格納庫	Nhà chứa số một	map_label	provisional_cp014
 作戦会議室	Phòng họp tác chiến	map_label	provisional_cp014
 フローター発着デッキ	Sàn cất hạ cánh Floater	map_label	provisional_cp014
 戦闘指揮所	Trung tâm chỉ huy chiến đấu	map_label	provisional_cp014
@@ -433,6 +433,6 @@ source_ja	preferred	category	status
 ウィネペグ山地下48階	Mount Winnipeg B48	map_label	provisional_cp014
 ウィネペグ山地下49階	Mount Winnipeg B49	map_label	provisional_cp014
 ウィネペグ山地下50階	Mount Winnipeg B50	map_label	provisional_cp014
-パルマ川　東	Palma River　East	map_label	provisional_cp014
-モイラの断崖　南	Moira Cliff　South	map_label	provisional_cp014
-モイラの断崖　北	Moira Cliff　North	map_label	provisional_cp014
+パルマ川　東	East　Palma River	map_label	provisional_cp014
+モイラの断崖　南	South　Moira Cliff	map_label	provisional_cp014
+モイラの断崖　北	North　Moira Cliff	map_label	provisional_cp014

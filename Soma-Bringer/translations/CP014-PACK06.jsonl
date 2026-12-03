@@ -63,8 +63,8 @@
 {"resource":"data/db/database.dad::PACK[6]","group":"database_unresolved","offset":1869,"translation_vi":"Đài quan sát phía sau","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[6]","group":"database_unresolved","offset":1880,"translation_vi":"Lối vào Largo Bridge","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[6]","group":"database_unresolved","offset":1899,"translation_vi":"Khu cảng đuôi tàu","status":"draft_needs_context"}
-{"resource":"data/db/database.dad::PACK[6]","group":"database_unresolved","offset":1912,"translation_vi":"Khoang chứa trung tâm","status":"draft_needs_context"}
-{"resource":"data/db/database.dad::PACK[6]","group":"database_unresolved","offset":1923,"translation_vi":"Khoang chứa thứ nhất","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[6]","group":"database_unresolved","offset":1912,"translation_vi":"Nhà chứa trung tâm","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[6]","group":"database_unresolved","offset":1923,"translation_vi":"Nhà chứa số một","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[6]","group":"database_unresolved","offset":1934,"translation_vi":"Phòng họp tác chiến","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[6]","group":"database_unresolved","offset":1945,"translation_vi":"Sàn cất hạ cánh Floater","status":"draft_needs_context"}
 {"resource":"data/db/database.dad::PACK[6]","group":"database_unresolved","offset":1966,"translation_vi":"Trung tâm chỉ huy chiến đấu","status":"draft_needs_context"}
