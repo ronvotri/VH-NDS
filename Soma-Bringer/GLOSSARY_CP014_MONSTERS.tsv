@@ -1,0 +1,224 @@
+pack	offset	source_ja	preferred	category	status
+1	24032	ベルドラゴラ	Bel Dragora	monster_or_target	provisional_cp014
+1	24045	グラベラゴラ	Grabelagora	monster_or_target	provisional_cp014
+1	24058	サンドラゴラ	Sandragora	monster_or_target	provisional_cp014
+1	24071	スポアマタンゴ	Spore Matango	monster_or_target	provisional_cp014
+1	24086	レディビートル	Lady Beetle	monster_or_target	provisional_cp014
+1	24101	ライノビートル	Rhino Beetle	monster_or_target	provisional_cp014
+1	24116	エルドビートル	Eld Beetle	monster_or_target	provisional_cp014
+1	24131	ベヒーモス	Behemoth	monster_or_target	provisional_cp014
+1	24142	グリーンワーム	Green Worm	monster_or_target	provisional_cp014
+1	24157	パープルワーム	Purple Worm	monster_or_target	provisional_cp014
+1	24172	パンツァークロウラー	Panzer Crawler	monster_or_target	provisional_cp014
+1	24193	ランドフィッシュ	Land Fish	monster_or_target	provisional_cp014
+1	24210	ソードフィッシュ	Sword Fish	monster_or_target	provisional_cp014
+1	24227	キラーフィッシュ	Killer Fish	monster_or_target	provisional_cp014
+1	24244	デザートタイラント	Desert Tyrant	monster_or_target	provisional_cp014
+1	24263	スネイルクラブ	Snail Crab	monster_or_target	provisional_cp014
+1	24278	ソルジャークラブ	Soldier Crab	monster_or_target	provisional_cp014
+1	24295	キングノーチラス	King Nautilus	monster_or_target	provisional_cp014
+1	24312	アクアヒドロ	Aqua Hydro	monster_or_target	provisional_cp014
+1	24325	アビスヒドロ	Abyss Hydro	monster_or_target	provisional_cp014
+1	24338	ヴォジャノーイ	Vodyanoy	monster_or_target	provisional_cp014
+1	24353	ステップスネーク	Steppe Snake	monster_or_target	provisional_cp014
+1	24370	パイロスネーク	Pyro Snake	monster_or_target	provisional_cp014
+1	24385	モールスネーク	Mole Snake	monster_or_target	provisional_cp014
+1	24400	ユルルングル	Yurlungur	monster_or_target	provisional_cp014
+1	24413	サンドリザード	Sand Lizard	monster_or_target	provisional_cp014
+1	24428	フレイムリザード	Flame Lizard	monster_or_target	provisional_cp014
+1	24445	ケブーラ・ドラゴン	Kebura Dragon	monster_or_target	provisional_cp014
+1	24464	サンダーバード	Thunderbird	monster_or_target	existing_glossary
+1	24479	フロストバード	Frost Bird	monster_or_target	provisional_cp014
+1	24494	レイヴンクロウ	Raven Crow	monster_or_target	provisional_cp014
+1	24509	スカッドフェザー	Scud Feather	monster_or_target	provisional_cp014
+1	24526	ストームフェザー	Storm Feather	monster_or_target	provisional_cp014
+1	24543	カラドリウス	Caladrius	monster_or_target	provisional_cp014
+1	24556	ヘビーテイル	Heavy Tail	monster_or_target	provisional_cp014
+1	24569	リジッドテイル	Rigid Tail	monster_or_target	provisional_cp014
+1	24584	アイステイル	Ice Tail	monster_or_target	provisional_cp014
+1	24597	フロストホッパー	Frost Hopper	monster_or_target	provisional_cp014
+1	24614	ハウルビースト	Howl Beast	monster_or_target	provisional_cp014
+1	24629	フェルビースト	Fell Beast	monster_or_target	provisional_cp014
+1	24644	フェンリル	Fenrir	monster_or_target	provisional_cp014
+1	24655	ティンバーウルフ	Timber Wolf	monster_or_target	provisional_cp014
+1	24672	レイムキメラ	Lame Chimera	monster_or_target	provisional_cp014
+1	24685	ディマインキメラ	Dimine Chimera	monster_or_target	provisional_cp014
+1	24702	ザバック	Zaback	monster_or_target	provisional_cp014
+1	24711	ウィンドハーピー	Wind Harpy	monster_or_target	provisional_cp014
+1	24728	ノーザンハーピー	Northern Harpy	monster_or_target	provisional_cp014
+1	24745	マルコディアス	Marcodias	monster_or_target	provisional_cp014
+1	24760	イビルインプ	Evil Imp	monster_or_target	provisional_cp014
+1	24773	オーグルインプ	Ogre Imp	monster_or_target	existing_glossary
+1	24788	デーモンインプ	Demon Imp	monster_or_target	provisional_cp014
+1	24803	スケアクロウ	Scarecrow	monster_or_target	provisional_cp014
+1	24816	リザードウォリア	Lizard Warrior	monster_or_target	provisional_cp014
+1	24833	リザードチーフ	Lizard Chief	monster_or_target	provisional_cp014
+1	24848	ムーバ・ジャジャ	Muba Jaja	monster_or_target	provisional_cp014
+1	24865	ドラコファイター	Draco Fighter	monster_or_target	provisional_cp014
+1	24882	デアヘッド	Deer Head	monster_or_target	provisional_cp014
+1	24893	ゴートヘッド	Goat Head	monster_or_target	provisional_cp014
+1	24906	アズー	Anzu	monster_or_target	provisional_cp014
+1	24913	トロルチャンプ	Troll Champ	monster_or_target	provisional_cp014
+1	24928	トロルドラマー	Troll Drummer	monster_or_target	provisional_cp014
+1	24943	キング・ブルブロ	King Bulbro	monster_or_target	provisional_cp014
+1	24960	フラップライダー	Flap Rider	monster_or_target	provisional_cp014
+1	24977	ストルライダー	Stol Rider	monster_or_target	provisional_cp014
+1	24992	ヴァリアント	Valiant	monster_or_target	provisional_cp014
+1	25005	マルカコマンド	Marca Commando	monster_or_target	provisional_cp014
+1	25020	マルカジェネラル	Marca General	monster_or_target	provisional_cp014
+1	25037	ジャガーノート	Juggernaut	monster_or_target	provisional_cp014
+1	25052	マルカソルジャー	Marca Soldier	monster_or_target	provisional_cp014
+1	25069	マルカガード	Marca Guard	monster_or_target	provisional_cp014
+1	25082	マルカロード	Marca Lord	monster_or_target	provisional_cp014
+1	25115	マルカスカウト	Marca Scout	monster_or_target	provisional_cp014
+1	25130	マルカスナイパー	Marca Sniper	monster_or_target	provisional_cp014
+1	25147	マルカアサルト	Marca Assault	monster_or_target	provisional_cp014
+1	25162	スカルソルジャー	Skull Soldier	monster_or_target	provisional_cp014
+1	25179	スカルメイジ	Skull Mage	monster_or_target	provisional_cp014
+1	25192	スカルアーチャー	Skull Archer	monster_or_target	provisional_cp014
+1	25209	カメオ・エン・メス	Cameo en Mes	monster_or_target	provisional_cp014
+1	25228	ボーントルーパー	Bone Trooper	monster_or_target	provisional_cp014
+1	25245	ボーンウィザード	Bone Wizard	monster_or_target	provisional_cp014
+1	25262	ボーンアーチャー	Bone Archer	monster_or_target	provisional_cp014
+1	25279	ホロウレイス	Hollow Wraith	monster_or_target	provisional_cp014
+1	25292	ラウドレイス	Loud Wraith	monster_or_target	provisional_cp014
+1	25305	ブラッドレイス	Blood Wraith	monster_or_target	provisional_cp014
+1	25320	ソウルイーター	Soul Eater	monster_or_target	provisional_cp014
+1	25335	ライプゾンビ	Ripe Zombie	monster_or_target	provisional_cp014
+1	25348	バイルゾンビ	Vile Zombie	monster_or_target	provisional_cp014
+1	25361	セルトト・オズ	Seltoto Oz	monster_or_target	provisional_cp014
+1	25376	カオスファング	Chaos Fang	monster_or_target	provisional_cp014
+1	25391	サウレスファング	Soulless Fang	monster_or_target	provisional_cp014
+1	25408	ナイトストーカー	Night Stalker	monster_or_target	provisional_cp014
+1	25425	ファントム	Phantom	monster_or_target	provisional_cp014
+1	25436	キルギス・メア	Kirghiz Mare	monster_or_target	provisional_cp014
+1	25465	フライソーサー	Fly Saucer	monster_or_target	provisional_cp014
+1	25480	スラストソーサー	Thrust Saucer	monster_or_target	provisional_cp014
+1	25497	プラズマソーサー	Plasma Saucer	monster_or_target	provisional_cp014
+1	25514	キャノントレイン	Cannon Train	monster_or_target	provisional_cp014
+1	25531	ブリッドトレイン	Brid Train	monster_or_target	provisional_cp014
+1	25548	グリフドーラ	Griff Dora	monster_or_target	provisional_cp014
+1	25561	バトルタンク	Battle Tank	monster_or_target	provisional_cp014
+1	25574	コンバットタンク	Combat Tank	monster_or_target	provisional_cp014
+1	25591	ブルー・ジャック	Blue Jack	monster_or_target	provisional_cp014
+1	25608	マイティアーム	Mighty Arm	monster_or_target	provisional_cp014
+1	25623	ヴォーパルアーム	Vorpal Arm	monster_or_target	provisional_cp014
+1	25640	ヴァーミリオン	Vermilion	monster_or_target	provisional_cp014
+1	25655	トレイルゲイザー	Trail Gazer	monster_or_target	provisional_cp014
+1	25672	アサルトゲイザー	Assault Gazer	monster_or_target	provisional_cp014
+1	25689	センチネル	Sentinel	monster_or_target	provisional_cp014
+1	25700	ブラストバレル	Blast Barrel	monster_or_target	provisional_cp014
+1	25715	レイジングバレル	Raging Barrel	monster_or_target	provisional_cp014
+1	25732	プレデター	Predator	monster_or_target	provisional_cp014
+1	25743	メタルウォーカー	Metal Walker	monster_or_target	provisional_cp014
+1	25760	ヘヴィウォーカー	Heavy Walker	monster_or_target	provisional_cp014
+1	25777	ヴァイオレーター	Violator	monster_or_target	provisional_cp014
+1	25794	フレアエレメント	Flare Element	monster_or_target	provisional_cp014
+1	25811	アイスエレメント	Ice Element	monster_or_target	provisional_cp014
+1	25828	エアーエレメント	Air Element	monster_or_target	provisional_cp014
+1	25845	アースエレメント	Earth Element	monster_or_target	provisional_cp014
+1	25862	ライトエレメント	Light Element	monster_or_target	provisional_cp014
+1	25879	ダークエレメント	Dark Element	monster_or_target	provisional_cp014
+1	25896	クレイゴーレム	Clay Golem	monster_or_target	provisional_cp014
+1	25911	アイアンゴーレム	Iron Golem	monster_or_target	provisional_cp014
+1	25928	ミスリルゴーレム	Mithril Golem	monster_or_target	provisional_cp014
+1	25945	ミミック	Mimic	monster_or_target	provisional_cp014
+1	25954	アシッドスライム	Acid Slime	monster_or_target	provisional_cp014
+1	25971	ポイズンスライム	Poison Slime	monster_or_target	provisional_cp014
+1	25988	リーチスライム	Leech Slime	monster_or_target	provisional_cp014
+1	26003	ヴェ・ヴェ	Ve Ve	monster_or_target	provisional_cp014
+1	26014	ヴォルジャガ・ブラッドムーン	Voljaga Blood Moon	monster_or_target	provisional_cp014
+1	26043	レグネド・セーバーソウル	Regned Saber Soul	monster_or_target	provisional_cp014
+1	26068	ロード・ゼベル	Lord Zebel	monster_or_target	provisional_cp014
+1	26083	クィーン・アーシア	Queen Arcia	monster_or_target	provisional_cp014
+1	26102	キング・ウォジェック	King Wojek	monster_or_target	provisional_cp014
+1	26123	ディーラギエル	Diragiel	monster_or_target	existing_glossary
+1	26138	ビジター	Visitor	monster_or_target	existing_glossary
+1	26147	ハイビジター	High Visitor	monster_or_target	existing_glossary
+1	26160	ウォームビジター	Worm Visitor	monster_or_target	provisional_cp014
+1	26177	サバタイオス	Sabataios	monster_or_target	provisional_cp014
+1	26190	アスタイオス	Astaios	monster_or_target	provisional_cp014
+1	26203	ビュティオス	Byutios	monster_or_target	provisional_cp014
+1	26216	パトリコス	Patrikos	monster_or_target	provisional_cp014
+1	26227	メトリコス	Metrikos	monster_or_target	provisional_cp014
+1	26238	アスティコス	Astikos	monster_or_target	provisional_cp014
+1	26251	ミクシス	Mixis	monster_or_target	provisional_cp014
+1	26260	シュネシス	Synesis	monster_or_target	provisional_cp014
+1	26271	エクレシス	Eklesis	monster_or_target	provisional_cp014
+1	26282	ルージュドレイク	Rouge Drake	monster_or_target	existing_glossary
+1	26299	ヴァイスドレイク	Weiss Drake	monster_or_target	provisional_cp014
+1	26316	モリュクタス	Moryctus	monster_or_target	provisional_cp014
+1	26329	アルマドーラ	Armadora	monster_or_target	existing_glossary
+1	26342	アラルガンド	Allargando	monster_or_target	existing_glossary
+1	26355	アルマドーラ・ゴースト	Armadora Ghost	monster_or_target	provisional_cp014
+1	26378	カペルゼーレ	Kapelseele	monster_or_target	provisional_cp014
+1	26391	カペルゼーレ・ゴースト	Kapelseele Ghost	monster_or_target	provisional_cp014
+1	26414	ギリアム	Gilliam	monster_or_target	existing_glossary
+1	26423	マルチアーレ	Marciale	monster_or_target	existing_glossary
+1	26436	ギリアム・ゴースト	Gilliam Ghost	monster_or_target	provisional_cp014
+1	26455	チェルノボグ	Chernobog	monster_or_target	existing_glossary
+1	26468	スヴァロボグ	Svarobog	monster_or_target	existing_glossary
+1	26481	チェルノボグ・ゴースト	Chernobog Ghost	monster_or_target	provisional_cp014
+1	26504	ラバン	Raban	monster_or_target	existing_glossary
+1	26511	ラバン・ゴースト	Raban Ghost	monster_or_target	provisional_cp014
+1	26528	アレーティア	Arethia	monster_or_target	existing_glossary
+1	26541	アレーティア・ゴースト	Arethia Ghost	monster_or_target	provisional_cp014
+1	26564	送電機A	Power Transmitter A	monster_or_target	provisional_cp014
+1	26572	送電機B	Power Transmitter B	monster_or_target	provisional_cp014
+1	26580	ディフェンダー	Defender	monster_or_target	provisional_cp014
+1	26595	アドニス	Adonis	monster_or_target	existing_glossary
+1	26604	アドニス・ゴースト	Adonis Ghost	monster_or_target	provisional_cp014
+1	26623	アンビシオン	Ambicon	monster_or_target	existing_glossary
+1	26636	アンビシオン・ゴースト	Ambicon Ghost	monster_or_target	provisional_cp014
+1	26659	フェデルタ	Fedelta	monster_or_target	existing_glossary
+1	26670	フェデルタ・ゴースト	Fedelta Ghost	monster_or_target	provisional_cp014
+1	26691	グード	Goode	monster_or_target	existing_glossary
+1	26698	グード・ゴースト	Goode Ghost	monster_or_target	provisional_cp014
+1	26715	エレオス	Eleos	monster_or_target	existing_glossary
+1	26724	エレオス・ゴースト	Eleos Ghost	monster_or_target	provisional_cp014
+1	26750	オルフェウス・ゴースト	Orpheus Ghost	monster_or_target	provisional_cp014
+1	26773	インプの巣	Imp Nest	monster_or_target	provisional_cp014
+1	26784	コントロール装置	Control Device	monster_or_target	provisional_cp014
+1	26801	ソーマストーン	Soma Stone	monster_or_target	provisional_cp014
+1	26816	タイタスロード	Titus Lord	monster_or_target	provisional_cp014
+1	26831	ギガントロード	Gigant Lord	monster_or_target	provisional_cp014
+1	26846	ガルガンチュア	Gargantua	monster_or_target	provisional_cp014
+1	26861	デスハウンド	Death Hound	monster_or_target	provisional_cp014
+1	26874	ヘルハウンド	Hell Hound	monster_or_target	provisional_cp014
+1	26887	オルトロス	Orthros	monster_or_target	provisional_cp014
+1	26898	コーラルヒュドラ	Coral Hydra	monster_or_target	provisional_cp014
+1	26915	ラグーンヒュドラ	Lagoon Hydra	monster_or_target	provisional_cp014
+1	26932	アクエリアス	Aquarius	monster_or_target	provisional_cp014
+1	26945	ゲートキーパー	Gatekeeper	monster_or_target	provisional_cp014
+1	26960	タワーキーパー	Tower Keeper	monster_or_target	provisional_cp014
+1	26975	ベゼクリク	Bezeklik	monster_or_target	provisional_cp014
+1	26986	セイントガード	Saint Guard	monster_or_target	provisional_cp014
+1	27001	ディバインガード	Divine Guard	monster_or_target	provisional_cp014
+1	27018	グランドクロス	Grand Cross	monster_or_target	provisional_cp014
+1	27033	ルビーワスプ	Ruby Wasp	monster_or_target	provisional_cp014
+1	27046	ベリルワスプ	Beryl Wasp	monster_or_target	provisional_cp014
+1	27059	エアリアル	Aerial	monster_or_target	provisional_cp014
+1	27070	ワイルドウルフ	Wild Wolf	monster_or_target	provisional_cp014
+1	27085	クイーンバード	Queen Bird	monster_or_target	provisional_cp014
+1	27100	ギガントチャンプ	Gigant Champ	monster_or_target	provisional_cp014
+1	27117	ギガントドラマー	Gigant Drummer	monster_or_target	provisional_cp014
+1	27134	ジャイアントインプ	Giant Imp	monster_or_target	existing_glossary
+1	27153	キングバード	King Bird	monster_or_target	provisional_cp014
+1	27166	マグナヒドロ	Magna Hydro	monster_or_target	provisional_cp014
+1	27179	スターフィッシュ	Starfish	monster_or_target	provisional_cp014
+1	27196	スピアクラブ	Spear Crab	monster_or_target	provisional_cp014
+1	27209	ブレイズフェザー	Blaze Feather	monster_or_target	provisional_cp014
+1	27226	ゴールドゴーレム	Gold Golem	monster_or_target	provisional_cp014
+1	27243	モスギルマン	Moss Gillman	monster_or_target	provisional_cp014
+1	27256	ホリゾンギルマン	Horizon Gillman	monster_or_target	provisional_cp014
+1	27273	マトゥーラ	Matura	monster_or_target	provisional_cp014
+1	27284	マンイーター	Man Eater	monster_or_target	provisional_cp014
+1	27297	ロザ・シャルシャン	Rosa Charshan	monster_or_target	provisional_cp014
+1	27316	ブルーオクトパス	Blue Octopus	monster_or_target	provisional_cp014
+1	27333	ハノーヴァ	Hanover	monster_or_target	provisional_cp014
+1	27344	アクタイオン	Actaeon	monster_or_target	existing_glossary
+1	27357	タルナーダ	Tarnada	monster_or_target	existing_glossary
+1	27368	イオトト	Iototo	monster_or_target	existing_glossary
+1	27377	ネリヴィク	Nerivik	monster_or_target	existing_glossary
+1	27388	アンゲルス・ゴースト	Angelus Ghost	monster_or_target	provisional_cp014
+1	27409	ガルゴディアス	Gargodias	monster_or_target	existing_glossary
