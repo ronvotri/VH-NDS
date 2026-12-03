@@ -1,0 +1,247 @@
+{
+  "source_sha256": "7921aec2a8c4b2851a81ce1defb0826c4870cd181441550c0f38621392b5826b",
+  "prior_overlay_sha256": "4448bf72f8c76b94ee309dbcf65c8791d4ebed459e50a3232feb578d5dbe05d8",
+  "new": 437,
+  "distinct_new_source": 276,
+  "source_segments_examined": 665,
+  "retained_not_translated": 224,
+  "retained_by_reason": {
+    "speaker_label": 180,
+    "punctuation": 8,
+    "blank": 24,
+    "monster_vocalization": 8,
+    "official_mechanic": 3,
+    "player_placeholder_only": 1
+  },
+  "deferred": 4,
+  "japanese_translated": 1,
+  "same_id_source_translation_in_prior": 60,
+  "explicit_reviewed_pairs": 72,
+  "old_revised": 0,
+  "total_draft_translated": 11724,
+  "total_segments": 31208,
+  "by_resource": {
+    "fm06_00_00.msd": {
+      "source_segments": 124,
+      "new": 92,
+      "retained": 32,
+      "deferred": 0
+    },
+    "fm06_01_00.msd": {
+      "source_segments": 40,
+      "new": 24,
+      "retained": 16,
+      "deferred": 0
+    },
+    "fm06_02_00.msd": {
+      "source_segments": 11,
+      "new": 4,
+      "retained": 3,
+      "deferred": 4
+    },
+    "fm06_03_00.msd": {
+      "source_segments": 22,
+      "new": 15,
+      "retained": 7,
+      "deferred": 0
+    },
+    "fm06_04_00.msd": {
+      "source_segments": 365,
+      "new": 231,
+      "retained": 134,
+      "deferred": 0
+    },
+    "fm06_05_00.msd": {
+      "source_segments": 8,
+      "new": 6,
+      "retained": 2,
+      "deferred": 0
+    },
+    "fm06_06_00.msd": {
+      "source_segments": 3,
+      "new": 3,
+      "retained": 0,
+      "deferred": 0
+    },
+    "fm06_07_00.msd": {
+      "source_segments": 3,
+      "new": 3,
+      "retained": 0,
+      "deferred": 0
+    },
+    "fm06_08_00.msd": {
+      "source_segments": 49,
+      "new": 31,
+      "retained": 18,
+      "deferred": 0
+    },
+    "fm06_09_00.msd": {
+      "source_segments": 40,
+      "new": 28,
+      "retained": 12,
+      "deferred": 0
+    }
+  },
+  "checks": [
+    "source/prior SHA-256",
+    "compound key uniqueness",
+    "no overlap with CP001-014",
+    "metadata and source unchanged",
+    "NFC",
+    "known tokens, numbers, LF/CR, parentheses, per-line trailing spaces, Japanese punctuation",
+    "explicit reviewed pair identity and translation",
+    "prior entries unchanged"
+  ],
+  "runtime_tested": false,
+  "context_limits": [
+    "Read all 10 nonempty fm06 resources. Explicit per-ordinal translations; no automatic source-string expansion.",
+    "Runtime speaker assignment, quest mechanics, branch usage and font not verified.",
+    "Four Japanese lines with unresolved creature/weather term deferred; 28 prior Japanese deferred rows unchanged. CP002 map/gimmick (1922) and CP003 hints (15) remain awaiting mechanic/context review."
+  ],
+  "needs_runtime": [
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm06_00_00.msd",
+      "ordinal": 26,
+      "note": "Confirm Onyx Armor Metalize reward."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm06_00_00.msd",
+      "ordinal": 50,
+      "note": "Retain original parenthesis boundaries in sealed Neaki variant; check rendered sequence."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm06_00_00.msd",
+      "ordinal": 51,
+      "note": "Closing parenthesis is unmatched within this individual segment in source; retained."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm06_00_00.msd",
+      "ordinal": 81,
+      "note": "Opening parenthesis continues into next segment; preserve original."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm06_00_00.msd",
+      "ordinal": 83,
+      "note": "Closing parenthesis continues preceding segment; preserve original."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm06_01_00.msd",
+      "ordinal": 16,
+      "note": "Haochy taunts player to go home to mommy; wording is not an age assignment."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm06_01_00.msd",
+      "ordinal": 36,
+      "note": "Vocalization rendered in Vietnamese; verify scene."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm06_02_00.msd",
+      "ordinal": 2,
+      "note": "Japanese line translated directly; surrounding four lines remain deferred because ヒョウ is unresolved."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm06_03_00.msd",
+      "ordinal": 17,
+      "note": "Verify Northwest route in game."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm06_04_00.msd",
+      "ordinal": 22,
+      "note": "Gendered she retained without inferring identity."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm06_04_00.msd",
+      "ordinal": 25,
+      "note": "Source trailing ASCII space preserved."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm06_04_00.msd",
+      "ordinal": 97,
+      "note": "Original Neaki parenthesis boundary retained."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm06_04_00.msd",
+      "ordinal": 98,
+      "note": "Closing parenthesis retained as in source."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm06_04_00.msd",
+      "ordinal": 128,
+      "note": "Opening parenthesis retained."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm06_04_00.msd",
+      "ordinal": 130,
+      "note": "Closing parenthesis retained."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm06_04_00.msd",
+      "ordinal": 194,
+      "note": "Your Highness preserved as điện hạ even though addressing king; verify intended title."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm06_04_00.msd",
+      "ordinal": 224,
+      "note": "Check Restored title removes ATNM in game."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm06_04_00.msd",
+      "ordinal": 225,
+      "note": "Check Holy title removes SELF in game."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm06_04_00.msd",
+      "ordinal": 228,
+      "note": "Valdo explicitly says he was killed and body given to Kullervo; do not change story."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm06_04_00.msd",
+      "ordinal": 236,
+      "note": "Verify Waiselgand Metalize reward."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm06_04_00.msd",
+      "ordinal": 321,
+      "note": "Retain source distinction of two portions of soul; do not infer cat identity."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm06_08_00.msd",
+      "ordinal": 31,
+      "note": "Vocalization rendered in Vietnamese; verify scene."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm06_09_00.msd",
+      "ordinal": 15,
+      "note": "Keep named Special Move Ultimate Blast and source quotation marks."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm06_09_00.msd",
+      "ordinal": 18,
+      "note": "Verify placement and detonation mechanic."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm06_09_00.msd",
+      "ordinal": 19,
+      "note": "Verify second attack button press detonates bomb."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm06_09_00.msd",
+      "ordinal": 23,
+      "note": "Verify learned bomb Special Move system notification."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm06_09_00.msd",
+      "ordinal": 33,
+      "note": "Distance interpreted as throw range in context of bombs."
+    }
+  ],
+  "sha256": {
+    "CP015_combined_overlay.jsonl": "310e3114e269e84f8fde4493dba1ea26f0c573071bff8e8856ad54706ea8e43c",
+    "CP015_deferred.jsonl": "238a6d9339acd12fc7309af378ba0d97efe9ec2938811e28f621503c4e9db8e7",
+    "CP015_new.jsonl": "ff5d925fc4c710e5125b1286d169bc05a70fde29be90842e393e18ae7f60cc4b",
+    "CP015_patch.jsonl": "7b4f6dda4e98b0b028f1c0c93d7391a354f98ed84f015c177d80d165506743cc",
+    "CP015_patch.jsonl.xz.b64": "14b6efd2476bfe20f72d8c2f6dcf06b1208c6465ff99b1c43a7f6cc9d661daa1",
+    "CP015_retained.jsonl": "f24da5217672b3c88872a1685833fadce560f81b47193568750710da12872b89",
+    "CP015_review_ledger.jsonl": "8d322dd4ef55e7ebf1e6d61db279b3b82a45ca5975473f0823bf78c548c6b979"
+  }
+}
