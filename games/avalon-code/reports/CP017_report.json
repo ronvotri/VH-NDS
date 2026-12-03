@@ -1,0 +1,446 @@
+{
+  "source_sha256": "7921aec2a8c4b2851a81ce1defb0826c4870cd181441550c0f38621392b5826b",
+  "prior_overlay_sha256": "ace6347d139e7d2502a99174a9b69f08c786939118aeedba4926dfc1e48a81da",
+  "new": 684,
+  "distinct_new_source": 600,
+  "source_segments_examined": 989,
+  "retained_not_translated": 305,
+  "retained_by_reason": {
+    "speaker_label": 249,
+    "blank": 38,
+    "punctuation": 13,
+    "official_mechanic": 4,
+    "player_placeholder_only": 1
+  },
+  "deferred": 0,
+  "japanese_translated": 0,
+  "same_id_source_translation_in_prior": 94,
+  "explicit_reviewed_pairs": 41,
+  "explicit_reviewed_prior": 35,
+  "old_revised": 0,
+  "total_draft_translated": 12928,
+  "total_segments": 31208,
+  "by_resource": {
+    "fm12_00_00.msd": {
+      "source_segments": 3,
+      "new": 3,
+      "retained": 0,
+      "deferred": 0
+    },
+    "fm12_01_00.msd": {
+      "source_segments": 3,
+      "new": 3,
+      "retained": 0,
+      "deferred": 0
+    },
+    "fm12_02_00.msd": {
+      "source_segments": 3,
+      "new": 3,
+      "retained": 0,
+      "deferred": 0
+    },
+    "fm12_03_00.msd": {
+      "source_segments": 3,
+      "new": 3,
+      "retained": 0,
+      "deferred": 0
+    },
+    "fm12_04_00.msd": {
+      "source_segments": 3,
+      "new": 3,
+      "retained": 0,
+      "deferred": 0
+    },
+    "fm12_05_00.msd": {
+      "source_segments": 80,
+      "new": 49,
+      "retained": 31,
+      "deferred": 0
+    },
+    "fm12_06_00.msd": {
+      "source_segments": 54,
+      "new": 40,
+      "retained": 14,
+      "deferred": 0
+    },
+    "fm12_07_00.msd": {
+      "source_segments": 3,
+      "new": 3,
+      "retained": 0,
+      "deferred": 0
+    },
+    "fm12_08_00.msd": {
+      "source_segments": 9,
+      "new": 7,
+      "retained": 2,
+      "deferred": 0
+    },
+    "fm12_09_00.msd": {
+      "source_segments": 3,
+      "new": 3,
+      "retained": 0,
+      "deferred": 0
+    },
+    "fm12_10_00.msd": {
+      "source_segments": 3,
+      "new": 3,
+      "retained": 0,
+      "deferred": 0
+    },
+    "fm13_00_00.msd": {
+      "source_segments": 93,
+      "new": 65,
+      "retained": 28,
+      "deferred": 0
+    },
+    "fm13_01_00.msd": {
+      "source_segments": 589,
+      "new": 392,
+      "retained": 197,
+      "deferred": 0
+    },
+    "fm13_02_00.msd": {
+      "source_segments": 46,
+      "new": 34,
+      "retained": 12,
+      "deferred": 0
+    },
+    "fm13_03_00.msd": {
+      "source_segments": 3,
+      "new": 3,
+      "retained": 0,
+      "deferred": 0
+    },
+    "fm13_04_00.msd": {
+      "source_segments": 3,
+      "new": 3,
+      "retained": 0,
+      "deferred": 0
+    },
+    "fm13_05_00.msd": {
+      "source_segments": 3,
+      "new": 3,
+      "retained": 0,
+      "deferred": 0
+    },
+    "fm13_06_00.msd": {
+      "source_segments": 3,
+      "new": 3,
+      "retained": 0,
+      "deferred": 0
+    },
+    "fm13_07_00.msd": {
+      "source_segments": 63,
+      "new": 43,
+      "retained": 20,
+      "deferred": 0
+    },
+    "fm13_08_00.msd": {
+      "source_segments": 3,
+      "new": 3,
+      "retained": 0,
+      "deferred": 0
+    },
+    "fm13_09_00.msd": {
+      "source_segments": 3,
+      "new": 3,
+      "retained": 0,
+      "deferred": 0
+    },
+    "fm13_10_00.msd": {
+      "source_segments": 3,
+      "new": 3,
+      "retained": 0,
+      "deferred": 0
+    },
+    "fm13_11_00.msd": {
+      "source_segments": 6,
+      "new": 5,
+      "retained": 1,
+      "deferred": 0
+    },
+    "fm13_12_00.msd": {
+      "source_segments": 4,
+      "new": 4,
+      "retained": 0,
+      "deferred": 0
+    }
+  },
+  "checks": [
+    "source/prior SHA-256",
+    "compound key uniqueness",
+    "no overlap with CP001-016",
+    "metadata and source unchanged",
+    "NFC",
+    "known tokens, numbers, LF/CR, parentheses, per-line trailing spaces, Japanese punctuation",
+    "explicit reviewed pair and prior-context identity and translation",
+    "prior entries unchanged"
+  ],
+  "runtime_tested": false,
+  "context_limits": [
+    "Read all 24 nonempty fm12–fm13 resources. Explicit per-ordinal translations; no automatic source-string expansion.",
+    "Runtime speaker assignment, quest mechanics, branch usage and font not verified.",
+    "33 prior Japanese deferred rows unchanged; no new deferred rows. CP002 map/gimmick (1922) and CP003 hints (15) remain awaiting mechanic/context review."
+  ],
+  "needs_runtime": [
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm12_03_00.msd",
+      "ordinal": 0,
+      "note": "Verify hammer traversal to farthest walkway."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm12_05_00.msd",
+      "ordinal": 5,
+      "note": "Book question wording preserved; verify response UI."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm12_05_00.msd",
+      "ordinal": 8,
+      "note": "Verify drag Code interaction."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm12_05_00.msd",
+      "ordinal": 11,
+      "note": "Tablet here refers to stone slab in local scene; verify official UI term."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm12_05_00.msd",
+      "ordinal": 13,
+      "note": "Verify HP/MP increase on Code Scan."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm12_05_00.msd",
+      "ordinal": 30,
+      "note": "Preserve original trailing space."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm12_06_00.msd",
+      "ordinal": 15,
+      "note": "Miracle flower retained as descriptive phrase; verify official Item label."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm12_06_00.msd",
+      "ordinal": 24,
+      "note": "No cause of death inferred beyond monster attack and note."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm12_06_00.msd",
+      "ordinal": 28,
+      "note": "Keep source name Byron."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm12_06_00.msd",
+      "ordinal": 51,
+      "note": "Verify Grand Hammer Metalize condition."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm12_08_00.msd",
+      "ordinal": 0,
+      "note": "Verify waterfall route to Granatum Forest."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm13_00_00.msd",
+      "ordinal": 33,
+      "note": "Source explicitly says strong guys; preserve wording without assigning player gender."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm13_00_00.msd",
+      "ordinal": 36,
+      "note": "Source mixes third-person name with first-person possessive; preserve apology meaning."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm13_00_00.msd",
+      "ordinal": 41,
+      "note": "Verify Healing title removes Solitude (SOLO) Code."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm13_00_00.msd",
+      "ordinal": 48,
+      "note": "Same condition in alternate outcome."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm13_00_00.msd",
+      "ordinal": 53,
+      "note": "Keep Heath account of prince death separate from runtime events."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm13_00_00.msd",
+      "ordinal": 75,
+      "note": "Explicit boyfriend branch retained."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm13_00_00.msd",
+      "ordinal": 90,
+      "note": "Preserve first line trailing space."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm13_01_00.msd",
+      "ordinal": 7,
+      "note": "Preserve playful tame wording, two spaces before music note."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm13_01_00.msd",
+      "ordinal": 132,
+      "note": "Royal command to maid; masculine reference rendered neutral unless branch is confirmed."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm13_01_00.msd",
+      "ordinal": 139,
+      "note": "Kaleilan Hero capitalization follows established project term."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm13_01_00.msd",
+      "ordinal": 217,
+      "note": "Duran roleplays threatening accusation before acknowledging innocence."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm13_01_00.msd",
+      "ordinal": 243,
+      "note": "Question concerns power sought by Olly; verify actor."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm13_01_00.msd",
+      "ordinal": 280,
+      "note": "Source typo Why my? interpreted as Why me? in context of fate."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm13_01_00.msd",
+      "ordinal": 296,
+      "note": "Preserve right to use power; no new moral qualification."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm13_01_00.msd",
+      "ordinal": 345,
+      "note": "Male pronoun in Lauca affinity branch preserved."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm13_01_00.msd",
+      "ordinal": 346,
+      "note": "Male pronoun in Lauca affinity branch preserved."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm13_01_00.msd",
+      "ordinal": 350,
+      "note": "Male pronoun in Lauca affinity branch preserved."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm13_01_00.msd",
+      "ordinal": 351,
+      "note": "Male pronoun in Lauca affinity branch preserved."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm13_01_00.msd",
+      "ordinal": 353,
+      "note": "Male pronoun in Lauca affinity branch preserved."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm13_01_00.msd",
+      "ordinal": 356,
+      "note": "Female pronoun in Heath affinity branch preserved."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm13_01_00.msd",
+      "ordinal": 365,
+      "note": "Female pronoun in Heath affinity branch preserved."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm13_01_00.msd",
+      "ordinal": 368,
+      "note": "Judgment Linky rendered as playful reference to Judgment Link."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm13_01_00.msd",
+      "ordinal": 373,
+      "note": "Avoid extra repetition implied by earlier translation of actually lost; old row unchanged."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm13_01_00.msd",
+      "ordinal": 413,
+      "note": "Stone tusk capitalization preserved as in this record."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm13_01_00.msd",
+      "ordinal": 458,
+      "note": "Keep Stone Tusk name and waterfall sequence."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm13_01_00.msd",
+      "ordinal": 464,
+      "note": "Responsibility refers to pain of fighting; do not invent further lore."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm13_01_00.msd",
+      "ordinal": 494,
+      "note": "Explicit good guy branch retained."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm13_01_00.msd",
+      "ordinal": 529,
+      "note": "Fragment follows suspicion of Werman; keep fragment."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm13_01_00.msd",
+      "ordinal": 587,
+      "note": "Verify Stone Tusk Metalize condition."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm13_02_00.msd",
+      "ordinal": 21,
+      "note": "Keep Plana mechanic."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm13_02_00.msd",
+      "ordinal": 22,
+      "note": "Verify accumulation while not attacking."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm13_02_00.msd",
+      "ordinal": 31,
+      "note": "Keep Special Move and fist-fighting context."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm13_02_00.msd",
+      "ordinal": 38,
+      "note": "Preserve bracketed Raw Meat reward."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm13_07_00.msd",
+      "ordinal": 1,
+      "note": "Tuoni explicitly refers to this body remembering player; no added identity."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm13_07_00.msd",
+      "ordinal": 3,
+      "note": "Spirit-User Tuoni spelling retained from source."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm13_07_00.msd",
+      "ordinal": 33,
+      "note": "Plague interpreted as calamity in end-of-world context."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm13_07_00.msd",
+      "ordinal": 60,
+      "note": "Source typo you a sense interpreted as you sense."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm13_11_00.msd",
+      "ordinal": 2,
+      "note": "Preserve Southwest direction and Eastern Big Tree name."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm13_12_00.msd",
+      "ordinal": 2,
+      "note": "Verify Forest Hammer Metalize condition."
+    }
+  ],
+  "sha256": {
+    "CP017_combined_overlay.jsonl": "cd9f2eecf3593eb8b5549bc4710cadf5fc437d03d7fd2f1f4f6b0d07cf51611d",
+    "CP017_deferred.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "CP017_new.jsonl": "1c00b7cf27e3decc4329097298dc86d501b2447d73acd8e9e63c95f9162aa23a",
+    "CP017_patch.jsonl": "86eaa3a9cea6ac218b51780187923cf7c7419e5c836cb124ba208b9e16d11102",
+    "CP017_patch.jsonl.xz.b64": "4afb5f1ae3ef7eda210aabcee1a2a84b9e961b5867b13ad3f2c1be4b6d26c88f",
+    "CP017_retained.jsonl": "86b00c6978581b68684c3b19ab58850e61f7ddcd11c882136e1f2e62230e5ae8",
+    "CP017_review_ledger.jsonl": "eb3f50df182dac98e00cd67617a658beba2e53411adebf55a27f24e769705414"
+  }
+}
