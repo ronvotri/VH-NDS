@@ -1,0 +1,444 @@
+{
+  "source_sha256": "7921aec2a8c4b2851a81ce1defb0826c4870cd181441550c0f38621392b5826b",
+  "prior_overlay_sha256": "ead7c63dcabd2458b21601f2eccd9f398e23aaee07a9eddbd8c3c29b2c79c909",
+  "new": 402,
+  "distinct_new_source": 328,
+  "source_segments_examined": 608,
+  "retained_not_translated": 206,
+  "retained_by_reason": {
+    "speaker_label": 150,
+    "proper_name_only": 4,
+    "player_placeholder_only": 2,
+    "punctuation": 10,
+    "blank": 34,
+    "official_mechanic": 5,
+    "unchanged_laughter": 1
+  },
+  "deferred": 0,
+  "japanese_translated": 13,
+  "same_id_source_translation_in_prior": 60,
+  "old_revised": 0,
+  "total_draft_translated": 11287,
+  "total_segments": 31208,
+  "by_resource": {
+    "fm04_01_00.msd": {
+      "source_segments": 5,
+      "new": 5,
+      "retained": 0
+    },
+    "fm04_02_00.msd": {
+      "source_segments": 91,
+      "new": 57,
+      "retained": 34
+    },
+    "fm04_03_00.msd": {
+      "source_segments": 47,
+      "new": 28,
+      "retained": 19
+    },
+    "fm04_04_00.msd": {
+      "source_segments": 3,
+      "new": 3,
+      "retained": 0
+    },
+    "fm04_05_00.msd": {
+      "source_segments": 3,
+      "new": 3,
+      "retained": 0
+    },
+    "fm04_06_00.msd": {
+      "source_segments": 39,
+      "new": 24,
+      "retained": 15
+    },
+    "fm04_07_00.msd": {
+      "source_segments": 3,
+      "new": 3,
+      "retained": 0
+    },
+    "fm04_08_00.msd": {
+      "source_segments": 33,
+      "new": 19,
+      "retained": 14
+    },
+    "fm04_09_00.msd": {
+      "source_segments": 3,
+      "new": 3,
+      "retained": 0
+    },
+    "fm04_10_00.msd": {
+      "source_segments": 18,
+      "new": 11,
+      "retained": 7
+    },
+    "fm04_11_00.msd": {
+      "source_segments": 125,
+      "new": 67,
+      "retained": 58
+    },
+    "fm04_12_00.msd": {
+      "source_segments": 1,
+      "new": 1,
+      "retained": 0
+    },
+    "fm04_13_00.msd": {
+      "source_segments": 1,
+      "new": 1,
+      "retained": 0
+    },
+    "fm04_14_00.msd": {
+      "source_segments": 3,
+      "new": 3,
+      "retained": 0
+    },
+    "fm04_15_00.msd": {
+      "source_segments": 5,
+      "new": 5,
+      "retained": 0
+    },
+    "fm04_16_00.msd": {
+      "source_segments": 3,
+      "new": 3,
+      "retained": 0
+    },
+    "fm04_17_00.msd": {
+      "source_segments": 21,
+      "new": 16,
+      "retained": 5
+    },
+    "fm04_18_00.msd": {
+      "source_segments": 53,
+      "new": 30,
+      "retained": 23
+    },
+    "fm04_19_00.msd": {
+      "source_segments": 36,
+      "new": 15,
+      "retained": 21
+    },
+    "fm04_21_00.msd": {
+      "source_segments": 3,
+      "new": 3,
+      "retained": 0
+    },
+    "fm04_23_00.msd": {
+      "source_segments": 3,
+      "new": 3,
+      "retained": 0
+    },
+    "fm04_24_00.msd": {
+      "source_segments": 3,
+      "new": 3,
+      "retained": 0
+    },
+    "fm04_25_00.msd": {
+      "source_segments": 5,
+      "new": 5,
+      "retained": 0
+    },
+    "fm04_26_00.msd": {
+      "source_segments": 3,
+      "new": 3,
+      "retained": 0
+    },
+    "fm04_27_00.msd": {
+      "source_segments": 5,
+      "new": 5,
+      "retained": 0
+    },
+    "fm04_28_00.msd": {
+      "source_segments": 4,
+      "new": 4,
+      "retained": 0
+    },
+    "fm04_29_00.msd": {
+      "source_segments": 3,
+      "new": 3,
+      "retained": 0
+    },
+    "fm04_30_00.msd": {
+      "source_segments": 3,
+      "new": 3,
+      "retained": 0
+    },
+    "fm04_31_00.msd": {
+      "source_segments": 3,
+      "new": 3,
+      "retained": 0
+    },
+    "fm04_32_00.msd": {
+      "source_segments": 5,
+      "new": 5,
+      "retained": 0
+    },
+    "fm04_33_00.msd": {
+      "source_segments": 3,
+      "new": 3,
+      "retained": 0
+    },
+    "fm04_34_00.msd": {
+      "source_segments": 6,
+      "new": 5,
+      "retained": 1
+    },
+    "fm04_35_00.msd": {
+      "source_segments": 11,
+      "new": 8,
+      "retained": 3
+    },
+    "fm05_01_00.msd": {
+      "source_segments": 4,
+      "new": 4,
+      "retained": 0
+    },
+    "fm05_08_00.msd": {
+      "source_segments": 39,
+      "new": 33,
+      "retained": 6
+    },
+    "fm05_09_00.msd": {
+      "source_segments": 3,
+      "new": 3,
+      "retained": 0
+    },
+    "fm05_18_00.msd": {
+      "source_segments": 3,
+      "new": 3,
+      "retained": 0
+    },
+    "fm05_20_00.msd": {
+      "source_segments": 3,
+      "new": 3,
+      "retained": 0
+    },
+    "fm05_21_00.msd": {
+      "source_segments": 3,
+      "new": 3,
+      "retained": 0
+    }
+  },
+  "checks": [
+    "source/prior SHA-256",
+    "compound key uniqueness",
+    "no overlap with CP001-013",
+    "metadata and source unchanged",
+    "NFC",
+    "known tokens, numbers, LF/CR, parentheses, trailing spaces, Japanese punctuation",
+    "prior entries unchanged"
+  ],
+  "runtime_tested": false,
+  "context_limits": [
+    "Read all remaining nonempty fm04 resources and all nonempty fm05 resources (39 resources). Explicit per-ordinal translations, repeated scenes compared by local context and prior records.",
+    "Runtime speaker assignment, mechanics, branch usage and font not verified.",
+    "28 prior Japanese deferred rows unchanged. CP002 map/gimmick (1922) and CP003 hints (15) remain awaiting mechanic/context review."
+  ],
+  "needs_runtime": [
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm04_02_00.msd",
+      "ordinal": 8,
+      "note": "Check Great Spear removal and seal state in game.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm04_02_00.msd",
+      "ordinal": 17,
+      "note": "Possessive refers to Heath; exact object not specified in dialogue.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm04_02_00.msd",
+      "ordinal": 19,
+      "note": "Ambiguous reaction to Heath and Werman; no extra actor added.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm04_02_00.msd",
+      "ordinal": 60,
+      "note": "Verify target is the soul inside Valdo, as specified in source.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm04_02_00.msd",
+      "ordinal": 90,
+      "note": "Check ground hazard interaction.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm04_03_00.msd",
+      "ordinal": 9,
+      "note": "Japanese alternate translated directly; runtime branch not confirmed.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm04_03_00.msd",
+      "ordinal": 11,
+      "note": "Japanese alternate translated directly; runtime branch not confirmed.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm04_03_00.msd",
+      "ordinal": 12,
+      "note": "Japanese alternate translated directly; runtime branch not confirmed.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm04_03_00.msd",
+      "ordinal": 14,
+      "note": "Japanese alternate translated directly; runtime branch not confirmed.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm04_03_00.msd",
+      "ordinal": 16,
+      "note": "Japanese alternate translated directly; runtime branch not confirmed.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm04_03_00.msd",
+      "ordinal": 17,
+      "note": "Japanese alternate translated directly; runtime branch not confirmed.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm04_03_00.msd",
+      "ordinal": 18,
+      "note": "Japanese alternate translated directly; runtime branch not confirmed.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm04_03_00.msd",
+      "ordinal": 19,
+      "note": "Japanese alternate translated directly; runtime branch not confirmed.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm04_03_00.msd",
+      "ordinal": 21,
+      "note": "Japanese alternate translated directly; runtime branch not confirmed. Retain full protagonist placeholder and Japanese punctuation.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm04_03_00.msd",
+      "ordinal": 22,
+      "note": "Japanese alternate translated directly; runtime branch not confirmed.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm04_03_00.msd",
+      "ordinal": 23,
+      "note": "Japanese alternate translated directly; runtime branch not confirmed.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm04_03_00.msd",
+      "ordinal": 25,
+      "note": "Japanese alternate translated directly; runtime branch not confirmed.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm04_03_00.msd",
+      "ordinal": 26,
+      "note": "Japanese alternate translated directly; runtime branch not confirmed.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm04_03_00.msd",
+      "ordinal": 28,
+      "note": "Unchanged protagonist marker and punctuation only; verify runtime replacement.",
+      "translated": false
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm04_06_00.msd",
+      "ordinal": 4,
+      "note": "Ghoul retained as creature class; verify displayed monster terminology.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm04_08_00.msd",
+      "ordinal": 4,
+      "note": "Ghoul retained as creature class; verify displayed monster terminology.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm04_10_00.msd",
+      "ordinal": 6,
+      "note": "Addressee inferred from scene but not identified in this line; verify.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm04_11_00.msd",
+      "ordinal": 13,
+      "note": "No immediate label; likely earthquake from adjacent scene, retained unspecific.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm04_12_00.msd",
+      "ordinal": 0,
+      "note": "Check East of Hidden Meia 15 unlock.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm04_13_00.msd",
+      "ordinal": 0,
+      "note": "Check East of Hidden Meia 5 unlock.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm04_17_00.msd",
+      "ordinal": 14,
+      "note": "Check treasure minigame exit condition.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm04_24_00.msd",
+      "ordinal": 0,
+      "note": "Check South of Hidden Meia 1 unlock.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm04_28_00.msd",
+      "ordinal": 2,
+      "note": "Check General Sword Metalize requirement.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm04_35_00.msd",
+      "ordinal": 6,
+      "note": "Check key page interaction.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm04_35_00.msd",
+      "ordinal": 7,
+      "note": "Check deepest-part objective after Heath starts fighting.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm05_08_00.msd",
+      "ordinal": 18,
+      "note": "Fortress capitalized in source; retained short name, verify destination.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm05_08_00.msd",
+      "ordinal": 24,
+      "note": "Check distinction between normal Code Scan and living person absorbed in chaos.",
+      "translated": true
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm05_08_00.msd",
+      "ordinal": 38,
+      "note": "Fortress short name retained, verify destination.",
+      "translated": true
+    }
+  ],
+  "sha256": {
+    "CP014_patch.jsonl": "a0aed28607b8d00ea8caaea6e1dd359bac0e02e1fa138006ee15e15ad24eb841",
+    "CP014_combined_overlay.jsonl": "4448bf72f8c76b94ee309dbcf65c8791d4ebed459e50a3232feb578d5dbe05d8",
+    "CP014_review_ledger.jsonl": "a633bacf6011017e4b5cef1322682018ef962c08e736a905efd58a6c6c0b0a4c",
+    "CP014_new.jsonl": "1c7025b43ad112b156dcd2562d10e246a646a4331858ea451468e15384c5f884",
+    "CP014_retained.jsonl": "d4034862249aacedff273e18f50357ae5e6303587db41bccc5ba0c2797904976",
+    "CP014_deferred.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "CP014_patch.jsonl.xz.b64": "6bb2e6bedb89f8cf4b4d4ae86cfe2db087c1302b825036d0cac0e6fe1bb05a62"
+  }
+}
