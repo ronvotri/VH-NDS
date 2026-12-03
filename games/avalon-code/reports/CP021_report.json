@@ -1,0 +1,307 @@
+{
+  "source_sha256": "7921aec2a8c4b2851a81ce1defb0826c4870cd181441550c0f38621392b5826b",
+  "prior_overlay_sha256": "b8051e35020a97bd8d6a0f092d7fa8560f0e69a0e02846a905a87d3f9063d015",
+  "new": 164,
+  "distinct_new_source": 164,
+  "source_segments_examined": 164,
+  "source_characters": 56779,
+  "translated_characters": 55185,
+  "retained_not_translated": 0,
+  "deferred": 0,
+  "old_revised": 0,
+  "total_draft_translated": 14434,
+  "total_segments": 31208,
+  "by_resource": {
+    "mg04_book_npc_hero_N.msd": {
+      "source_segments": 20,
+      "new": 20,
+      "retained": 0,
+      "deferred": 0
+    },
+    "mg04_book_npc_heroine_N.msd": {
+      "source_segments": 20,
+      "new": 20,
+      "retained": 0,
+      "deferred": 0
+    },
+    "mg04_book_npc_other_N.msd": {
+      "source_segments": 32,
+      "new": 32,
+      "retained": 0,
+      "deferred": 0
+    },
+    "mg04_book_history_N.msd": {
+      "source_segments": 28,
+      "new": 28,
+      "retained": 0,
+      "deferred": 0
+    },
+    "mg04_book_item_N.msd": {
+      "source_segments": 30,
+      "new": 30,
+      "retained": 0,
+      "deferred": 0
+    },
+    "mg04_book_accessory_N.msd": {
+      "source_segments": 34,
+      "new": 34,
+      "retained": 0,
+      "deferred": 0
+    }
+  },
+  "npc_profile_blocks": 218,
+  "space_padding_restored": 0,
+  "checks": [
+    "source/prior SHA-256",
+    "compound key uniqueness",
+    "no overlap with CP001-020",
+    "metadata and source unchanged",
+    "NFC",
+    "known tokens, LF/CR, line padding, Japanese punctuation",
+    "Code sequence and aspiration titles",
+    "HP Recov values and history location labels",
+    "prior entries unchanged"
+  ],
+  "runtime_tested": false,
+  "context_limits": [
+    "All 72 NPC profiles, 28 history records, 30 item records and 34 accessory records reviewed. Reused exact matching blocks only within each NPC progression and equivalent preference/effect fields. No global dialogue reuse.",
+    "Names, aspiration titles and Code formulas preserved. Bracketed history headings retained pending runtime mapping.",
+    "39 old Japanese deferred, 1922 map/gimmick and 15 hint records remain pending. No ROM/font/importer test."
+  ],
+  "needs_runtime": [
+    {
+      "resource": "MESSAGE/mg04_book_npc_hero_N.msd",
+      "ordinal": 2,
+      "note": "Verify aspiration title and Code combination in Book UI."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_npc_hero_N.msd",
+      "ordinal": 7,
+      "note": "Final profile variant differs from previous stages; kept distinct."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_npc_hero_N.msd",
+      "ordinal": 8,
+      "note": "Possessed Valdo profile reports survival; later revelations differ."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_npc_hero_N.msd",
+      "ordinal": 10,
+      "note": "Kaleaila spelling retained as source variant."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_npc_hero_N.msd",
+      "ordinal": 11,
+      "note": "Conscience rendered y thuc, not inferred identity."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_npc_hero_N.msd",
+      "ordinal": 14,
+      "note": "Source aspiration has Code sequence without title; retained."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_npc_hero_N.msd",
+      "ordinal": 15,
+      "note": "5th School of first-fighting source typo understood as fist-fighting from adjacent profiles."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_npc_hero_N.msd",
+      "ordinal": 18,
+      "note": "Heart recovery in progress, distinct from final stage."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_npc_heroine_N.msd",
+      "ordinal": 0,
+      "note": "Grandmother relationship kept neutral, no maternal/paternal inference."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_npc_heroine_N.msd",
+      "ordinal": 6,
+      "note": "Mixed human/Elf reveal kept only at this stage."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_npc_heroine_N.msd",
+      "ordinal": 9,
+      "note": "South Flight School spelling differs from Southern Flight; retained."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_npc_heroine_N.msd",
+      "ordinal": 10,
+      "note": "Witch of Fog differs from earlier Witch of the Mist wording; kept as source name."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_npc_heroine_N.msd",
+      "ordinal": 15,
+      "note": "Peace treaty stage distinct."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_npc_heroine_N.msd",
+      "ordinal": 18,
+      "note": "Source describes Lauca as very old despite appearance; retained."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_npc_other_N.msd",
+      "ordinal": 1,
+      "note": "Helen sent Byron to find cure; do not infer manner of his death."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_npc_other_N.msd",
+      "ordinal": 4,
+      "note": "Great-granddaughter kinship preserved."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_npc_other_N.msd",
+      "ordinal": 5,
+      "note": "Prayer to live until destruction retained."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_npc_other_N.msd",
+      "ordinal": 9,
+      "note": "Eastern Sword retained."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_npc_other_N.msd",
+      "ordinal": 10,
+      "note": "Verify Bursting Inventor Haochy aspiration recipe."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_npc_other_N.msd",
+      "ordinal": 16,
+      "note": "Wind-Cutter King Scrub preserved rather than replacing Scrub with Fro."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_npc_other_N.msd",
+      "ordinal": 18,
+      "note": "Staged assassination and subsequent resurrection as source."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_npc_other_N.msd",
+      "ordinal": 20,
+      "note": "Name repetition example Rudrudrud preserved."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_npc_other_N.msd",
+      "ordinal": 24,
+      "note": "Ellie becomes ruler after Olly death in this stage."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_npc_other_N.msd",
+      "ordinal": 25,
+      "note": "Source uses Ollie spelling and surviving members of Ancients; retained."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_npc_other_N.msd",
+      "ordinal": 26,
+      "note": "Source queen identity not inferred."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_npc_other_N.msd",
+      "ordinal": 31,
+      "note": "Source reveals Guri Guri formerly held part of Valdo soul."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_history_N.msd",
+      "ordinal": 0,
+      "note": "Bracketed era headings retained; source historical sequence and numbers preserved."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_history_N.msd",
+      "ordinal": 13,
+      "note": "Fort Wargliss name spelling retained."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_history_N.msd",
+      "ordinal": 19,
+      "note": "Goblin King source name retained although Book monster glossary uses King Goblin."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_history_N.msd",
+      "ordinal": 23,
+      "note": "Grasshopper King retained as news title; do not infer Lord Locust."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_history_N.msd",
+      "ordinal": 25,
+      "note": "Sword Demon label retained; no added boss identity."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_item_N.msd",
+      "ordinal": 5,
+      "note": "Golden Ration kept as name mentioned in source."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_item_N.msd",
+      "ordinal": 8,
+      "note": "Dorothean recipe lore retained."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_item_N.msd",
+      "ordinal": 14,
+      "note": "Source Bis kept; do not replace with Vis without confirmation."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_item_N.msd",
+      "ordinal": 15,
+      "note": "Fantasy item description, not real-life food safety advice."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_item_N.msd",
+      "ordinal": 26,
+      "note": "Desert Flower described as stone, not actual flower."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_item_N.msd",
+      "ordinal": 28,
+      "note": "Small Key name preserved and stronger seal condition."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_accessory_N.msd",
+      "ordinal": 7,
+      "note": "Rempo combination attack and Fire Code kept."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_accessory_N.msd",
+      "ordinal": 15,
+      "note": "Critical hit effect preserved, verify runtime calculation."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_accessory_N.msd",
+      "ordinal": 16,
+      "note": "Keep literal +ATK and Lightning Code."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_accessory_N.msd",
+      "ordinal": 17,
+      "note": "Critical line retains source ideographic space."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_accessory_N.msd",
+      "ordinal": 23,
+      "note": "Nearly doubles EXP, not exactly 2x."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_accessory_N.msd",
+      "ordinal": 24,
+      "note": "Source quiver and guaranteed shot description retained; verify actual mechanic."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_accessory_N.msd",
+      "ordinal": 25,
+      "note": "Source firm blow wording not expanded into unverified damage mechanic."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_accessory_N.msd",
+      "ordinal": 31,
+      "note": "Spirit blessing condition in flavor text retained."
+    }
+  ],
+  "sha256": {
+    "CP021_combined_overlay.jsonl": "d7f53ed719987b8e5fd93ed404a5f720c73d22ea6335d529237a4e04e8e423d9",
+    "CP021_deferred.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "CP021_new.jsonl": "6cedccc286b3409e31a41a931980ace33907d75d265cbf75609430f6d3ac32ba",
+    "CP021_patch.jsonl": "3165154cde93f17821ae54df72ac13ada921548e4a1d4fb0b30d5a355cb364cf",
+    "CP021_patch.jsonl.xz.b64": "65081de5b89d39c4fa7a716da8d91fa49345450b81faee5b2e50cea9c37708e2",
+    "CP021_retained.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "CP021_review_ledger.jsonl": "208eabc7ee9e2323625fae5b069872ed0b9e83dab9a61c722ac7983f80c2d65b"
+  }
+}
