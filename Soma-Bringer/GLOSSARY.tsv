@@ -349,3 +349,298 @@ EXシナリオ	cốt truyện EX	ui	editorial
 ドロップ・メニュー	menu đồ rơi	ui	editorial
 シグナルアイコン	biểu tượng thông báo	ui	editorial
 ハイビジター	High Visitor	monster	provisional
+基本攻撃	Basic Attack	skill	provisional_cp013
+シールドアタック	Shield Attack	skill	provisional_cp013
+ダブルアタック	Double Attack	skill	provisional_cp013
+バレットダイブ	Bullet Dive	skill	provisional_cp013
+スピンスライド	Spin Slide	skill	provisional_cp013
+リフトアタック	Lift Attack	skill	provisional_cp013
+トリプルアタック	Triple Attack	skill	provisional_cp013
+緊急回避	Emergency Dodge	skill	provisional_cp013
+ヘビースイング	Heavy Swing	skill	provisional_cp013
+スピンスイング	Spin Swing	skill	provisional_cp013
+エアースイング	Air Swing	skill	provisional_cp013
+ダイブスイング	Dive Swing	skill	provisional_cp013
+ダブルスイング	Double Swing	skill	provisional_cp013
+ランページ	Rampage	skill	provisional_cp013
+スティンガー	Stinger	skill	provisional_cp013
+ハンマーヘッド	Hammer Head	skill	provisional_cp013
+ワールウィンド	Whirlwind	skill	provisional_cp013
+二連斬り	Twin Slash	skill	provisional_cp013
+飛び込み両手斬り	Leaping Dual Slash	skill	provisional_cp013
+四連斬り	Quad Slash	skill	provisional_cp013
+三連斬り	Triple Slash	skill	provisional_cp013
+竜巻二連斬り	Whirlwind Double Slash	skill	provisional_cp013
+背面刺し	Back Stab	skill	provisional_cp013
+二連疾風斬り	Gale Double Slash	skill	provisional_cp013
+踏み込み両手斬り	Stepping Dual Slash	skill	provisional_cp013
+ハヤブサ走り	Falcon Dash	skill	provisional_cp013
+ダブルストライク	Double Strike	skill	provisional_cp013
+クレセントムーン	Crescent Moon	skill	provisional_cp013
+シールドガード	Shield Guard	skill	provisional_cp013
+シールドバッシュ	Shield Bash	skill	provisional_cp013
+シールドチャージ	Shield Charge	skill	provisional_cp013
+シールドスラム	Shield Slam	skill	provisional_cp013
+シールドラッシュ	Shield Rush	skill	provisional_cp013
+ダブルスラスト	Double Thrust	skill	provisional_cp013
+ヘビースラスト	Heavy Thrust	skill	provisional_cp013
+上段突き	High Thrust	skill	provisional_cp013
+スラストアッパー	Thrust Upper	skill	provisional_cp013
+スキュアー	Skewer	skill	provisional_cp013
+ハイスキュアー	High Skewer	skill	provisional_cp013
+ビースティンガー	Bee Stinger	skill	provisional_cp013
+ダブルループ	Double Loop	skill	provisional_cp013
+なぎ払い	Sweep	skill	provisional_cp013
+バックスラスト	Back Thrust	skill	provisional_cp013
+ダークスラッシュ	Dark Slash	skill	provisional_cp013
+スピンスラッシュ	Spin Slash	skill	provisional_cp013
+エアースラッシュ	Air Slash	skill	provisional_cp013
+リープスラッシュ	Leap Slash	skill	provisional_cp013
+ダブルスラッシュ	Double Slash	skill	provisional_cp013
+デススティンガー	Death Stinger	skill	provisional_cp013
+ウェポンバッシュ	Weapon Bash	skill	provisional_cp013
+ヴェンデッタ	Vendetta	skill	provisional_cp013
+ハンマーシェイク	Hammer Shake	skill	provisional_cp013
+スカルブレイカー	Skull Breaker	skill	provisional_cp013
+ダークスパイク	Dark Spike	skill	provisional_cp013
+ダブルスパイク	Double Spike	skill	provisional_cp013
+トリプルスパイク	Triple Spike	skill	provisional_cp013
+デスクリムゾン	Death Crimson	skill	provisional_cp013
+デススキュアー	Death Skewer	skill	provisional_cp013
+アッパースパイク	Upper Spike	skill	provisional_cp013
+バードスパイク	Bird Spike	skill	provisional_cp013
+デモンスキュアー	Demon Skewer	skill	provisional_cp013
+イーグルダイブ	Eagle Dive	skill	provisional_cp013
+サイドキャノン	Side Cannon	skill	provisional_cp013
+ファイアアロー	Fire Arrow	skill	provisional_cp013
+アイスアロー	Ice Arrow	skill	provisional_cp013
+ウィンドアロー	Wind Arrow	skill	provisional_cp013
+アースアロー	Earth Arrow	skill	provisional_cp013
+ポイズンアロー	Poison Arrow	skill	provisional_cp013
+二連撃ち	Double Arrow	skill	provisional_cp013
+狙い撃ち	Aimed Shot	skill	provisional_cp013
+バーニングアロー	Burning Arrow	skill	provisional_cp013
+後方ジャンプ撃ち	Back Jump Shot	skill	provisional_cp013
+ホーリーアロー	Holy Arrow	skill	provisional_cp013
+ファイアショット	Fire Shot	skill	provisional_cp013
+ヘビーショット	Heavy Shot	skill	provisional_cp013
+ダブルショット	Double Shot	skill	provisional_cp013
+ストックハンマー	Stock Hammer	skill	provisional_cp013
+レッグスナイプ	Leg Snipe	skill	provisional_cp013
+アームスナイプ	Arm Snipe	skill	provisional_cp013
+ヘッドスナイプ	Head Snipe	skill	provisional_cp013
+グレネード投げ	Grenade Throw	skill	provisional_cp013
+キャノンショット	Cannon Shot	skill	provisional_cp013
+バーストショット	Burst Shot	skill	provisional_cp013
+ローキック	Low Kick	skill	provisional_cp013
+バレットキック	Bullet Kick	skill	provisional_cp013
+ツインナックル	Twin Knuckle	skill	provisional_cp013
+エアファング	Air Fang	skill	provisional_cp013
+ハンマーブロウ	Hammer Blow	skill	provisional_cp013
+タイガーラッシュ	Tiger Rush	skill	provisional_cp013
+ホークアッパー	Hawk Upper	skill	provisional_cp013
+スネークラッシュ	Snake Rush	skill	provisional_cp013
+ドラゴンブロウ	Dragon Blow	skill	provisional_cp013
+シャドウステップ	Shadow Step	skill	provisional_cp013
+ツインエッジ	Twin Edge	skill	provisional_cp013
+アサシネイト	Assassinate	skill	provisional_cp013
+スティング	Sting	skill	provisional_cp013
+ライトスライド	Right Slide	skill	provisional_cp013
+レフトスライド	Left Slide	skill	provisional_cp013
+ヘルゲート	Hell Gate	skill	provisional_cp013
+ブレードダンス	Blade Dance	skill	provisional_cp013
+デスプレッシャー	Death Pressure	skill	provisional_cp013
+キャノンレイド	Cannon Raid	skill	provisional_cp013
+二段打ち	Double Hit	skill	provisional_cp013
+呪い打ち	Curse Strike	skill	provisional_cp013
+振り上げ打ち	Rising Strike	skill	provisional_cp013
+かぶと砕き	Helmet Crusher	skill	provisional_cp013
+二段車輪打ち	Double Wheel Strike	skill	provisional_cp013
+地獄突き	Hell Thrust	skill	provisional_cp013
+くさなぎ	Kusanagi	skill	provisional_cp013
+のぼり竜	Rising Dragon	skill	provisional_cp013
+三連殴打	Triple Bash	skill	provisional_cp013
+ブロッキング	Blocking	skill	provisional_cp013
+ガードスタンス	Guard Stance	skill	provisional_cp013
+フレイムバースト	Flame Burst	skill	provisional_cp013
+ファイアウォール	Fire Wall	skill	provisional_cp013
+マグマクエイク	Magma Quake	skill	provisional_cp013
+メテオレイン	Meteor Rain	skill	provisional_cp013
+ムルキベル	Mulciber	skill	provisional_cp013
+ファイアブレス	Fire Breath	skill	provisional_cp013
+アイスボルト	Ice Bolt	skill	provisional_cp013
+ウォータレーザー	Water Laser	skill	provisional_cp013
+バブルボム	Bubble Bomb	skill	provisional_cp013
+アイスクラッシュ	Ice Crush	skill	provisional_cp013
+フロストノヴァ	Frost Nova	skill	provisional_cp013
+ポセイドン	Poseidon	skill	provisional_cp013
+アイスブレス	Ice Breath	skill	provisional_cp013
+ライトニング	Lightning	skill	provisional_cp013
+トルネード	Tornado	skill	provisional_cp013
+エアロスパイラル	Aero Spiral	skill	provisional_cp013
+サンダーストーム	Thunder Storm	skill	provisional_cp013
+ヴァルキリー	Valkyrie	skill	provisional_cp013
+ウィンドブレス	Wind Breath	skill	provisional_cp013
+バジリスク	Basilisk	skill	provisional_cp013
+エンドオブバベル	End of Babel	skill	provisional_cp013
+アースブレス	Earth Breath	skill	provisional_cp013
+ホーリーレーザー	Holy Laser	skill	provisional_cp013
+ウィルオウィスプ	Will-o'-the-Wisp	skill	provisional_cp013
+ホーリーサークル	Holy Circle	skill	provisional_cp013
+ホーリーブレス	Holy Breath	skill	provisional_cp013
+ラビリントス	Labyrinth	skill	community_guide
+バンダースナッチ	Bandersnatch	skill	community_guide
+ダークブレス	Dark Breath	skill	provisional_cp013
+威嚇	Intimidation	skill	provisional_cp013
+挑発	Provoke	skill	provisional_cp013
+戦士の叫び	Warrior's Cry	skill	provisional_cp013
+レイジ	Rage	skill	provisional_cp013
+ホーリーオーラ	Holy Aura	skill	provisional_cp013
+タウント	Taunt	skill	provisional_cp013
+ホーリーアーマー	Holy Armor	skill	provisional_cp013
+クイック	Quick	skill	provisional_cp013
+ブレスドパワー	Blessed Power	skill	provisional_cp013
+ヒーリング	Healing	skill	provisional_cp013
+メディティション	Meditation	skill	provisional_cp013
+ゴッドブレス	God Bless	skill	provisional_cp013
+デバインマジック	Divine Magic	skill	provisional_cp013
+リザレクション	Resurrection	skill	provisional_cp013
+アクセル	Accel	skill	provisional_cp013
+ブラッドソウル	Blood Soul	skill	community_guide
+偽りの霧	False Fog	skill	community_guide
+死神のささやき	Reaper's Whisper	skill	community_guide
+力の蒸発	Power Evaporation	skill	community_guide
+アイアンメイデン	Iron Maiden	skill	community_guide
+デスチェイン	Death Chain	skill	community_guide
+リダーク	Re-dark	skill	community_guide
+魔人の叫び	Wizard's Scream	skill	community_guide
+魔人の足跡	Wizard's Footprints	skill	community_guide
+フレイムトラップ	Flame Trap	skill	provisional_cp013
+アイストラップ	Ice Trap	skill	provisional_cp013
+シャトルトラップ	Shuttle Trap	skill	provisional_cp013
+アーストラップ	Earth Trap	skill	provisional_cp013
+スタントラップ	Stun Trap	skill	provisional_cp013
+ポイズントラップ	Poison Trap	skill	provisional_cp013
+吸引トラップ	Suction Trap	skill	provisional_cp013
+ヒールトラップ	Heal Trap	skill	provisional_cp013
+パライズウェポン	Paralyze Weapon	skill	provisional_cp013
+スピード	Speed	skill	provisional_cp013
+矢弾連鎖	Chain Shot	skill	provisional_cp013
+引き寄せ	Pull	skill	provisional_cp013
+ハイド	Hide	skill	provisional_cp013
+ヴェノムウェポン	Venom Weapon	skill	provisional_cp013
+ファイアウェポン	Fire Weapon	skill	provisional_cp013
+ウォータヒール	Water Heal	skill	provisional_cp013
+ヒールレイン	Heal Rain	skill	provisional_cp013
+リバイブ	Revive	skill	provisional_cp013
+アースシールド	Earth Shield	skill	provisional_cp013
+片手武器技術	One-Handed Weapon Mastery	skill	provisional_cp013
+両手武器技術	Two-Handed Weapon Mastery	skill	provisional_cp013
+二刀武器技術	Dual Weapon Mastery	skill	provisional_cp013
+カウンターレイジ	Counter Rage	skill	provisional_cp013
+鉄の意志	Iron Will	skill	provisional_cp013
+ブレイクリカバー	Break Recovery	skill	provisional_cp013
+回避アップ	Evasion Up	skill	provisional_cp013
+レジストアップ	Resist Up	skill	provisional_cp013
+逆鱗	Reverse Scale	skill	provisional_cp013
+シールドマスター	Shield Master	skill	provisional_cp013
+全方位反射	Omnidirectional Reflect	skill	provisional_cp013
+ナイトガード	Knight Guard	skill	provisional_cp013
+光魔法技術	Light Magic Mastery	skill	provisional_cp013
+闇魔法技術	Dark Magic Mastery	skill	provisional_cp013
+煮えたぎる血流	Boiling Blood	skill	community_guide
+血の契約	Blood Contract	skill	community_guide
+罠技術	Trap Mastery	skill	provisional_cp013
+起動連鎖	Trigger Chain	skill	provisional_cp013
+貫通	Piercing	skill	provisional_cp013
+弓術	Bow Mastery	skill	provisional_cp013
+銃技術	Gun Mastery	skill	provisional_cp013
+バタフライ	Butterfly	skill	provisional_cp013
+スーパーヴェノム	Super Venom	skill	provisional_cp013
+ガードSPヒール	Guard SP Heal	skill	provisional_cp013
+格闘術	Martial Arts Mastery	skill	provisional_cp013
+二刀術	Dual Wield Mastery	skill	provisional_cp013
+棒術	Staff Mastery	skill	provisional_cp013
+スペルブラスト	Spell Blast	skill	provisional_cp013
+火魔法技術	Fire Magic Mastery	skill	provisional_cp013
+水魔法技術	Water Magic Mastery	skill	provisional_cp013
+チェイン	Chain	skill	provisional_cp013
+風魔法技術	Wind Magic Mastery	skill	provisional_cp013
+ランドフォース	Land Force	skill	provisional_cp013
+土魔法技術	Earth Magic Mastery	skill	provisional_cp013
+ライフボトル	Life Bottle	item	provisional_cp013
+ミドルボトル	Middle Bottle	item	provisional_cp013
+ラージボトル	Large Bottle	item	provisional_cp013
+ハイボトル	High Bottle	item	provisional_cp013
+エクスボトル	Ex Bottle	item	provisional_cp013
+ソーマクリスタ	Soma Crystal	item	provisional_cp013
+ミドルクリスタ	Middle Crystal	item	provisional_cp013
+ラージクリスタ	Large Crystal	item	provisional_cp013
+ハイクリスタ	High Crystal	item	provisional_cp013
+エクスクリスタ	Ex Crystal	item	provisional_cp013
+魔法石	Magic Stone	item	provisional_cp013
+聖石	Holy Stone	item	provisional_cp013
+賢者の石	Philosopher's Stone	item	provisional_cp013
+ソーマゲート	Soma Gate	item	provisional_cp013
+生命のしずく	Life Drop	item	provisional_cp013
+ソーマのしずく	Soma Drop	item	provisional_cp013
+いやしのベル	Healing Bell	item	provisional_cp013
+よろこびのベル	Joy Bell	item	provisional_cp013
+しあわせのベル	Happiness Bell	item	provisional_cp013
+時の砂	Sands of Time	item	provisional_cp013
+攻撃速度のつぼ	Attack Speed Pot	item	provisional_cp013
+移動速度のつぼ	Movement Speed Pot	item	provisional_cp013
+耐性のつぼ	Resistance Pot	item	provisional_cp013
+攻撃オーブ	Attack Orb	orb	provisional_cp013
+火オーブ	Fire Orb	orb	provisional_cp013
+水オーブ	Water Orb	orb	provisional_cp013
+風オーブ	Wind Orb	orb	provisional_cp013
+大地オーブ	Earth Orb	orb	provisional_cp013
+神聖オーブ	Holy Orb	orb	provisional_cp013
+闇オーブ	Dark Orb	orb	provisional_cp013
+防御オーブ	Defense Orb	orb	provisional_cp013
+赤オーブ	Red Orb	orb	provisional_cp013
+青オーブ	Blue Orb	orb	provisional_cp013
+緑オーブ	Green Orb	orb	provisional_cp013
+茶オーブ	Brown Orb	orb	provisional_cp013
+白オーブ	White Orb	orb	provisional_cp013
+黒オーブ	Black Orb	orb	provisional_cp013
+虹オーブ	Rainbow Orb	orb	provisional_cp013
+腕力オーブ	Strength Orb	orb	provisional_cp013
+魔力オーブ	Magic Orb	orb	provisional_cp013
+体力オーブ	Vitality Orb	orb	provisional_cp013
+器用オーブ	Dexterity Orb	orb	provisional_cp013
+生命オーブ	Life Orb	orb	provisional_cp013
+活力オーブ	Energy Orb	orb	provisional_cp013
+吸血オーブ	Vampire Orb	orb	provisional_cp013
+夢喰オーブ	Dream Eater Orb	orb	provisional_cp013
+獅子オーブ	Lion Orb	orb	provisional_cp013
+俊敏オーブ	Agility Orb	orb	provisional_cp013
+金オーブ	Gold Orb	orb	provisional_cp013
+経験オーブ	EXP Orb	orb	provisional_cp013
+宝オーブ	Treasure Orb	orb	provisional_cp013
+神霊オーブ	Divine Spirit Orb	orb	provisional_cp013
+分離オーブ	Separation Orb	orb	provisional_cp013
+闘志	Fighting Spirit	skill_branch	project_cp001
+サバイバル	Survival	skill_branch	project_cp001
+暗殺	Assassination	skill_branch	project_cp001
+二刀武器	Song vũ khí	weapon_category	editorial_cp013
+両手棍棒	Gậy hai tay	weapon_category	editorial_cp013
+槍	Giáo	weapon_category	editorial_cp001
+エレメントコンボ	Element Combo	mechanic	provisional_cp013
+ストライクコンボ	Strike Combo	mechanic	provisional_cp013
+デッドリーコンボ	Deadly Combo	mechanic	provisional_cp013
+デビルコンボ	Devil Combo	mechanic	provisional_cp013
+チャージ	Charge	mechanic	editorial_cp013
+磁石効果	hiệu ứng từ hóa	effect	editorial_cp013
+吹き飛ばし	hất văng	effect	editorial_cp013
+激痛効果	hiệu ứng đau đớn	effect	editorial_cp013
+盲目	mù	effect	editorial_cp013
+最大ストック数	Số lượng tối đa	ui	editorial_cp013
+再使用	Hồi chiêu	ui	editorial_cp013
+効果時間	Hiệu lực	ui	editorial_cp013
+古代魔法	phép cổ đại	mechanic	editorial_cp013
+月影	Moonlight	equipment	community_guide
+スネークバイト	Snake Bite	equipment	community_guide
+レイジングロッド	Raging Rod	equipment	community_guide
+ウロボロスガード	Ouroboros Guard	equipment	provisional_cp013

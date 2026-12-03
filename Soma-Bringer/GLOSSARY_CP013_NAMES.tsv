@@ -1,0 +1,291 @@
+pack	offset	source_ja	preferred	category	status
+2	6720	基本攻撃	Basic Attack	skill	provisional_cp013
+2	6730	シールドアタック	Shield Attack	skill	provisional_cp013
+2	6806	ジャンプアタック	Jump Attack	skill	provisional_cp013
+2	6880	ダブルアタック	Double Attack	skill	provisional_cp013
+2	6927	ヘビーアタック	Heavy Attack	skill	provisional_cp013
+2	6999	バレットダイブ	Bullet Dive	skill	provisional_cp013
+2	7089	スピンスライド	Spin Slide	skill	provisional_cp013
+2	7175	リフトアタック	Lift Attack	skill	provisional_cp013
+2	7253	トリプルアタック	Triple Attack	skill	provisional_cp013
+2	7312	緊急回避	Emergency Dodge	skill	provisional_cp013
+2	7383	ヘビースイング	Heavy Swing	skill	provisional_cp013
+2	7455	スピンスイング	Spin Swing	skill	provisional_cp013
+2	7551	エアースイング	Air Swing	skill	provisional_cp013
+2	7621	ダイブスイング	Dive Swing	skill	provisional_cp013
+2	7707	ダブルスイング	Double Swing	skill	provisional_cp013
+2	7760	ランページ	Rampage	skill	provisional_cp013
+2	7817	スティンガー	Stinger	skill	provisional_cp013
+2	7923	ハンマーヘッド	Hammer Head	skill	provisional_cp013
+2	8003	ワールウィンド	Whirlwind	skill	provisional_cp013
+2	8086	二連斬り	Twin Slash	skill	provisional_cp013
+2	8135	飛び込み両手斬り	Leaping Dual Slash	skill	provisional_cp013
+2	8211	四連斬り	Quad Slash	skill	provisional_cp013
+2	8260	三連斬り	Triple Slash	skill	provisional_cp013
+2	8317	竜巻二連斬り	Whirlwind Double Slash	skill	provisional_cp013
+2	8404	背面刺し	Back Stab	skill	provisional_cp013
+2	8501	二連疾風斬り	Gale Double Slash	skill	provisional_cp013
+2	8554	踏み込み両手斬り	Stepping Dual Slash	skill	provisional_cp013
+2	8636	ハヤブサ走り	Falcon Dash	skill	provisional_cp013
+2	8717	ダブルストライク	Double Strike	skill	provisional_cp013
+2	8734	クレセントムーン	Crescent Moon	skill	provisional_cp013
+2	8751	シールドガード	Shield Guard	skill	provisional_cp013
+2	8813	シールドバッシュ	Shield Bash	skill	provisional_cp013
+2	8830	シールドチャージ	Shield Charge	skill	provisional_cp013
+2	8918	シールドスラム	Shield Slam	skill	provisional_cp013
+2	8986	シールドラッシュ	Shield Rush	skill	provisional_cp013
+2	9031	ダブルスラスト	Double Thrust	skill	provisional_cp013
+2	9072	ヘビースラスト	Heavy Thrust	skill	provisional_cp013
+2	9142	上段突き	High Thrust	skill	provisional_cp013
+2	9202	スラストアッパー	Thrust Upper	skill	provisional_cp013
+2	9268	スキュアー	Skewer	skill	provisional_cp013
+2	9319	ハイスキュアー	High Skewer	skill	provisional_cp013
+2	9395	ビースティンガー	Bee Stinger	skill	provisional_cp013
+2	9475	ダブルループ	Double Loop	skill	provisional_cp013
+2	9550	なぎ払い	Sweep	skill	provisional_cp013
+2	9622	バックスラスト	Back Thrust	skill	provisional_cp013
+2	9676	ダークスラッシュ	Dark Slash	skill	provisional_cp013
+2	9809	スピンスラッシュ	Spin Slash	skill	provisional_cp013
+2	9826	エアースラッシュ	Air Slash	skill	provisional_cp013
+2	9843	リープスラッシュ	Leap Slash	skill	provisional_cp013
+2	9860	ダブルスラッシュ	Double Slash	skill	provisional_cp013
+2	9877	デススティンガー	Death Stinger	skill	provisional_cp013
+2	9894	ウェポンバッシュ	Weapon Bash	skill	provisional_cp013
+2	9994	ヴェンデッタ	Vendetta	skill	provisional_cp013
+2	10114	ハンマーシェイク	Hammer Shake	skill	provisional_cp013
+2	10131	スカルブレイカー	Skull Breaker	skill	provisional_cp013
+2	10148	ダークスパイク	Dark Spike	skill	provisional_cp013
+2	10277	ダブルスパイク	Double Spike	skill	provisional_cp013
+2	10292	トリプルスパイク	Triple Spike	skill	provisional_cp013
+2	10335	デスクリムゾン	Death Crimson	skill	provisional_cp013
+2	10350	デススキュアー	Death Skewer	skill	provisional_cp013
+2	10365	アッパースパイク	Upper Spike	skill	provisional_cp013
+2	10382	バードスパイク	Bird Spike	skill	provisional_cp013
+2	10397	デモンスキュアー	Demon Skewer	skill	provisional_cp013
+2	10414	イーグルダイブ	Eagle Dive	skill	provisional_cp013
+2	10429	サイドキャノン	Side Cannon	skill	provisional_cp013
+2	10444	ファイアアロー	Fire Arrow	skill	provisional_cp013
+2	10488	アイスアロー	Ice Arrow	skill	provisional_cp013
+2	10574	ウィンドアロー	Wind Arrow	skill	provisional_cp013
+2	10640	アースアロー	Earth Arrow	skill	provisional_cp013
+2	10708	ポイズンアロー	Poison Arrow	skill	provisional_cp013
+2	10776	二連撃ち	Double Arrow	skill	provisional_cp013
+2	10815	狙い撃ち	Aimed Shot	skill	provisional_cp013
+2	10857	バーニングアロー	Burning Arrow	skill	provisional_cp013
+2	10963	後方ジャンプ撃ち	Back Jump Shot	skill	provisional_cp013
+2	11017	ホーリーアロー	Holy Arrow	skill	provisional_cp013
+2	11101	ファイアショット	Fire Shot	skill	provisional_cp013
+2	11143	ヘビーショット	Heavy Shot	skill	provisional_cp013
+2	11215	ダブルショット	Double Shot	skill	provisional_cp013
+2	11260	ストックハンマー	Stock Hammer	skill	provisional_cp013
+2	11350	レッグスナイプ	Leg Snipe	skill	provisional_cp013
+2	11418	アームスナイプ	Arm Snipe	skill	provisional_cp013
+2	11486	ヘッドスナイプ	Head Snipe	skill	provisional_cp013
+2	11536	グレネード投げ	Grenade Throw	skill	provisional_cp013
+2	11652	キャノンショット	Cannon Shot	skill	provisional_cp013
+2	11706	バーストショット	Burst Shot	skill	provisional_cp013
+2	11902	ローキック	Low Kick	skill	provisional_cp013
+2	12022	バレットキック	Bullet Kick	skill	provisional_cp013
+2	12158	ツインナックル	Twin Knuckle	skill	provisional_cp013
+2	12222	エアファング	Air Fang	skill	provisional_cp013
+2	12303	ハンマーブロウ	Hammer Blow	skill	provisional_cp013
+2	12380	タイガーラッシュ	Tiger Rush	skill	provisional_cp013
+2	12475	ホークアッパー	Hawk Upper	skill	provisional_cp013
+2	12570	スネークラッシュ	Snake Rush	skill	provisional_cp013
+2	12669	ドラゴンブロウ	Dragon Blow	skill	provisional_cp013
+2	12768	シャドウステップ	Shadow Step	skill	provisional_cp013
+2	12849	ツインエッジ	Twin Edge	skill	provisional_cp013
+2	12980	アサシネイト	Assassinate	skill	provisional_cp013
+2	13110	スティング	Sting	skill	provisional_cp013
+2	13193	ライトスライド	Right Slide	skill	provisional_cp013
+2	13272	レフトスライド	Left Slide	skill	provisional_cp013
+2	13367	ヘルゲート	Hell Gate	skill	provisional_cp013
+2	13459	ブレードダンス	Blade Dance	skill	provisional_cp013
+2	13555	デスプレッシャー	Death Pressure	skill	provisional_cp013
+2	13658	キャノンレイド	Cannon Raid	skill	provisional_cp013
+2	13728	二段打ち	Double Hit	skill	provisional_cp013
+2	13855	呪い打ち	Curse Strike	skill	provisional_cp013
+2	13973	振り上げ打ち	Rising Strike	skill	provisional_cp013
+2	14054	かぶと砕き	Helmet Crusher	skill	provisional_cp013
+2	14141	二段車輪打ち	Double Wheel Strike	skill	provisional_cp013
+2	14199	地獄突き	Hell Thrust	skill	provisional_cp013
+2	14310	くさなぎ	Kusanagi	skill	provisional_cp013
+2	14398	のぼり竜	Rising Dragon	skill	provisional_cp013
+2	14513	三連殴打	Triple Bash	skill	provisional_cp013
+2	14694	ブロッキング	Blocking	skill	provisional_cp013
+2	14827	ガードスタンス	Guard Stance	skill	provisional_cp013
+3	5104	ファイアボルト	Fire Bolt	skill	provisional_cp013
+3	5136	フレイムバースト	Flame Burst	skill	provisional_cp013
+3	5214	ファイアウォール	Fire Wall	skill	provisional_cp013
+3	5302	マグマクエイク	Magma Quake	skill	provisional_cp013
+3	5376	メテオレイン	Meteor Rain	skill	provisional_cp013
+3	5434	ムルキベル	Mulciber	skill	provisional_cp013
+3	5541	ファイアブレス	Fire Breath	skill	provisional_cp013
+3	5577	アイスボルト	Ice Bolt	skill	provisional_cp013
+3	5655	ウォータレーザー	Water Laser	skill	provisional_cp013
+3	5711	バブルボム	Bubble Bomb	skill	provisional_cp013
+3	5811	アイスクラッシュ	Ice Crush	skill	provisional_cp013
+3	5887	フロストノヴァ	Frost Nova	skill	provisional_cp013
+3	5991	ポセイドン	Poseidon	skill	provisional_cp013
+3	6114	アイスブレス	Ice Breath	skill	provisional_cp013
+3	6198	ウィンドボルト	Wind Bolt	skill	provisional_cp013
+3	6258	ライトニング	Lightning	skill	provisional_cp013
+3	6318	トルネード	Tornado	skill	provisional_cp013
+3	6368	エアロスパイラル	Aero Spiral	skill	provisional_cp013
+3	6456	サンダーストーム	Thunder Storm	skill	provisional_cp013
+3	6544	ヴァルキリー	Valkyrie	skill	provisional_cp013
+3	6659	ウィンドブレス	Wind Breath	skill	provisional_cp013
+3	6693	ロックボルト	Rock Bolt	skill	provisional_cp013
+3	6771	アースクエイク	Earthquake	skill	provisional_cp013
+3	6847	サンドマグネット	Sand Magnet	skill	provisional_cp013
+3	6973	アイアンロック	Iron Rock	skill	provisional_cp013
+3	7093	バジリスク	Basilisk	skill	provisional_cp013
+3	7183	エンドオブバベル	End of Babel	skill	provisional_cp013
+3	7300	アースブレス	Earth Breath	skill	provisional_cp013
+3	7334	ホーリーボルト	Holy Bolt	skill	provisional_cp013
+3	7442	ホーリーレーザー	Holy Laser	skill	provisional_cp013
+3	7526	ウィルオウィスプ	Will-o'-the-Wisp	skill	provisional_cp013
+3	7608	ホーリーサークル	Holy Circle	skill	provisional_cp013
+3	7706	サンクチュアリ	Sanctuary	skill	provisional_cp013
+3	7828	アポカリプス	Apocalypse	skill	provisional_cp013
+3	7959	ホーリーブレス	Holy Breath	skill	provisional_cp013
+3	8035	ダークボルト	Dark Bolt	skill	provisional_cp013
+3	8065	ポイズンガス	Poison Gas	skill	provisional_cp013
+3	8161	ブラックホール	Black Hole	skill	provisional_cp013
+3	8253	ナイトメア	Nightmare	skill	provisional_cp013
+3	8377	ラビリントス	Labyrinth	skill	community_guide
+3	8508	バンダースナッチ	Bandersnatch	skill	community_guide
+3	8641	ダークブレス	Dark Breath	skill	provisional_cp013
+3	8679	威嚇	Intimidation	skill	provisional_cp013
+3	8737	挑発	Provoke	skill	provisional_cp013
+3	8790	戦士の叫び	Warrior's Cry	skill	provisional_cp013
+3	8884	レイジ	Rage	skill	provisional_cp013
+3	9000	ホーリーオーラ	Holy Aura	skill	provisional_cp013
+3	9139	タウント	Taunt	skill	provisional_cp013
+3	9204	ヒール	Heal	skill	provisional_cp013
+3	9252	ホーリーアーマー	Holy Armor	skill	provisional_cp013
+3	9332	クイック	Quick	skill	provisional_cp013
+3	9400	ブレスドパワー	Blessed Power	skill	provisional_cp013
+3	9488	ヒーリング	Healing	skill	provisional_cp013
+3	9560	メディティション	Meditation	skill	provisional_cp013
+3	9640	ゴッドブレス	God Bless	skill	provisional_cp013
+3	9720	デバインマジック	Divine Magic	skill	provisional_cp013
+3	9820	リザレクション	Resurrection	skill	provisional_cp013
+3	9940	アクセル	Accel	skill	provisional_cp013
+3	10018	ダークヒール	Dark Heal	skill	provisional_cp013
+3	10062	ブラッドソウル	Blood Soul	skill	community_guide
+3	10150	偽りの霧	False Fog	skill	community_guide
+3	10216	死神のささやき	Reaper's Whisper	skill	community_guide
+3	10282	力の蒸発	Power Evaporation	skill	community_guide
+3	10356	アイアンメイデン	Iron Maiden	skill	community_guide
+3	10435	デスチェイン	Death Chain	skill	community_guide
+3	10538	リダーク	Re-dark	skill	community_guide
+3	10664	魔人の叫び	Wizard's Scream	skill	community_guide
+3	10740	魔人の足跡	Wizard's Footprints	skill	community_guide
+3	10798	フレイムトラップ	Flame Trap	skill	provisional_cp013
+3	10901	アイストラップ	Ice Trap	skill	provisional_cp013
+3	11028	シャトルトラップ	Shuttle Trap	skill	provisional_cp013
+3	11153	アーストラップ	Earth Trap	skill	provisional_cp013
+3	11282	スタントラップ	Stun Trap	skill	provisional_cp013
+3	11393	ポイズントラップ	Poison Trap	skill	provisional_cp013
+3	11502	吸引トラップ	Suction Trap	skill	provisional_cp013
+3	11582	ヒールトラップ	Heal Trap	skill	provisional_cp013
+3	11680	パライズウェポン	Paralyze Weapon	skill	provisional_cp013
+3	11742	スピード	Speed	skill	provisional_cp013
+3	11831	矢弾連鎖	Chain Shot	skill	provisional_cp013
+3	11916	引き寄せ	Pull	skill	provisional_cp013
+3	11957	ハイド	Hide	skill	provisional_cp013
+3	12082	ヴェノムウェポン	Venom Weapon	skill	provisional_cp013
+3	12128	ファイアウェポン	Fire Weapon	skill	provisional_cp013
+3	12229	ウォータヒール	Water Heal	skill	provisional_cp013
+3	12285	ヒールレイン	Heal Rain	skill	provisional_cp013
+3	12357	リバイブ	Revive	skill	provisional_cp013
+3	12366	アースシールド	Earth Shield	skill	provisional_cp013
+5	1044	片手武器技術	One-Handed Weapon Mastery	skill	provisional_cp013
+5	1132	両手武器技術	Two-Handed Weapon Mastery	skill	provisional_cp013
+5	1218	二刀武器技術	Dual Weapon Mastery	skill	provisional_cp013
+5	1296	カウンターレイジ	Counter Rage	skill	provisional_cp013
+5	1409	鉄の意志	Iron Will	skill	provisional_cp013
+5	1531	ブレイクリカバー	Break Recovery	skill	provisional_cp013
+5	1635	回避アップ	Evasion Up	skill	provisional_cp013
+5	1697	レジストアップ	Resist Up	skill	provisional_cp013
+5	1771	逆鱗	Reverse Scale	skill	provisional_cp013
+5	1897	シールドマスター	Shield Master	skill	provisional_cp013
+5	1975	全方位反射	Omnidirectional Reflect	skill	provisional_cp013
+5	2081	ナイトガード	Knight Guard	skill	provisional_cp013
+5	2206	光魔法技術	Light Magic Mastery	skill	provisional_cp013
+5	2268	闇魔法技術	Dark Magic Mastery	skill	provisional_cp013
+5	2326	煮えたぎる血流	Boiling Blood	skill	community_guide
+5	2460	血の契約	Blood Contract	skill	community_guide
+5	2584	罠技術	Trap Mastery	skill	provisional_cp013
+5	2644	起動連鎖	Trigger Chain	skill	provisional_cp013
+5	2730	貫通	Piercing	skill	provisional_cp013
+5	2790	弓術	Bow Mastery	skill	provisional_cp013
+5	2838	銃技術	Gun Mastery	skill	provisional_cp013
+5	2888	バタフライ	Butterfly	skill	provisional_cp013
+5	2899	スーパーヴェノム	Super Venom	skill	provisional_cp013
+5	3013	ガードSPヒール	Guard SP Heal	skill	provisional_cp013
+5	3085	格闘術	Martial Arts Mastery	skill	provisional_cp013
+5	3171	二刀術	Dual Wield Mastery	skill	provisional_cp013
+5	3178	棒術	Staff Mastery	skill	provisional_cp013
+5	3250	スペルブラスト	Spell Blast	skill	provisional_cp013
+5	3320	火魔法技術	Fire Magic Mastery	skill	provisional_cp013
+5	3378	水魔法技術	Water Magic Mastery	skill	provisional_cp013
+5	3436	チェイン	Chain	skill	provisional_cp013
+5	3510	風魔法技術	Wind Magic Mastery	skill	provisional_cp013
+5	3568	ランドフォース	Land Force	skill	provisional_cp013
+5	3632	土魔法技術	Earth Magic Mastery	skill	provisional_cp013
+16	640	ライフボトル	Life Bottle	item	provisional_cp013
+16	705	ミドルボトル	Middle Bottle	item	provisional_cp013
+16	768	ラージボトル	Large Bottle	item	provisional_cp013
+16	833	ハイボトル	High Bottle	item	provisional_cp013
+16	896	エクスボトル	Ex Bottle	item	provisional_cp013
+16	961	ソーマクリスタ	Soma Crystal	item	provisional_cp013
+16	1028	ミドルクリスタ	Middle Crystal	item	provisional_cp013
+16	1093	ラージクリスタ	Large Crystal	item	provisional_cp013
+16	1160	ハイクリスタ	High Crystal	item	provisional_cp013
+16	1225	エクスクリスタ	Ex Crystal	item	provisional_cp013
+16	1292	魔法石	Magic Stone	item	provisional_cp013
+16	1357	聖石	Holy Stone	item	provisional_cp013
+16	1420	賢者の石	Philosopher's Stone	item	provisional_cp013
+16	1487	ソーマゲート	Soma Gate	item	provisional_cp013
+16	1553	生命のしずく	Life Drop	item	provisional_cp013
+16	1603	ソーマのしずく	Soma Drop	item	provisional_cp013
+16	1654	いやしのベル	Healing Bell	item	provisional_cp013
+16	1739	よろこびのベル	Joy Bell	item	provisional_cp013
+16	1826	しあわせのベル	Happiness Bell	item	provisional_cp013
+16	1913	闘魂ドリンク	Fighting Spirit Drink	item	provisional_cp013
+16	1998	時の砂	Sands of Time	item	provisional_cp013
+16	2078	攻撃速度のつぼ	Attack Speed Pot	item	provisional_cp013
+16	2195	移動速度のつぼ	Movement Speed Pot	item	provisional_cp013
+16	2306	耐性のつぼ	Resistance Pot	item	provisional_cp013
+17	864	攻撃オーブ	Attack Orb	orb	provisional_cp013
+17	924	火オーブ	Fire Orb	orb	provisional_cp013
+17	990	水オーブ	Water Orb	orb	provisional_cp013
+17	1085	風オーブ	Wind Orb	orb	provisional_cp013
+17	1151	大地オーブ	Earth Orb	orb	provisional_cp013
+17	1248	神聖オーブ	Holy Orb	orb	provisional_cp013
+17	1345	闇オーブ	Dark Orb	orb	provisional_cp013
+17	1437	防御オーブ	Defense Orb	orb	provisional_cp013
+17	1497	赤オーブ	Red Orb	orb	provisional_cp013
+17	1551	青オーブ	Blue Orb	orb	provisional_cp013
+17	1605	緑オーブ	Green Orb	orb	provisional_cp013
+17	1659	茶オーブ	Brown Orb	orb	provisional_cp013
+17	1713	白オーブ	White Orb	orb	provisional_cp013
+17	1767	黒オーブ	Black Orb	orb	provisional_cp013
+17	1821	虹オーブ	Rainbow Orb	orb	provisional_cp013
+17	1879	腕力オーブ	Strength Orb	orb	provisional_cp013
+17	1925	魔力オーブ	Magic Orb	orb	provisional_cp013
+17	1971	体力オーブ	Vitality Orb	orb	provisional_cp013
+17	2017	器用オーブ	Dexterity Orb	orb	provisional_cp013
+17	2067	生命オーブ	Life Orb	orb	provisional_cp013
+17	2117	活力オーブ	Energy Orb	orb	provisional_cp013
+17	2167	吸血オーブ	Vampire Orb	orb	provisional_cp013
+17	2217	夢喰オーブ	Dream Eater Orb	orb	provisional_cp013
+17	2267	獅子オーブ	Lion Orb	orb	provisional_cp013
+17	2329	俊敏オーブ	Agility Orb	orb	provisional_cp013
+17	2383	金オーブ	Gold Orb	orb	provisional_cp013
+17	2445	経験オーブ	EXP Orb	orb	provisional_cp013
+17	2510	宝オーブ	Treasure Orb	orb	provisional_cp013
+17	2576	神霊オーブ	Divine Spirit Orb	orb	provisional_cp013
+17	2646	分離オーブ	Separation Orb	orb	provisional_cp013
