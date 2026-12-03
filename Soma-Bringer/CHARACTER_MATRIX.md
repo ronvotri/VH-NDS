@@ -1,4 +1,4 @@
-# Soma Bringer — Ma trận nhân vật và ngôi xưng v1.0
+# Soma Bringer — Ma trận nhân vật và ngôi xưng v1.1
 Quy chuẩn biên tập, không phải mapping speaker từ bytecode. 8 tên chính theo Nintendo; cách xưng hô Việt là lựa chọn biên tập, cập nhật theo cảnh. Không suy tuổi hay tình cảm chưa xác nhận.
 
 | JP | EN | Vai trò và giọng | Xưng hô |
@@ -83,7 +83,7 @@ Nếu speaker/listener/nhánh chưa rõ, giữ needs_context, ghi khóa và cả
 - Adonis dùng tôi/cậu với Idea ở đoạn riêng tư thân quen hoặc ta/ngươi khi đối đầu; không biến mọi câu thành lăng mạ. Fedelta dùng tôi/cậu với đồng bọn, ta/ngươi với đối thủ; Goode nói ngắn, đôi lúc kéo âm như trẻ con; Viola giọng trang trọng, giữ ta và lời nói về cân bằng. Raban–Angst: lịch sự lạnh lùng (tôi/ngài) đối lập lời đe dọa của Angst.
 
 ## Điều chỉnh CP008: Zorya / Ring Tower
-- Diana từng là Pharzuph tinh nhuệ, họ thời con gái là Diana Shepherd, giải ngũ ngay trước khi nhậm chức đại đội trưởng; Welt có bố là nhà thám hiểm. Einsatz nhận ra bà từ tranh chân dung (1321428–1322103). Diana–Einsatz lịch sự tôi/anh, tôi/bà; Diana–Welt mẹ/con. Không suy ra cha là nhân vật nào.
+- Diana từng là Pharzuph tinh nhuệ, họ thời con gái là Diana Shepherd, giải ngũ ngay trước khi nhậm chức tiểu đoàn trưởng; Welt có bố là nhà thám hiểm. Einsatz nhận ra bà từ tranh chân dung (1321428–1322103). Diana–Einsatz lịch sự tôi/anh, tôi/bà; Diana–Welt mẹ/con. Không suy ra cha là nhân vật nào.
 - Cảnh riêng Einsatz–Jadis (1412004–1418987) xác nhận nỗi mất mát em gái フェージュ (Feju, tên EN tạm), theo mạch thoại là em của Einsatz. Giữ tôi/anh/cậu và gọi chức vụ khi phù hợp; nỗi day dứt là động lực gia nhập Secundadei, không áp tiếng lóng vào cảnh này. Tuổi 17–18 chỉ là phỏng đoán ngoại hình Idea trong thoại, không ghi thành tuổi chính thức.
 - Eleos sau khi bị Soma nuốt linh hồn trở thành Umbras; lời nói của thực thể trong thân xác Eleos không dùng giọng lịch sự của Eleos trước đây (1313069–1313915, 1407721–1408453). Cadenza gọi Eleos tôi/cậu, giữ cảm xúc mất mát. Không suy diễn rằng Idea đã cố tình điều khiển Welt; đây là lời cáo buộc của Adonis.
 - Idea và Welt thân thiết hơn; ở cảnh riêng xin lỗi, dùng tớ/cậu (1324109–1324396), với đội trưởng vẫn tôi/đội trưởng. Trong lời tuyên bố bảo vệ Idea trước Einsatz, Welt em/đội trưởng (1417534–1418681).
@@ -119,3 +119,6 @@ Nếu speaker/listener/nhánh chưa rõ, giữ needs_context, ghi khóa và cả
 - dic1.dat 14982/15646: Welt Neugier là con đầu lòng của Diana (cựu Pharzuph) và Dario (nhà thám hiểm, quan chức chính phủ Barnea). Tên mới chưa xác minh EN là provisional.
 - Orpheus và Angelus là Anti-Master Cage hoàn chỉnh; giữ cách gọi ở từng mốc tiết lộ. Không suy giới tính từ hình dáng.
 - Master Cage chia thành 7 Apocrypha: 5 phần sức mạnh và 2 phần ý chí. Không đưa thông tin phiên bản cuối vào bài viết mở khóa sớm.
+
+## CP018 — Đối chiếu chức vụ
+- 大隊長 = tiểu đoàn trưởng; 中隊長 = đại đội trưởng. Diana từng được dự kiến nhậm chức tiểu đoàn trưởng (scenario 1321624, dic3.dat 10452); Einsatz chỉ huy Đại đội 7. Không dùng lẫn hai cấp.
