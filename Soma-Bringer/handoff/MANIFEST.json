@@ -1,0 +1,129 @@
+{
+  "checkpoint": "CP018-FINAL-POLISH",
+  "repository": "ronvotri/VH-NDS",
+  "branch": "soma-bringer",
+  "verified_data_commit": "d6d0389430ccdd30e13724014afa17982d0bee92",
+  "full_readback_commit": "70f49117ebd14585f63cff15e75f05c90bb4ee77",
+  "language_status": "draft_needs_context_and_runtime_QA",
+  "source": {
+    "archive": "Soma_Bringer_Japan_Ban_Giao_Viet_Hoa.zip",
+    "archive_sha256": "f68bb7fb5e16993534c1d7a45e63be43ecbd1ddabccd2c0665f1e86c2e8d7d5c",
+    "candidate_jsonl_sha256": "001d83fe2f465bf5f9e128737c8c09827db84ad2edceaf11e20a5f97b2b96f94",
+    "structured_menu_jsonl_sha256": "707641d00371c94f09329d2de825efb447860b2421d10b70010de89d0970137c",
+    "rom_code": "YBSJ",
+    "rom_revision": 0,
+    "rom_size": 134217728,
+    "rom_sha256": "db97954685e09b3814a5d048c4460779ecfee58a0389e62f59abc22f55cd171f",
+    "inner_srl_sha256": "98f20dc621b24e2eb819ee46d82666d8c89b16f1690f78b1e5fe697f6472f32c",
+    "archive_in_repo": false
+  },
+  "counts": {
+    "tracked": 13877,
+    "source_total_including_credits": 14715,
+    "canonical": 13523,
+    "translation_drafts": 13342,
+    "keep_original": 181,
+    "review": 354,
+    "conditional_overlap": 100,
+    "credits_excluded": 838,
+    "nonroundtrip_in_review": 24,
+    "japanese_bracket_annotation_candidates": 89,
+    "resources_verified": 55,
+    "editorial_revisions": 4
+  },
+  "canonical": [
+    {
+      "path": "handoff/canonical/structured-menu.jsonl",
+      "count": 521,
+      "git_blob_sha": "91a350505abfae1604ac4fb4d034e98bda842b16"
+    },
+    {
+      "path": "handoff/canonical/layout.jsonl",
+      "count": 568,
+      "git_blob_sha": "0ed8f06bdec5c3a20fa629191cdfdc674b6371c9"
+    },
+    {
+      "path": "handoff/canonical/menu-journal.jsonl",
+      "count": 549,
+      "git_blob_sha": "549491748d9e58a34d6c06a693d304403584f375"
+    },
+    {
+      "path": "handoff/canonical/menu-tutorial-dictionary.jsonl",
+      "count": 395,
+      "git_blob_sha": "11cd33ef98a39b80d1fca046b56c706a31203961"
+    },
+    {
+      "path": "handoff/canonical/database-A.jsonl",
+      "count": 986,
+      "git_blob_sha": "b79cc5b4a6aba0c72ec9c80b383ecd14817b6c6a"
+    },
+    {
+      "path": "handoff/canonical/database-B.jsonl",
+      "count": 1135,
+      "git_blob_sha": "09eb255fa4cc078c02e5b0cb1e00995006f1d57b"
+    },
+    {
+      "path": "handoff/canonical/scenario-A.jsonl",
+      "count": 3224,
+      "git_blob_sha": "f1d14f1c9240fa765033ddaf048069a260480c58"
+    },
+    {
+      "path": "handoff/canonical/scenario-B.jsonl",
+      "count": 3004,
+      "git_blob_sha": "a47be23e893b789b15fa1619b49c36db6d678bb0"
+    },
+    {
+      "path": "handoff/canonical/scenario-C.jsonl",
+      "count": 1988,
+      "git_blob_sha": "26b82e2f52d169a13171a9df5ce6454e39614632"
+    },
+    {
+      "path": "handoff/canonical/scenario-D.jsonl",
+      "count": 1153,
+      "git_blob_sha": "5e3963c8bb2c7131812c3433be8cf6dc4653a102"
+    }
+  ],
+  "excluded": [
+    {
+      "path": "handoff/excluded/scenario-review.jsonl",
+      "count": 272,
+      "git_blob_sha": "c65a61d62e4b1b16f0992aa943ccac5a24e9ce2d"
+    },
+    {
+      "path": "handoff/excluded/database-menu-review.jsonl",
+      "count": 82,
+      "git_blob_sha": "78f77ea508f0c3127593be8151d65ae0de7cd346"
+    }
+  ],
+  "conditional": {
+    "path": "review_notes/CP017-CONDITIONAL-DRAFTS.jsonl",
+    "count": 100,
+    "git_blob_sha": "f3db6f5413d23e0d07863a4ef66b5240ce97347c",
+    "import": false,
+    "subset_of_review": true
+  },
+  "policy": {
+    "canonical_only": true,
+    "ignore_historical_batches": true,
+    "exclude_sample_CP000": true,
+    "keep_original": "copy raw_hex/padding_hex from exact source, not re-encode translation_vi",
+    "draft": "join source metadata; import only after parser/reference and encoding validation",
+    "review": "do not import",
+    "credits": "preserve original",
+    "ruby": "preserve until renderer semantics confirmed"
+  },
+  "qa": {
+    "source_archive_checksum": "18/18",
+    "source_coverage": "ordered source key and control-token FNV-1a signatures checked for all 55 resources; full canonical readback; no duplicate keys",
+    "scenario": "42 batches match exact-source key and control signatures; 12 superseded sample offsets covered",
+    "text": "NFC, nonempty drafts, no Japanese script outside tags/brackets among drafts (punctuation excluded)",
+    "keep_original": "181 text signatures match source",
+    "literal_percent_exceptions": [
+      "tuto3.dat:10386",
+      "PACK[3]:9835",
+      "PACK[16]:1299,1362,1667,1754,1841"
+    ],
+    "editorial": "4 changed records rechecked; unchanged blob IDs verified",
+    "limitations": "Signatures and static review are not proof of engine structure, all semantic accuracy, numeric equivalence everywhere, tag rendering, or ROM coverage. 89 bracket annotation rows and provisional English names need contextual/runtime checks. No ROM build, font, parser/importer or emulator test performed."
+  }
+}
