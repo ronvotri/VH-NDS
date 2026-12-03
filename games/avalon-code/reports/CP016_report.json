@@ -1,0 +1,456 @@
+{
+  "source_sha256": "7921aec2a8c4b2851a81ce1defb0826c4870cd181441550c0f38621392b5826b",
+  "prior_overlay_sha256": "310e3114e269e84f8fde4493dba1ea26f0c573071bff8e8856ad54706ea8e43c",
+  "new": 520,
+  "distinct_new_source": 451,
+  "source_segments_examined": 769,
+  "retained_not_translated": 248,
+  "retained_by_reason": {
+    "speaker_label": 204,
+    "punctuation": 8,
+    "proper_name_and_punctuation": 1,
+    "vocalization": 2,
+    "blank": 28,
+    "official_mechanic": 4,
+    "player_placeholder_only": 1
+  },
+  "deferred": 1,
+  "japanese_translated": 0,
+  "same_id_source_translation_in_prior": 72,
+  "explicit_reviewed_pairs": 22,
+  "old_revised": 0,
+  "total_draft_translated": 12244,
+  "total_segments": 31208,
+  "by_resource": {
+    "fm07_00_00.msd": {
+      "source_segments": 8,
+      "new": 4,
+      "retained": 4,
+      "deferred": 0
+    },
+    "fm07_02_00.msd": {
+      "source_segments": 2,
+      "new": 1,
+      "retained": 1,
+      "deferred": 0
+    },
+    "fm07_06_00.msd": {
+      "source_segments": 101,
+      "new": 54,
+      "retained": 47,
+      "deferred": 0
+    },
+    "fm07_07_00.msd": {
+      "source_segments": 2,
+      "new": 1,
+      "retained": 1,
+      "deferred": 0
+    },
+    "fm07_16_00.msd": {
+      "source_segments": 13,
+      "new": 12,
+      "retained": 1,
+      "deferred": 0
+    },
+    "fm07_19_00.msd": {
+      "source_segments": 4,
+      "new": 3,
+      "retained": 1,
+      "deferred": 0
+    },
+    "fm08_08_00.msd": {
+      "source_segments": 2,
+      "new": 2,
+      "retained": 0,
+      "deferred": 0
+    },
+    "fm08_09_00.msd": {
+      "source_segments": 13,
+      "new": 8,
+      "retained": 5,
+      "deferred": 0
+    },
+    "fm08_10_00.msd": {
+      "source_segments": 1,
+      "new": 1,
+      "retained": 0,
+      "deferred": 0
+    },
+    "fm08_12_00.msd": {
+      "source_segments": 1,
+      "new": 1,
+      "retained": 0,
+      "deferred": 0
+    },
+    "fm08_15_00.msd": {
+      "source_segments": 1,
+      "new": 1,
+      "retained": 0,
+      "deferred": 0
+    },
+    "fm08_18_00.msd": {
+      "source_segments": 1,
+      "new": 1,
+      "retained": 0,
+      "deferred": 0
+    },
+    "fm08_19_00.msd": {
+      "source_segments": 1,
+      "new": 1,
+      "retained": 0,
+      "deferred": 0
+    },
+    "fm09_00_00.msd": {
+      "source_segments": 22,
+      "new": 14,
+      "retained": 8,
+      "deferred": 0
+    },
+    "fm09_09_00.msd": {
+      "source_segments": 14,
+      "new": 8,
+      "retained": 6,
+      "deferred": 0
+    },
+    "fm10_00_00.msd": {
+      "source_segments": 16,
+      "new": 11,
+      "retained": 4,
+      "deferred": 1
+    },
+    "fm10_01_00.msd": {
+      "source_segments": 4,
+      "new": 4,
+      "retained": 0,
+      "deferred": 0
+    },
+    "fm10_02_00.msd": {
+      "source_segments": 3,
+      "new": 3,
+      "retained": 0,
+      "deferred": 0
+    },
+    "fm10_03_00.msd": {
+      "source_segments": 12,
+      "new": 11,
+      "retained": 1,
+      "deferred": 0
+    },
+    "fm10_04_00.msd": {
+      "source_segments": 5,
+      "new": 5,
+      "retained": 0,
+      "deferred": 0
+    },
+    "fm10_05_00.msd": {
+      "source_segments": 3,
+      "new": 3,
+      "retained": 0,
+      "deferred": 0
+    },
+    "fm10_06_00.msd": {
+      "source_segments": 4,
+      "new": 4,
+      "retained": 0,
+      "deferred": 0
+    },
+    "fm10_07_00.msd": {
+      "source_segments": 28,
+      "new": 17,
+      "retained": 11,
+      "deferred": 0
+    },
+    "fm10_08_00.msd": {
+      "source_segments": 4,
+      "new": 4,
+      "retained": 0,
+      "deferred": 0
+    },
+    "fm10_09_00.msd": {
+      "source_segments": 4,
+      "new": 4,
+      "retained": 0,
+      "deferred": 0
+    },
+    "fm10_10_00.msd": {
+      "source_segments": 3,
+      "new": 3,
+      "retained": 0,
+      "deferred": 0
+    },
+    "fm10_11_00.msd": {
+      "source_segments": 19,
+      "new": 14,
+      "retained": 5,
+      "deferred": 0
+    },
+    "fm10_12_00.msd": {
+      "source_segments": 4,
+      "new": 4,
+      "retained": 0,
+      "deferred": 0
+    },
+    "fm10_13_00.msd": {
+      "source_segments": 3,
+      "new": 3,
+      "retained": 0,
+      "deferred": 0
+    },
+    "fm11_06_00.msd": {
+      "source_segments": 331,
+      "new": 221,
+      "retained": 110,
+      "deferred": 0
+    },
+    "fm11_07_00.msd": {
+      "source_segments": 15,
+      "new": 14,
+      "retained": 1,
+      "deferred": 0
+    },
+    "fm11_08_00.msd": {
+      "source_segments": 121,
+      "new": 79,
+      "retained": 42,
+      "deferred": 0
+    },
+    "fm11_13_00.msd": {
+      "source_segments": 4,
+      "new": 4,
+      "retained": 0,
+      "deferred": 0
+    }
+  },
+  "checks": [
+    "source/prior SHA-256",
+    "compound key uniqueness",
+    "no overlap with CP001-015",
+    "metadata and source unchanged",
+    "NFC",
+    "known tokens, numbers, LF/CR, parentheses, per-line trailing spaces, Japanese punctuation",
+    "explicit reviewed pair identity and translation",
+    "prior entries unchanged"
+  ],
+  "runtime_tested": false,
+  "context_limits": [
+    "Read all 33 nonempty fm07–fm11 resources. Explicit per-ordinal translations; no automatic source-string expansion.",
+    "Runtime speaker assignment, quest mechanics, branch usage and font not verified.",
+    "One Japanese developer-style spawning note deferred; 32 prior Japanese deferred rows unchanged. CP002 map/gimmick (1922) and CP003 hints (15) remain awaiting mechanic/context review."
+  ],
+  "needs_runtime": [
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm07_06_00.msd",
+      "ordinal": 15,
+      "note": "Verify ice-seal state after releasing Neaki."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm07_06_00.msd",
+      "ordinal": 20,
+      "note": "Preserve source distinction: Amorphes refers to Kullervo as messiah."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm07_06_00.msd",
+      "ordinal": 37,
+      "note": "Female pronoun explicitly refers to Neaki."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm07_06_00.msd",
+      "ordinal": 52,
+      "note": "Keep original newline and leading space inside thought."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm07_06_00.msd",
+      "ordinal": 62,
+      "note": "Verify Dainslef Metalize reward."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm07_06_00.msd",
+      "ordinal": 66,
+      "note": "Sword monster refers to the encountered creature; no unverified monster name inserted."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm07_16_00.msd",
+      "ordinal": 0,
+      "note": "Verify ten-statue door condition in game."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm07_16_00.msd",
+      "ordinal": 7,
+      "note": "Keep five-statue halfway notification."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm07_16_00.msd",
+      "ordinal": 12,
+      "note": "Keep ten-statue completion notification."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm08_08_00.msd",
+      "ordinal": 1,
+      "note": "Verify direction south and true-statue mechanic."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm08_09_00.msd",
+      "ordinal": 4,
+      "note": "Preserve protagonist marker before newline; verify displayed text."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm08_09_00.msd",
+      "ordinal": 12,
+      "note": "Preserve Southwest and Eastern Big Tree name across newline."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm08_10_00.msd",
+      "ordinal": 0,
+      "note": "Verify four-fragment door mechanic."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm09_09_00.msd",
+      "ordinal": 3,
+      "note": "Keep official name Fire Dragon Untamo."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm10_00_00.msd",
+      "ordinal": 12,
+      "note": "Verify Southwest route to marshes."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm10_03_00.msd",
+      "ordinal": 5,
+      "note": "Verify same Code in key mechanic."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm10_03_00.msd",
+      "ordinal": 7,
+      "note": "Keep exact required Code count instruction."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm10_05_00.msd",
+      "ordinal": 0,
+      "note": "Let go of it slowly may be a specific interaction; verify in game."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm10_07_00.msd",
+      "ordinal": 6,
+      "note": "Source trails off without naming the person; preserve unfinished sentence."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm10_07_00.msd",
+      "ordinal": 24,
+      "note": "Verify Black Saber Metalize reward."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm11_06_00.msd",
+      "ordinal": 25,
+      "note": "Flesh rendered as co bap in context of Rudrud speaking through combat; verify character gesture."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm11_06_00.msd",
+      "ordinal": 64,
+      "note": "Keep Flying Hammer Special Move name."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm11_06_00.msd",
+      "ordinal": 59,
+      "note": "Verify Flying Hammer crossing mechanic."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm11_06_00.msd",
+      "ordinal": 143,
+      "note": "Keep vow split across adjacent records."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm11_06_00.msd",
+      "ordinal": 185,
+      "note": "School kept as gameplay institution, not specific School name."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm11_06_00.msd",
+      "ordinal": 214,
+      "note": "Verify farthest Southwest direction."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm11_06_00.msd",
+      "ordinal": 217,
+      "note": "Same direction in reminder; verify location."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm11_06_00.msd",
+      "ordinal": 233,
+      "note": "Miracle flower descriptive phrase; verify whether an official item name is displayed."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm11_06_00.msd",
+      "ordinal": 246,
+      "note": "Source says body; preserve implication without adding cause of death."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm11_06_00.msd",
+      "ordinal": 253,
+      "note": "Keep forest power requirement; verify mechanic."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm11_06_00.msd",
+      "ordinal": 269,
+      "note": "Verify Power Headdress instructions given to Elf mayor."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm11_06_00.msd",
+      "ordinal": 287,
+      "note": "Verify Power Headdress crafting/gift condition."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm11_06_00.msd",
+      "ordinal": 316,
+      "note": "Check hammer reward condition."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm11_08_00.msd",
+      "ordinal": 22,
+      "note": "Interrupted sentence retained."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm11_08_00.msd",
+      "ordinal": 76,
+      "note": "Source explicitly says mister; gender-specific branch preserved."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm11_08_00.msd",
+      "ordinal": 77,
+      "note": "Source explicitly says lady; gender-specific branch preserved."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm11_08_00.msd",
+      "ordinal": 79,
+      "note": "Preserve L or R Button rolling input."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm11_08_00.msd",
+      "ordinal": 81,
+      "note": "Verify chained roll timing."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm11_08_00.msd",
+      "ordinal": 89,
+      "note": "Keep description of item, not guessed item name."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm11_08_00.msd",
+      "ordinal": 92,
+      "note": "Same item description in reminder."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm11_13_00.msd",
+      "ordinal": 0,
+      "note": "Preserve 2 FATE and 2 HOPE door condition."
+    }
+  ],
+  "sha256": {
+    "CP016_combined_overlay.jsonl": "ace6347d139e7d2502a99174a9b69f08c786939118aeedba4926dfc1e48a81da",
+    "CP016_deferred.jsonl": "9050a18c4830bc96589930b8a4c4a2019c1173cd034d526eb372b4b6d7db6294",
+    "CP016_new.jsonl": "d9f44a02db9ca75c1d4e77148edc8d714d7347901d577d7617a68600c75d3ef3",
+    "CP016_patch.jsonl": "3bdfc7c55f038f48062b60b472a9d7c0f7ebf28ab309cbe269373e42c874d35f",
+    "CP016_patch.jsonl.xz.b64": "f5ff3971d20224e8b6103a3f6606412e4d0ca186589f79e4d4614588bb11c125",
+    "CP016_retained.jsonl": "12befc0db13c71cf7c463ee67f7ec6ca6fb9f591909dbd07c8607c4dcd125577",
+    "CP016_review_ledger.jsonl": "d50bd093048d9859c7b3f7c6bf4cbdc43f0e0a986f2e4412515b37242affadd8"
+  }
+}
