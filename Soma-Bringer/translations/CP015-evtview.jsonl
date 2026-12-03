@@ -2,7 +2,7 @@
 {"resource":"data/menu/evtview.dat","group":"menu_unresolved","offset":1976,"translation_vi":"Act.2　Mất kiểm soát","status":"draft_needs_context"}
 {"resource":"data/menu/evtview.dat","group":"menu_unresolved","offset":1988,"translation_vi":"Act.3　Tiến vào cơn bão","status":"draft_needs_context"}
 {"resource":"data/menu/evtview.dat","group":"menu_unresolved","offset":2004,"translation_vi":"Act.4　Người bảo hộ cổ đại","status":"draft_needs_context"}
-{"resource":"data/menu/evtview.dat","group":"menu_unresolved","offset":2022,"translation_vi":"Act.5　Vòng tròn xiềng xích","status":"draft_needs_context"}
+{"resource":"data/menu/evtview.dat","group":"menu_unresolved","offset":2022,"translation_vi":"Act.5　Vòng tròn trói buộc","status":"draft_needs_context"}
 {"resource":"data/menu/evtview.dat","group":"menu_unresolved","offset":2040,"translation_vi":"Act.6　Xa hơn nơi đây","status":"draft_needs_context"}
 {"resource":"data/menu/evtview.dat","group":"menu_unresolved","offset":2062,"translation_vi":"EX　Những sinh thể khác","status":"draft_needs_context"}
 {"resource":"data/menu/evtview.dat","group":"menu_unresolved","offset":2076,"translation_vi":"EX　Một ngày nào đó, ở nơi nào đó","status":"draft_needs_context"}
@@ -16,7 +16,7 @@
 {"resource":"data/menu/evtview.dat","group":"menu_unresolved","offset":2212,"translation_vi":"Cô gái mất trí nhớ","status":"draft_needs_context"}
 {"resource":"data/menu/evtview.dat","group":"menu_unresolved","offset":2228,"translation_vi":"Ancient City Amati","status":"draft_needs_context"}
 {"resource":"data/menu/evtview.dat","group":"menu_unresolved","offset":2244,"translation_vi":"Yêu cầu của linh mục","status":"draft_needs_context"}
-{"resource":"data/menu/evtview.dat","group":"menu_unresolved","offset":2260,"translation_vi":"Những dân binh bị thương","status":"draft_needs_context"}
+{"resource":"data/menu/evtview.dat","group":"menu_unresolved","offset":2260,"translation_vi":"Những dân quân bị thương","status":"draft_needs_context"}
 {"resource":"data/menu/evtview.dat","group":"menu_unresolved","offset":2274,"translation_vi":"Báo cáo với linh mục","status":"draft_needs_context"}
 {"resource":"data/menu/evtview.dat","group":"menu_unresolved","offset":2288,"translation_vi":"Downtown","status":"draft_needs_context"}
 {"resource":"data/menu/evtview.dat","group":"menu_unresolved","offset":2302,"translation_vi":"Ada","status":"draft_needs_context"}
@@ -26,7 +26,7 @@
 {"resource":"data/menu/evtview.dat","group":"menu_unresolved","offset":2352,"translation_vi":"Nhận thư giới thiệu","status":"draft_needs_context"}
 {"resource":"data/menu/evtview.dat","group":"menu_unresolved","offset":2370,"translation_vi":"Đưa thư giới thiệu cho Tony","status":"draft_needs_context"}
 {"resource":"data/menu/evtview.dat","group":"menu_unresolved","offset":2392,"translation_vi":"Amati Ruins","status":"draft_needs_context"}
-{"resource":"data/menu/evtview.dat","group":"menu_unresolved","offset":2408,"translation_vi":"Dân binh trong di tích","status":"draft_needs_context"}
+{"resource":"data/menu/evtview.dat","group":"menu_unresolved","offset":2408,"translation_vi":"Dân quân trong di tích","status":"draft_needs_context"}
 {"resource":"data/menu/evtview.dat","group":"menu_unresolved","offset":2422,"translation_vi":"Mediator","status":"draft_needs_context"}
 {"resource":"data/menu/evtview.dat","group":"menu_unresolved","offset":2430,"translation_vi":"Orpheus","status":"draft_needs_context"}
 {"resource":"data/menu/evtview.dat","group":"menu_unresolved","offset":2444,"translation_vi":"4 kẻ cướp bảo vật","status":"draft_needs_context"}
@@ -48,7 +48,7 @@
 {"resource":"data/menu/evtview.dat","group":"menu_unresolved","offset":2718,"translation_vi":"Vũ khí mang chìa khóa","status":"draft_needs_context"}
 {"resource":"data/menu/evtview.dat","group":"menu_unresolved","offset":2734,"translation_vi":"Chiếc chìa khóa thứ hai","status":"draft_needs_context"}
 {"resource":"data/menu/evtview.dat","group":"menu_unresolved","offset":2744,"translation_vi":"Đến Maran Atha","status":"draft_needs_context"}
-{"resource":"data/menu/evtview.dat","group":"menu_unresolved","offset":2760,"translation_vi":"Đến Maran Atha","status":"draft_needs_context"}
+{"resource":"data/menu/evtview.dat","group":"menu_unresolved","offset":2760,"translation_vi":"Đã đến Maran Atha","status":"draft_needs_context"}
 {"resource":"data/menu/evtview.dat","group":"menu_unresolved","offset":2778,"translation_vi":"Giáo quốc Maran Atha","status":"draft_needs_context"}
 {"resource":"data/menu/evtview.dat","group":"menu_unresolved","offset":2798,"translation_vi":"Bàn giao Idea","status":"draft_needs_context"}
 {"resource":"data/menu/evtview.dat","group":"menu_unresolved","offset":2816,"translation_vi":"Bão Soma","status":"draft_needs_context"}
@@ -100,7 +100,7 @@
 {"resource":"data/menu/evtview.dat","group":"menu_unresolved","offset":3442,"translation_vi":"Đối đầu! Fedelta","status":"draft_needs_context"}
 {"resource":"data/menu/evtview.dat","group":"menu_unresolved","offset":3460,"translation_vi":"Raban và tòa tháp","status":"draft_needs_context"}
 {"resource":"data/menu/evtview.dat","group":"menu_unresolved","offset":3472,"translation_vi":"Đến Cremona","status":"draft_needs_context"}
-{"resource":"data/menu/evtview.dat","group":"menu_unresolved","offset":3484,"translation_vi":"Đến Cremona","status":"draft_needs_context"}
+{"resource":"data/menu/evtview.dat","group":"menu_unresolved","offset":3484,"translation_vi":"Đã đến Cremona","status":"draft_needs_context"}
 {"resource":"data/menu/evtview.dat","group":"menu_unresolved","offset":3498,"translation_vi":"Thành phố trên không Cremona","status":"draft_needs_context"}
 {"resource":"data/menu/evtview.dat","group":"menu_unresolved","offset":3516,"translation_vi":"Viola","status":"draft_needs_context"}
 {"resource":"data/menu/evtview.dat","group":"menu_unresolved","offset":3526,"translation_vi":"Floating Continent Zain","status":"draft_needs_context"}
@@ -130,7 +130,7 @@
 {"resource":"data/menu/evtview.dat","group":"menu_unresolved","offset":3906,"translation_vi":"Một ngày nào đó, ở nơi nào đó","status":"draft_needs_context"}
 {"resource":"data/menu/evtview.dat","group":"menu_unresolved","offset":3922,"translation_vi":"Mermaid Cove","status":"draft_needs_context"}
 {"resource":"data/menu/evtview.dat","group":"menu_unresolved","offset":3942,"translation_vi":"Cô bé bên bờ nước","status":"draft_needs_context"}
-{"resource":"data/menu/evtview.dat","group":"menu_unresolved","offset":3954,"translation_vi":"Lời cảnh báo của cô bé","status":"draft_needs_context"}
+{"resource":"data/menu/evtview.dat","group":"menu_unresolved","offset":3954,"translation_vi":"Người cảnh báo bé nhỏ","status":"draft_needs_context"}
 {"resource":"data/menu/evtview.dat","group":"menu_unresolved","offset":3968,"translation_vi":"Ký ức của Forte","status":"draft_needs_context"}
 {"resource":"data/menu/evtview.dat","group":"menu_unresolved","offset":3986,"translation_vi":"Visitor dưới nước","status":"draft_needs_context"}
 {"resource":"data/menu/evtview.dat","group":"menu_unresolved","offset":4000,"translation_vi":"Tộc Thiên Sứ","status":"draft_needs_context"}

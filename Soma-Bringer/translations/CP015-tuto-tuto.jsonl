@@ -31,7 +31,7 @@
 {"resource":"data/menu/tuto/tuto.dat","group":"menu_unresolved","offset":1238,"translation_vi":"Chọn mục tiêu","status":"draft_needs_context"}
 {"resource":"data/menu/tuto/tuto.dat","group":"menu_unresolved","offset":1256,"translation_vi":"Thuộc tính","status":"draft_needs_context"}
 {"resource":"data/menu/tuto/tuto.dat","group":"menu_unresolved","offset":1262,"translation_vi":"Đỡ đòn và né tránh","status":"draft_needs_context"}
-{"resource":"data/menu/tuto/tuto.dat","group":"menu_unresolved","offset":1276,"translation_vi":"Phía sau không được phòng vệ","status":"draft_needs_context"}
+{"resource":"data/menu/tuto/tuto.dat","group":"menu_unresolved","offset":1276,"translation_vi":"Sơ hở phía sau","status":"draft_needs_context"}
 {"resource":"data/menu/tuto/tuto.dat","group":"menu_unresolved","offset":1290,"translation_vi":"Hiệu ứng bổ sung","status":"draft_needs_context"}
 {"resource":"data/menu/tuto/tuto.dat","group":"menu_unresolved","offset":1300,"translation_vi":"Trạng thái bất lợi","status":"draft_needs_context"}
 {"resource":"data/menu/tuto/tuto.dat","group":"menu_unresolved","offset":1310,"translation_vi":"Đội hình","status":"draft_needs_context"}
@@ -47,7 +47,7 @@
 {"resource":"data/menu/tuto/tuto.dat","group":"menu_unresolved","offset":1472,"translation_vi":"Đặc tính của quái vật","status":"draft_needs_context"}
 {"resource":"data/menu/tuto/tuto.dat","group":"menu_unresolved","offset":1490,"translation_vi":"Rank và thủ lĩnh","status":"draft_needs_context"}
 {"resource":"data/menu/tuto/tuto.dat","group":"menu_unresolved","offset":1508,"translation_vi":"Visitor","status":"draft_needs_context"}
-{"resource":"data/menu/tuto/tuto.dat","group":"menu_unresolved","offset":1518,"translation_vi":"Thuộc tính khắc chế","status":"draft_needs_context"}
+{"resource":"data/menu/tuto/tuto.dat","group":"menu_unresolved","offset":1518,"translation_vi":"Thuộc tính điểm yếu","status":"draft_needs_context"}
 {"resource":"data/menu/tuto/tuto.dat","group":"menu_unresolved","offset":1528,"translation_vi":"Triệu hồi quái vật","status":"draft_needs_context"}
 {"resource":"data/menu/tuto/tuto.dat","group":"menu_unresolved","offset":1546,"translation_vi":"Protect","status":"draft_needs_context"}
 {"resource":"data/menu/tuto/tuto.dat","group":"menu_unresolved","offset":1558,"translation_vi":"Khác biệt theo số người chơi","status":"draft_needs_context"}

@@ -13,8 +13,8 @@
 {"resource":"data/menu/questlog.dat","group":"menu_unresolved","offset":9018,"translation_vi":"Apocrypha xuất hiện từ Kapellseele bị phá hủy và được hấp thụ vào cơ thể Idea, giống như tại di tích ngầm.<br>Adonis lại xuất hiện, để lại lời cảnh báo cho Idea rồi bỏ đi.<br>Cả đội trở về thành phố di động báo cáo tình hình.","status":"draft_needs_context"}
 {"resource":"data/menu/questlog.dat","group":"menu_unresolved","offset":9234,"translation_vi":"Đến Maran Atha","status":"draft_needs_context"}
 {"resource":"data/menu/questlog.dat","group":"menu_unresolved","offset":9250,"translation_vi":"Nói chuyện với Monica ở đài chỉ huy Schildkrote để đến Maran Atha!","status":"draft_needs_context"}
-{"resource":"data/menu/questlog.dat","group":"menu_unresolved","offset":9312,"translation_vi":"Sau khi hoàn thành nhiệm vụ ở Audital, Đại đội 7 Pharzuph hộ tống Idea, người liên quan đến vụ việc, tới Giáo quốc Maran Atha, nơi đặt trụ sở Secundadei.","status":"draft_needs_context"}
-{"resource":"data/menu/questlog.dat","group":"menu_unresolved","offset":9450,"translation_vi":"Đến Maran Atha","status":"draft_needs_context"}
+{"resource":"data/menu/questlog.dat","group":"menu_unresolved","offset":9312,"translation_vi":"Sau khi hoàn thành nhiệm vụ tại Audital, Đại đội 7 Pharzuph hộ tống Idea, người liên quan đến vụ việc, đến Giáo quốc Maran Atha, nơi đặt trụ sở Secundadei.","status":"draft_needs_context"}
+{"resource":"data/menu/questlog.dat","group":"menu_unresolved","offset":9450,"translation_vi":"Đã đến Maran Atha","status":"draft_needs_context"}
 {"resource":"data/menu/questlog.dat","group":"menu_unresolved","offset":9468,"translation_vi":"Đến trụ sở Secundadei!","status":"draft_needs_context"}
 {"resource":"data/menu/questlog.dat","group":"menu_unresolved","offset":9496,"translation_vi":"Đại đội 7 Pharzuph đến Giáo quốc Maran Atha rồi đưa Idea tới trụ sở Secundadei.","status":"draft_needs_context"}
 {"resource":"data/menu/questlog.dat","group":"menu_unresolved","offset":9590,"translation_vi":"Bàn giao Idea","status":"draft_needs_context"}
@@ -31,7 +31,7 @@
 {"resource":"data/menu/questlog.dat","group":"menu_unresolved","offset":10498,"translation_vi":"Cả đội đã đánh bại Actaeon và lấy được Crimson Thornstone.<br>Họ đến chỗ Eleos ở Điểm quan trắc bão Soma.","status":"draft_needs_context"}
 {"resource":"data/menu/questlog.dat","group":"menu_unresolved","offset":10604,"translation_vi":"Visitor khổng lồ trong bão","status":"draft_needs_context"}
 {"resource":"data/menu/questlog.dat","group":"menu_unresolved","offset":10626,"translation_vi":"Đánh bại Tarnada bên trong bão Soma tại Diminu Dunes!","status":"draft_needs_context"}
-{"resource":"data/menu/questlog.dat","group":"menu_unresolved","offset":10676,"translation_vi":"Đội quan trắc bắn đạn trung hòa vào bão Soma.<br>Trong cơn bão tạm tan, họ phát hiện một Visitor khổng lồ.<br>Cả đội tiến vào cơn bão Soma đã suy yếu nhờ đạn trung hòa để đánh bại Visitor khổng lồ.","status":"draft_needs_context"}
+{"resource":"data/menu/questlog.dat","group":"menu_unresolved","offset":10676,"translation_vi":"Đội quan trắc bắn đạn trung hòa vào bão Soma.<br>Trong khoảng thời gian cơn bão tạm tan, họ phát hiện một Visitor khổng lồ.<br>Cả đội tiến vào cơn bão Soma đã suy yếu nhờ đạn trung hòa để đánh bại Visitor khổng lồ.","status":"draft_needs_context"}
 {"resource":"data/menu/questlog.dat","group":"menu_unresolved","offset":10838,"translation_vi":"Sau cơn bão","status":"draft_needs_context"}
 {"resource":"data/menu/questlog.dat","group":"menu_unresolved","offset":10846,"translation_vi":"Trở về báo cáo với Giáo chủ Sonas tại Giáo đình!","status":"draft_needs_context"}
 {"resource":"data/menu/questlog.dat","group":"menu_unresolved","offset":10890,"translation_vi":"Cả đội đã tiêu diệt Visitor khổng lồ và dập tắt bão Soma.<br>Họ trở về gặp Giáo chủ Sonas tại Giáo đình để báo cáo.","status":"draft_needs_context"}

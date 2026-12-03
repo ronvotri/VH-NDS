@@ -1,5 +1,5 @@
-{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":292,"translation_vi":"Act.1　Nước thần kỳ","status":"draft_needs_context"}
-{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":308,"translation_vi":"[Người nhờ]<br>Fidel<br>（Act.1　Rinel Great Tree）<br>[Nội dung]<br>Vì người mẹ đang bị bệnh, Fidel muốn bạn đến Porul Spring<br>lấy nước từ suối mang về.","status":"draft_needs_context"}
+{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":292,"translation_vi":"Act.1　Nguồn nước thần kỳ","status":"draft_needs_context"}
+{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":308,"translation_vi":"[Người nhờ]<br>Fidel<br>（Act.1　Rinel Great Tree）<br>[Nội dung]<br>Fidel muốn bạn đến Porul Spring<br>lấy nước suối mang về cho người mẹ đang bị bệnh.","status":"draft_needs_context"}
 {"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":444,"translation_vi":"★Đến Porul Spring lấy nước<br>từ suối.","status":"draft_needs_context"}
 {"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":488,"translation_vi":"★Đã nhận được Porul Water.<br>★Trở về gặp Fidel.","status":"draft_needs_context"}
 {"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":550,"translation_vi":"★Đã giao Porul Water cho Fidel và nhận phần thưởng.","status":"draft_needs_context"}
@@ -44,7 +44,7 @@
 {"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":3244,"translation_vi":"★Đã nhận được Pejenta Fruit.<br>★Trở về gặp Bayan.","status":"draft_needs_context"}
 {"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":3306,"translation_vi":"★Đã giao Pejenta Fruit cho Bayan và nhận phần thưởng.","status":"draft_needs_context"}
 {"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":3358,"translation_vi":"Act.5　Điều tra sinh vật chưa xác định","status":"draft_needs_context"}
-{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":3382,"translation_vi":"[Người nhờ]<br>Octobass<br>（Act.5　Reef）<br>[Nội dung]<br>Octobass muốn nghiên cứu rồng đỏ thẫm.<br>Hãy mang trứng rồng đỏ thẫm về.","status":"draft_needs_context"}
+{"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":3382,"translation_vi":"[Người nhờ]<br>Octobass<br>（Act.5　Reef）<br>[Nội dung]<br>Octobass muốn nghiên cứu loài rồng đỏ thẫm.<br>Hãy mang trứng rồng đỏ thẫm về.","status":"draft_needs_context"}
 {"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":3502,"translation_vi":"★Đi lấy trứng rồng đỏ thẫm.","status":"draft_needs_context"}
 {"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":3538,"translation_vi":"★Đã nhận được Burning Egg Fragment.<br>★Trở về gặp Octobass.","status":"draft_needs_context"}
 {"resource":"data/menu/subquest.dat","group":"menu_unresolved","offset":3610,"translation_vi":"★Đã giao Burning Egg Fragment cho Octobass và nhận phần thưởng.","status":"draft_needs_context"}
