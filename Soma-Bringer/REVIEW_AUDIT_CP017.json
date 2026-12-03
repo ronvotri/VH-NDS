@@ -1,0 +1,27 @@
+{
+  "checkpoint": "CP017",
+  "scope": "354 existing review keys from CP004-CP016; no key removed or promoted into translation overlay",
+  "scenario": {
+    "total": 272,
+    "early": 230,
+    "late": 42,
+    "conditional": 96,
+    "ambiguous": 176,
+    "conditional_key_fnv1a": "51b63c5b",
+    "conditional_source_fnv1a": "d5cb7552",
+    "conditional_token_fnv1a": "b404c009"
+  },
+  "database": {
+    "total": 81,
+    "conditional": 3,
+    "ambiguous": 78
+  },
+  "menu": {
+    "total": 1,
+    "conditional": 1,
+    "ambiguous": 0
+  },
+  "conditional_drafts": 100,
+  "ambiguous_bytes_or_glyphs": 254,
+  "policy": "All 354 remain excluded from import. Conditional drafts are not additional completed translation keys. Preserve original raw_hex. Review labels that contain numeric codes/IPO/PC/SE may be internal. Parser and runtime evidence required."
+}
