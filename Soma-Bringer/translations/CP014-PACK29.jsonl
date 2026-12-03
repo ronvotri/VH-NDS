@@ -1,0 +1,43 @@
+{"resource":"data/db/database.dad::PACK[29]","group":"database_unresolved","offset":264,"translation_vi":"Có　","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[29]","group":"database_unresolved","offset":271,"translation_vi":"Không","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[29]","group":"database_unresolved","offset":278,"translation_vi":"Nhấn <iA> để về căn cứ","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[29]","group":"database_unresolved","offset":299,"translation_vi":"Hồi sinh","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[29]","group":"database_unresolved","offset":310,"translation_vi":"Junel Forest","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[29]","group":"database_unresolved","offset":325,"translation_vi":"Ancient City Amati","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[29]","group":"database_unresolved","offset":341,"translation_vi":"Thành phố di động Audital","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[29]","group":"database_unresolved","offset":365,"translation_vi":"Giáo quốc Maran Atha","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[29]","group":"database_unresolved","offset":385,"translation_vi":"Núi tuyết Zorya","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[29]","group":"database_unresolved","offset":401,"translation_vi":"Ginas Lava Belt","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[29]","group":"database_unresolved","offset":414,"translation_vi":"Thành phố trên không Cremona","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[29]","group":"database_unresolved","offset":432,"translation_vi":"Đang chờ người chơi khác","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[29]","group":"database_unresolved","offset":461,"translation_vi":"Bắt đầu sự kiện?","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[29]","group":"database_unresolved","offset":486,"translation_vi":" đã nhận!","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[29]","group":"database_unresolved","offset":505,"translation_vi":"G đã nhận!","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[29]","group":"database_unresolved","offset":525,"translation_vi":" CP đã nhận!","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[29]","group":"database_unresolved","offset":544,"translation_vi":" AP đã nhận!","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[29]","group":"database_unresolved","offset":563,"translation_vi":" EXP đã nhận!","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[29]","group":"database_unresolved","offset":583,"translation_vi":"Đã tăng thêm 1 bộ kỹ năng!","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[29]","group":"database_unresolved","offset":619,"translation_vi":"Đang chờ trưởng nhóm (host)\r\nbắt đầu sự kiện","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[29]","group":"database_unresolved","offset":672,"translation_vi":" đã rút lui!","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[29]","group":"database_unresolved","offset":685,"translation_vi":"<iw>Đã bắt đầu sự kiện cốt truyện!\r\n\r\n<c1>※Nếu muốn tránh biết trước cốt truyện,\r\n　hãy bỏ qua sự kiện này.\r\n<c3>　Bỏ qua không ảnh hưởng đến tiến độ.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[29]","group":"database_unresolved","offset":838,"translation_vi":"<iw>Đã bắt đầu sự kiện cốt truyện!\r\n\r\n<c1>※Bạn đã xem sự kiện này trước đây.\r\n<c3>　Bỏ qua không ảnh hưởng đến tiến độ.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[29]","group":"database_unresolved","offset":961,"translation_vi":"<c1>Người chơi khác đang xem sự kiện.\r\n\r\nĐể cùng vào trận với mọi người,\r\n<c3>máy khách phải xem xong sự kiện<c1>.\r\nVui lòng chờ tại đây.\r\n\r\nNhấn START để vào trận boss một mình,\r\nkhông cần chờ người chơi khác.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[29]","group":"database_unresolved","offset":1198,"translation_vi":"Không chờ người chơi khác,\r\nsẽ vào trận boss một mình!","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[29]","group":"database_unresolved","offset":1251,"translation_vi":"Tất cả người chơi\r\nđã xem xong sự kiện!\r\n\r\nNhấn START để cùng người chơi khác\r\nvào trận boss.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[29]","group":"database_unresolved","offset":1370,"translation_vi":"Sẽ cùng người chơi khác\r\nvào trận boss!","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[29]","group":"database_unresolved","offset":1415,"translation_vi":"Người chơi khác đang xem sự kiện.\r\n\r\nĐể cùng vào trận với mọi người,\r\n<c3>trưởng nhóm (host) phải quyết định hành động<c1>.\r\nVui lòng chờ tại đây.\r\n\r\nNhấn START để vào trận boss một mình,\r\nkhông cần chờ người chơi khác.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[29]","group":"database_unresolved","offset":1650,"translation_vi":"Trưởng nhóm (host) đã quyết định hành động!\r\n\r\nSẽ cùng người chơi khác\r\nvào trận boss!","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[29]","group":"database_unresolved","offset":1735,"translation_vi":"Sẽ vào trận boss!\r\n\r\n※Đã có người chơi\r\n　vào trận boss trước.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[29]","group":"database_unresolved","offset":1810,"translation_vi":"Không chờ người chơi khác mà\r\nvào trận boss luôn?","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[29]","group":"database_unresolved","offset":1859,"translation_vi":"Nhấn START\r\nđể vào trận boss.\r\n\r\n※Đã có người chơi\r\n　vào trận boss trước.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[29]","group":"database_unresolved","offset":1958,"translation_vi":"Sẽ vào trận boss!","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[29]","group":"database_unresolved","offset":1979,"translation_vi":"<d2,7>Thông tin","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[29]","group":"database_unresolved","offset":2004,"translation_vi":"<c9>Hồi HP","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[29]","group":"database_unresolved","offset":2015,"translation_vi":"<c9>Hồi SP","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[29]","group":"database_unresolved","offset":2026,"translation_vi":"<c9>Hồi HP/SP","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[29]","group":"database_unresolved","offset":2041,"translation_vi":"Đã lấy lại EXP bị mất!","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[29]","group":"database_unresolved","offset":2069,"translation_vi":"Thưởng hoàn thành nhiệm vụ:\r\n","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[29]","group":"database_unresolved","offset":2106,"translation_vi":"Thưởng hoàn thành Act:\r\n","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[29]","group":"database_unresolved","offset":2140,"translation_vi":"<c2>Hiệu ứng đặc biệt<c0>: Dừng thời gian","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[29]","group":"database_unresolved","offset":2167,"translation_vi":"Bắt đầu sự kiện kết thúc game?\r\n　<c3>Khi bắt đầu sự kiện này,\r\n　chế độ nhiều người sẽ kết thúc,\r\n　kết nối không dây DS sẽ bị tắt</c>","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[29]","group":"database_unresolved","offset":2301,"translation_vi":"Đang chờ trưởng nhóm (host)\r\nbắt đầu sự kiện\r\nkết thúc game\r\n　<c3>Khi bắt đầu sự kiện này,\r\n　chế độ nhiều người sẽ kết thúc,\r\n　kết nối không dây DS sẽ bị tắt</c>","status":"draft_needs_context"}
