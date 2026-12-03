@@ -1,0 +1,147 @@
+{
+  "source_sha256": "7921aec2a8c4b2851a81ce1defb0826c4870cd181441550c0f38621392b5826b",
+  "prior_overlay_sha256": "f66ff24d3408878cbf95f33382748ff93791a7ed651883b20d5d3f8c8b1ce445",
+  "new": 957,
+  "distinct_new_source": 690,
+  "source_segments_examined": 970,
+  "retained_not_translated": 13,
+  "retained_by_reason": {
+    "vocalization": 5,
+    "punctuation": 8
+  },
+  "deferred": 0,
+  "old_revised": 0,
+  "total_draft_translated": 15996,
+  "total_segments": 31208,
+  "cumulative_confirmed_retained": 13647,
+  "remaining_unclassified_or_pending": 1565,
+  "audited_adjusted_denominator": 17561,
+  "by_resource": {
+    "mg04_spirit_fire_N.msd": {
+      "source_segments": 194,
+      "new": 193,
+      "retained": 1,
+      "deferred": 0
+    },
+    "mg04_spirit_forest_N.msd": {
+      "source_segments": 194,
+      "new": 193,
+      "retained": 1,
+      "deferred": 0
+    },
+    "mg04_spirit_ice_N.msd": {
+      "source_segments": 194,
+      "new": 189,
+      "retained": 5,
+      "deferred": 0
+    },
+    "mg04_spirit_ice2_N.msd": {
+      "source_segments": 194,
+      "new": 189,
+      "retained": 5,
+      "deferred": 0
+    },
+    "mg04_spirit_thunder_N.msd": {
+      "source_segments": 194,
+      "new": 193,
+      "retained": 1,
+      "deferred": 0
+    }
+  },
+  "explicit_context_pairs": 315,
+  "space_padding_restored": 0,
+  "runtime_tested": false,
+  "checks": [
+    "source/prior SHA-256",
+    "compound key uniqueness",
+    "metadata and source unchanged",
+    "NFC",
+    "known tokens, Code, LF/CR, numbers, parentheses, per-line padding",
+    "same-ID variants compared across all five Spirit resources",
+    "prior entries unchanged"
+  ],
+  "needs_runtime": [
+    {
+      "ordinal": 1,
+      "note": "Sealed and unsealed Neaki cannot reach player; wording retained."
+    },
+    {
+      "ordinal": 9,
+      "note": "Neaki explicitly says human."
+    },
+    {
+      "ordinal": 24,
+      "note": "Neaki sealed attacking vs unsealed capturing; keep both."
+    },
+    {
+      "ordinal": 42,
+      "note": "Second weapon recommendation branch repeats attacking/capturing difference."
+    },
+    {
+      "ordinal": 63,
+      "note": "Check auto-unequip on occupied hand."
+    },
+    {
+      "ordinal": 69,
+      "note": "Neaki encourages eating unlike other Spirits."
+    },
+    {
+      "ordinal": 71,
+      "note": "Preserve both SCC variables and exact bracketed English status label pending display mapping."
+    },
+    {
+      "ordinal": 116,
+      "note": "Switch Spirits prompt; confirm UI action."
+    },
+    {
+      "ordinal": 120,
+      "note": "Quit vs pause adventure; source difference retained."
+    },
+    {
+      "ordinal": 127,
+      "note": "Sunny Hill restriction."
+    },
+    {
+      "ordinal": 128,
+      "note": "Neaki says here, others later."
+    },
+    {
+      "ordinal": 134,
+      "note": "Rempo says I will move it, others ask."
+    },
+    {
+      "ordinal": 140,
+      "note": "Mieli name placeholder, source differs."
+    },
+    {
+      "ordinal": 160,
+      "note": "Fire/Forest/Ur too low vs Neaki runs out; check HP trigger."
+    },
+    {
+      "ordinal": 171,
+      "note": "Neaki extra line break."
+    },
+    {
+      "ordinal": 176,
+      "note": "Neaki two-line variant."
+    },
+    {
+      "ordinal": 179,
+      "note": "Neaki records seen and done; other Spirits done only."
+    },
+    {
+      "ordinal": 192,
+      "note": "Element shorthand punctuation differences preserved."
+    }
+  ],
+  "sha256": {
+    "CP024_combined_overlay.jsonl": "b8aa39becd272e28320c2d3dcfe455c820241ca8a194aa6342df047af06139d8",
+    "CP024_confirmed_retained_index.jsonl": "7bbbeca2092b54b8fc53b7992ec3271554d5b0b103483f8f601a465d072d259d",
+    "CP024_context_pairs.jsonl": "5b450d1d66918ba4320fdaa937d16c705f88ec22dea75b1d429e320fd694c848",
+    "CP024_new.jsonl": "7c763231232d9dff8a26d3b86bbb555b10da9fb536a25459bcefb2a8bf66abdf",
+    "CP024_patch.jsonl": "f4e9e7c82c108c02cb9e298cc6b90a367a63782ad6245f6d8f0dda3302efd9c7",
+    "CP024_retained.jsonl": "35dddae4eccc1ed72751966de76374153a1986f0aadfbf728332dc9900f69160",
+    "CP024_review_ledger.jsonl": "4b882df2586afbb19f523c525b27fb3f8efa233fd59e99dea830687da6680d10",
+    "CP024_patch.jsonl.xz.b64": "ca6a654b1329dd8bc7e71e384b296d6daefce836816ca916699fc4a1d5f5dc3b"
+  }
+}
