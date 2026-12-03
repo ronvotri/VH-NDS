@@ -7,7 +7,7 @@
 {"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":6,"offset":2046,"translation_vi":"Xem chỉ số","status":"draft_needs_context"}
 {"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":7,"offset":2055,"translation_vi":"Túi đồ","status":"draft_needs_context"}
 {"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":8,"offset":2062,"translation_vi":"Có\nKhông","status":"draft_needs_context"}
-{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":9,"offset":2074,"translation_vi":"Gold","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":9,"offset":2074,"translation_vi":"Tiền","status":"draft_needs_context"}
 {"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":10,"offset":2083,"translation_vi":"<c5>Giá","status":"draft_needs_context"}
 {"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":11,"offset":2092,"translation_vi":"<c5>Giá bán","status":"draft_needs_context"}
 {"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":12,"offset":2101,"translation_vi":"Xác nhận\nQuay lại","status":"draft_needs_context"}
@@ -29,7 +29,7 @@
 {"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":28,"offset":2393,"translation_vi":"Đã nhận vật phẩm","status":"draft_needs_context"}
 {"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":29,"offset":2416,"translation_vi":"<c2>Túi đồ đã đầy","status":"draft_needs_context"}
 {"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":30,"offset":2449,"translation_vi":"<e8>PHÍ %03d","status":"draft_needs_context"}
-{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":31,"offset":2463,"translation_vi":"<e8>GIỜ %d:%02d","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":31,"offset":2463,"translation_vi":"<e8>T.GIAN %d:%02d","status":"draft_needs_context"}
 {"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":32,"offset":2480,"translation_vi":"Menu","status":"draft_needs_context"}
 {"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":33,"offset":2489,"translation_vi":"Chuyển\nLấy tất cả\nLấy\nQuay lại","status":"draft_needs_context"}
 {"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":34,"offset":2511,"translation_vi":"<c6>Chuyển<c1>\nLấy tất cả\nLấy\nQuay lại","status":"draft_needs_context"}
@@ -46,7 +46,7 @@
 {"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":45,"offset":2654,"translation_vi":"Trang bị","status":"draft_needs_context"}
 {"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":46,"offset":2659,"translation_vi":"？？？","status":"keep_original"}
 {"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":47,"offset":2666,"translation_vi":"Chưa đăng ký","status":"draft_needs_context"}
-{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":48,"offset":2673,"translation_vi":"Class Rank lên %d\nrồi!","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":48,"offset":2673,"translation_vi":"Class Rank đã lên %d\nrồi!","status":"draft_needs_context"}
 {"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":49,"offset":2705,"translation_vi":"Đồng đội đã\nbắt đầu sự kiện","status":"draft_needs_context"}
 {"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":50,"offset":2745,"translation_vi":"Đồng đội đang\nchờ sự kiện","status":"draft_needs_context"}
 {"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":51,"offset":2781,"translation_vi":"<c8>Trạng thái bất lợi<c0>:%s","status":"draft_needs_context"}

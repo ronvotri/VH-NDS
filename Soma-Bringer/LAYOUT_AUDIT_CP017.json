@@ -1,0 +1,71 @@
+{
+  "checkpoint": "CP017",
+  "source_sha256": "001d83fe2f465bf5f9e128737c8c09827db84ad2edceaf11e20a5f97b2b96f94",
+  "records": 568,
+  "drafts": 401,
+  "keep_original": 167,
+  "readback_commit": "2153c20c278125e4a3a9b05f032f886b8fd5948c",
+  "validation": "All pool_index + offset ordered keys, ordered control/numeric tokens (including printf flags/width), NFC, exact original text of keep_original rows and unique composite keys. No runtime or parser validation.",
+  "checks": [
+    {
+      "part": "laystr",
+      "records": 179,
+      "translated": 173,
+      "keep_original": 6,
+      "source_pool_key_fnv1a": "74eafef2",
+      "source_token_fnv1a": "18eb61eb",
+      "source_keep_text_fnv1a": "a8a8212a",
+      "refinements": 3
+    },
+    {
+      "part": "mesys2",
+      "records": 4,
+      "translated": 3,
+      "keep_original": 1,
+      "source_pool_key_fnv1a": "db984bac",
+      "source_token_fnv1a": "9df9d248",
+      "source_keep_text_fnv1a": "d2855dc0",
+      "refinements": 0
+    },
+    {
+      "part": "meTutorial",
+      "records": 8,
+      "translated": 7,
+      "keep_original": 1,
+      "source_pool_key_fnv1a": "70821e90",
+      "source_token_fnv1a": "fe7b34d0",
+      "source_keep_text_fnv1a": "956fe68f",
+      "refinements": 0
+    },
+    {
+      "part": "sttstr",
+      "records": 56,
+      "translated": 55,
+      "keep_original": 1,
+      "source_pool_key_fnv1a": "17c183c0",
+      "source_token_fnv1a": "b5f522da",
+      "source_keep_text_fnv1a": "a39f2c66",
+      "refinements": 0
+    },
+    {
+      "part": "titSinario",
+      "records": 143,
+      "translated": 0,
+      "keep_original": 143,
+      "source_pool_key_fnv1a": "6377a50c",
+      "source_token_fnv1a": "671f0323",
+      "source_keep_text_fnv1a": "a16314ba",
+      "refinements": 0
+    },
+    {
+      "part": "titstr",
+      "records": 178,
+      "translated": 163,
+      "keep_original": 15,
+      "source_pool_key_fnv1a": "05607947",
+      "source_token_fnv1a": "1fb52c03",
+      "source_keep_text_fnv1a": "9c561c90",
+      "refinements": 2
+    }
+  ]
+}
