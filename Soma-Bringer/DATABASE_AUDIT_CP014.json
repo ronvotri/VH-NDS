@@ -1,0 +1,199 @@
+{
+  "checkpoint": "CP014",
+  "source_sha256": "001d83fe2f465bf5f9e128737c8c09827db84ad2edceaf11e20a5f97b2b96f94",
+  "source_group": "database_unresolved",
+  "source_count": 2202,
+  "translated_draft": 2121,
+  "review_only": 81,
+  "pack_count": 26,
+  "source_composite_key_digest": "7b5109f6",
+  "readback_commits": {
+    "cp013": "d26a8c5cb9fd14efd96512446ef2b49d9394bf10",
+    "cp014": "74a2fec80db7e0892b4cd90ee9cc1d8703deb81b"
+  },
+  "validation": "Per-PACK counts, unique offsets, source key digest, ordered numeric/control token digest, NFC and review-only status; all pass. No runtime QA.",
+  "packs": [
+    {
+      "pack": 0,
+      "translated": 7,
+      "review": 0,
+      "source_offset_fnv1a": "d6dd46a5",
+      "translation_token_fnv1a": "726b918b"
+    },
+    {
+      "pack": 1,
+      "translated": 223,
+      "review": 46,
+      "source_offset_fnv1a": "f5f85f86",
+      "translation_token_fnv1a": "fec3de3a"
+    },
+    {
+      "pack": 2,
+      "translated": 214,
+      "review": 4,
+      "source_offset_fnv1a": "8f40ea64",
+      "translation_token_fnv1a": "c3955726"
+    },
+    {
+      "pack": 3,
+      "translated": 173,
+      "review": 0,
+      "source_offset_fnv1a": "269a9e4f",
+      "translation_token_fnv1a": "42e26fd6"
+    },
+    {
+      "pack": 5,
+      "translated": 66,
+      "review": 0,
+      "source_offset_fnv1a": "a1139db0",
+      "translation_token_fnv1a": "466a9473"
+    },
+    {
+      "pack": 6,
+      "translated": 489,
+      "review": 0,
+      "source_offset_fnv1a": "87ebf0d1",
+      "translation_token_fnv1a": "4b3dc0f3"
+    },
+    {
+      "pack": 7,
+      "translated": 104,
+      "review": 0,
+      "source_offset_fnv1a": "b93eb4ca",
+      "translation_token_fnv1a": "cef0fabd"
+    },
+    {
+      "pack": 8,
+      "translated": 286,
+      "review": 1,
+      "source_offset_fnv1a": "5d6a76d3",
+      "translation_token_fnv1a": "bbd393ef"
+    },
+    {
+      "pack": 9,
+      "translated": 143,
+      "review": 0,
+      "source_offset_fnv1a": "79859711",
+      "translation_token_fnv1a": "3d03bf39"
+    },
+    {
+      "pack": 10,
+      "translated": 36,
+      "review": 0,
+      "source_offset_fnv1a": "4d5757a0",
+      "translation_token_fnv1a": "becd4356"
+    },
+    {
+      "pack": 11,
+      "translated": 34,
+      "review": 1,
+      "source_offset_fnv1a": "ebaa3861",
+      "translation_token_fnv1a": "546c7156"
+    },
+    {
+      "pack": 12,
+      "translated": 27,
+      "review": 1,
+      "source_offset_fnv1a": "8c00924f",
+      "translation_token_fnv1a": "358be793"
+    },
+    {
+      "pack": 13,
+      "translated": 18,
+      "review": 3,
+      "source_offset_fnv1a": "b3b8e12d",
+      "translation_token_fnv1a": "728f33c3"
+    },
+    {
+      "pack": 14,
+      "translated": 18,
+      "review": 2,
+      "source_offset_fnv1a": "f596332e",
+      "translation_token_fnv1a": "ed665f82"
+    },
+    {
+      "pack": 15,
+      "translated": 36,
+      "review": 2,
+      "source_offset_fnv1a": "399e6a3e",
+      "translation_token_fnv1a": "98060605"
+    },
+    {
+      "pack": 16,
+      "translated": 48,
+      "review": 0,
+      "source_offset_fnv1a": "1736e341",
+      "translation_token_fnv1a": "6f5b7258"
+    },
+    {
+      "pack": 17,
+      "translated": 90,
+      "review": 0,
+      "source_offset_fnv1a": "4af219f5",
+      "translation_token_fnv1a": "8997e4c1"
+    },
+    {
+      "pack": 19,
+      "translated": 39,
+      "review": 0,
+      "source_offset_fnv1a": "d78ff103",
+      "translation_token_fnv1a": "a39181b9"
+    },
+    {
+      "pack": 20,
+      "translated": 6,
+      "review": 0,
+      "source_offset_fnv1a": "d6830c0a",
+      "translation_token_fnv1a": "e73bdb80"
+    },
+    {
+      "pack": 22,
+      "translated": 0,
+      "review": 6,
+      "source_offset_fnv1a": "056d817c",
+      "translation_token_fnv1a": null
+    },
+    {
+      "pack": 24,
+      "translated": 0,
+      "review": 1,
+      "source_offset_fnv1a": "74295bb7",
+      "translation_token_fnv1a": null
+    },
+    {
+      "pack": 26,
+      "translated": 0,
+      "review": 1,
+      "source_offset_fnv1a": "fb21e177",
+      "translation_token_fnv1a": null
+    },
+    {
+      "pack": 27,
+      "translated": 21,
+      "review": 0,
+      "source_offset_fnv1a": "cf09e1bf",
+      "translation_token_fnv1a": "384a97a7"
+    },
+    {
+      "pack": 29,
+      "translated": 43,
+      "review": 0,
+      "source_offset_fnv1a": "fa81ca9a",
+      "translation_token_fnv1a": "1f1faf98"
+    },
+    {
+      "pack": 33,
+      "translated": 0,
+      "review": 12,
+      "source_offset_fnv1a": "386b0a0f",
+      "translation_token_fnv1a": null
+    },
+    {
+      "pack": 36,
+      "translated": 0,
+      "review": 1,
+      "source_offset_fnv1a": "fac41e44",
+      "translation_token_fnv1a": null
+    }
+  ]
+}
