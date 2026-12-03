@@ -1,0 +1,521 @@
+{"resource":"data/menu/menutxt.dat","index":0,"translation_vi":" ","status":"keep_original","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":1,"translation_vi":"Túi đồ: Danh sách vật phẩm","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":2,"translation_vi":"Pocket: Gán nút","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":3,"translation_vi":"Đang trang bị vũ khí hai tay<br>Khi đổi trang bị,<br>hãy đổi tay phải trước","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":4,"translation_vi":"Trang bị","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":5,"translation_vi":"Trang bị: Thứ tự nhận","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":6,"translation_vi":"Trang bị: Theo giá","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":7,"translation_vi":"CLASS TRANG BỊ","status":"draft_needs_context","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":8,"translation_vi":"Không thể dùng<br>kỹ năng dành cho khiên nữa","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":9,"translation_vi":"Công","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":10,"translation_vi":"Thủ","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":11,"translation_vi":"Trái/phải để lật trang","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":12,"translation_vi":"Hãy trang bị vũ khí vào tay phải","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":13,"translation_vi":"Đã tháo trang bị tay trái","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":14,"translation_vi":"Chọn vị trí trang bị muốn đổi","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":15,"translation_vi":"Đang trang bị","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":16,"translation_vi":"Mẫu","status":"draft_needs_context","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":17,"translation_vi":"Chuyển","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":18,"translation_vi":"Vứt","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":19,"translation_vi":"Dùng","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":20,"translation_vi":"Quay lại","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":21,"translation_vi":"Sắp xếp","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":22,"translation_vi":"Bạn muốn vứt bao nhiêu?","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":23,"translation_vi":" đã bị vứt","status":"draft_needs_context","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":24,"translation_vi":"Túi đồ đã đầy,<br>không thể tháo trang bị","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":25,"translation_vi":"Chuyển bao nhiêu vào kho?","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":26,"translation_vi":" đã được chuyển vào kho","status":"draft_needs_context","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":27,"translation_vi":"Chi tiết","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":28,"translation_vi":"Kho đã đầy, không thể chuyển","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":29,"translation_vi":"Xác nhận gán","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":30,"translation_vi":"Bỏ gán","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":31,"translation_vi":"Gán","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":32,"translation_vi":"Gán vào Pocket","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":33,"translation_vi":"Chọn thư viện","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":34,"translation_vi":"Muốn bỏ gán vật phẩm ở nút nào?","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":35,"translation_vi":"Phân bổ AP","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":36,"translation_vi":"Gán nút","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":37,"translation_vi":"<c2>Đã gửi %d tiền","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":38,"translation_vi":"Bộ trước","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":39,"translation_vi":"Bộ sau","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":40,"translation_vi":" đã được trang bị","status":"draft_needs_context","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":41,"translation_vi":" đã được tháo","status":"draft_needs_context","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":42,"translation_vi":"Vật phẩm: Thứ tự nhận","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":43,"translation_vi":"Vật phẩm: Theo loại","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":44,"translation_vi":"Vật phẩm: Theo giá","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":45,"translation_vi":"Danh sách trang bị","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":46,"translation_vi":"Battlers","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":47,"translation_vi":"Corps","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":48,"translation_vi":"Darks","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":49,"translation_vi":"Gunners","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":50,"translation_vi":"Kampfs","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":51,"translation_vi":"Somas","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":52,"translation_vi":"Chuyển","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":53,"translation_vi":"Hãy trang bị khiên","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":54,"translation_vi":"Tốc độ đánh","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":55,"translation_vi":"Tốc độ di chuyển","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":56,"translation_vi":"HP","status":"keep_original","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":57,"translation_vi":"SP","status":"keep_original","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":58,"translation_vi":"Sức mạnh","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":59,"translation_vi":"Công tay phải","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":60,"translation_vi":"Ma lực","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":61,"translation_vi":"Thủ","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":62,"translation_vi":"Thể lực","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":63,"translation_vi":"Chính xác cơ bản","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":64,"translation_vi":"Khéo léo","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":65,"translation_vi":"Né tránh","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":66,"translation_vi":"CP","status":"keep_original","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":67,"translation_vi":"AP","status":"keep_original","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":68,"translation_vi":"Vật phẩm","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":69,"translation_vi":"Kỹ năng","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":70,"translation_vi":"Tăng chỉ số","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":71,"translation_vi":"Nhật ký cốt truyện","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":72,"translation_vi":"Bản đồ khu vực","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":73,"translation_vi":"Tùy chọn","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":74,"translation_vi":"Lưu/Cài đặt","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":75,"translation_vi":"Bản đồ","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":76,"translation_vi":"Công tay trái","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":77,"translation_vi":"Bộ kỹ năng","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":78,"translation_vi":"Nhật ký nhiệm vụ","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":79,"translation_vi":"Chi tiết","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":80,"translation_vi":"Bạn muốn lưu game?","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":81,"translation_vi":"GÁN KỸ NĂNG","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":82,"translation_vi":"GÁN VẬT PHẨM","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":83,"translation_vi":"Số lượng có","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":84,"translation_vi":"？？？","status":"keep_original","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":85,"translation_vi":"Phân bổ","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":86,"translation_vi":"Tăng sát thương cận chiến<br>của vũ khí như kiếm và rìu.","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":87,"translation_vi":"Tăng sát thương phép<br>và SP tối đa.","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":88,"translation_vi":"Tăng HP tối đa và Thủ,<br>đồng thời khó bị Break hơn.","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":89,"translation_vi":"Tăng sát thương tầm xa của cung, súng<br>cùng khả năng đánh trúng và né tránh.","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":90,"translation_vi":"SP tiêu hao","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":91,"translation_vi":"Công phép","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":92,"translation_vi":"Sát thương","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":93,"translation_vi":"Chính xác","status":"draft_needs_context","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":94,"translation_vi":"Tốc độ niệm phép","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":95,"translation_vi":"Lượng HP hồi","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":96,"translation_vi":"HP tiêu hao","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":97,"translation_vi":"Tỉ lệ tiêu hao HP","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":98,"translation_vi":"Lượng SP hồi","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":99,"translation_vi":"Tỉ lệ chuyển đổi SP","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":100,"translation_vi":"Tỉ lệ hấp thụ SP","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":101,"translation_vi":"Lượng hồi Break","status":"draft_needs_context","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":102,"translation_vi":"Tăng Công","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":103,"translation_vi":"Giảm Công","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":104,"translation_vi":"Tăng Thủ","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":105,"translation_vi":"Giảm Thủ","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":106,"translation_vi":"Né tránh","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":107,"translation_vi":"Tỉ lệ đỡ đòn","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":108,"translation_vi":"Tỉ lệ chặn đòn","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":109,"translation_vi":"Giảm chính xác và né tránh","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":110,"translation_vi":"Tăng tốc độ đánh","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":111,"translation_vi":"Tăng tốc độ di chuyển","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":112,"translation_vi":"Sát thương","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":113,"translation_vi":"Sát thương cộng thêm","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":114,"translation_vi":"Sát thương lửa cộng thêm","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":115,"translation_vi":"Phản sát thương","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":116,"translation_vi":"Tỉ lệ chí mạng","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":117,"translation_vi":"Giảm kháng vật lý","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":118,"translation_vi":"Giảm chỉ số","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":119,"translation_vi":"Sát thương combo","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":120,"translation_vi":"Tỉ lệ xung kích combo","status":"draft_needs_context","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":121,"translation_vi":"Tỉ lệ chí mạng combo","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":122,"translation_vi":"Chính xác combo","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":123,"translation_vi":"Tăng kháng","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":124,"translation_vi":"Giảm kháng","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":125,"translation_vi":"Lượng tăng","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":126,"translation_vi":"Tỉ lệ kích hoạt","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":127,"translation_vi":"Tỉ lệ kích hoạt Rage","status":"draft_needs_context","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":128,"translation_vi":"Tỉ lệ gây choáng","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":129,"translation_vi":"Sát thương độc","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":130,"translation_vi":"Sát thương ngạt thở","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":131,"translation_vi":"Sát thương kịch độc","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":132,"translation_vi":"Khoảng cách giữa các đòn","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":133,"translation_vi":"Thời gian hiệu lực","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":134,"translation_vi":"Thời gian mù","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":135,"translation_vi":"Thời gian đóng băng","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":136,"translation_vi":"Thời gian hóa đá","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":137,"translation_vi":"Thời gian suy yếu","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":138,"translation_vi":"Thời gian đau đớn","status":"draft_needs_context","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":139,"translation_vi":"Thời gian choáng","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":140,"translation_vi":"Thời gian tê liệt","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":141,"translation_vi":"Thời gian bất tử","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":142,"translation_vi":"Số lần nối đòn","status":"draft_needs_context","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":143,"translation_vi":"Hồi EXP","status":"draft_needs_context","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":144,"translation_vi":"Sát thương bóng tối","status":"draft_needs_context","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":145,"translation_vi":"Tỉ lệ phản đòn thành công","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":146,"translation_vi":"Chính xác","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":147,"translation_vi":"Sát thương lửa","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":148,"translation_vi":"Sát thương nước","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":149,"translation_vi":"Sát thương gió","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":150,"translation_vi":"Sát thương đất","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":151,"translation_vi":"Sát thương ánh sáng","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":152,"translation_vi":"Sát thương bóng tối","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":153,"translation_vi":"Sát thương cố định","status":"draft_needs_context","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":154,"translation_vi":"Lượng SP hồi","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":155,"translation_vi":"Tỉ lệ chuyển đổi SP","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":156,"translation_vi":"Né tránh","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":157,"translation_vi":"Tăng kháng","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":158,"translation_vi":"Sát thương bẫy","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":159,"translation_vi":"Lượng SP hồi","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":160,"translation_vi":"SP tiêu hao liên tục","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":161,"translation_vi":"Tỉ lệ chí mạng phép","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":162,"translation_vi":"Lượng HP hồi","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":163,"translation_vi":"Lv","status":"keep_original","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":164,"translation_vi":"Tiếp","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":165,"translation_vi":"Act.","status":"keep_original","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":166,"translation_vi":"Menu chính","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":167,"translation_vi":"Từ điển","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":168,"translation_vi":"Trao đổi","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":169,"translation_vi":"<c3>Hòm đang được sử dụng","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":170,"translation_vi":"Bạn muốn xem hòm của ai?","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":171,"translation_vi":"Xác nhận","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":172,"translation_vi":"Thoát thao tác hòm trao đổi<br>(Game sẽ lưu khi xác nhận trao đổi)","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":173,"translation_vi":"Thoát thao tác hòm trao đổi<br>Bạn có muốn lưu game?","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":174,"translation_vi":"Ô trống túi đồ","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":175,"translation_vi":"Ô trống kho","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":176,"translation_vi":"Danh sách đã chọn","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":177,"translation_vi":"Ô trống","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":178,"translation_vi":"Kho","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":179,"translation_vi":"Túi đồ","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":180,"translation_vi":"Tiền","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":181,"translation_vi":"Gửi","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":182,"translation_vi":"Gửi bao nhiêu tiền?","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":183,"translation_vi":"Gửi bao nhiêu?","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":184,"translation_vi":"Trao đổi","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":185,"translation_vi":" đã được lấy ra","status":"draft_needs_context","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":186,"translation_vi":"Không thể gửi thêm","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":187,"translation_vi":"Tiền đã đạt giới hạn, không thể rút","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":188,"translation_vi":"Không phải vũ khí sở trường,<br>nên không thể dùng kỹ năng vũ khí","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":189,"translation_vi":"Thông tin hòm của bạn","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":190,"translation_vi":"Lấy ra bao nhiêu?","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":191,"translation_vi":"Rút bao nhiêu tiền?","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":192,"translation_vi":"Lấy ra","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":193,"translation_vi":"Hòm đã đầy, không thể gửi","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":194,"translation_vi":"Đã mất kết nối với host","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":195,"translation_vi":"Không có host","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":196,"translation_vi":"Không thể dùng kết nối không dây","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":197,"translation_vi":"Không tìm thấy host nữa","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":198,"translation_vi":"Không còn kênh trống","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":199,"translation_vi":"Lỗi mạng","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":200,"translation_vi":"<c3>Hòm không tồn tại","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":201,"translation_vi":" đã được gửi vào hòm","status":"draft_needs_context","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":202,"translation_vi":" - Hòm","status":"draft_needs_context","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":203,"translation_vi":"Tỉ lệ chặn đòn","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":204,"translation_vi":"Sát thương","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":205,"translation_vi":"Chính xác","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":206,"translation_vi":"NHÂN VẬT","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":207,"translation_vi":"MẬT DANH","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":208,"translation_vi":"CLASS","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":209,"translation_vi":"CP còn lại","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":210,"translation_vi":"Đặt lại","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":211,"translation_vi":"Không đủ CP!","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":212,"translation_vi":"<c3>Điểm đã phân bổ sẽ không thể thu hồi.<br>Bạn có chắc không?","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":213,"translation_vi":"Camera tự zoom","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":214,"translation_vi":"Khoảng cách con trỏ vùng","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":215,"translation_vi":"Thao tác Pocket","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":216,"translation_vi":"BẬT","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":217,"translation_vi":"TẮT","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":218,"translation_vi":"Gần","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":219,"translation_vi":"Xa","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":220,"translation_vi":"1","status":"keep_original","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":221,"translation_vi":"2","status":"keep_original","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":222,"translation_vi":"Khi đánh cận chiến,<br>camera tự zoom","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":223,"translation_vi":"Khi đánh cận chiến,<br>camera không tự zoom","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":224,"translation_vi":"Khi đánh tầm xa, đặt con trỏ vùng<br>ban đầu tại vị trí nhân vật","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":225,"translation_vi":"Khi đánh tầm xa, đặt con trỏ vùng<br>ban đầu phía trước nhân vật","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":226,"translation_vi":"Mỗi lần nhấn <il> sẽ chuyển<br>giữa Pocket và chế độ chiến đấu","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":227,"translation_vi":"Chỉ khi giữ <il> mới chuyển<br>sang chế độ Pocket","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":228,"translation_vi":"Nhân vật","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":229,"translation_vi":"Địa danh","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":230,"translation_vi":"Tổ chức","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":231,"translation_vi":"Phương tiện","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":232,"translation_vi":"Chủng tộc","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":233,"translation_vi":"Khác","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":234,"translation_vi":"Dự phòng 2","status":"draft_needs_context","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":235,"translation_vi":"Hiện chưa thể dùng chức năng này","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":236,"translation_vi":"Đầu ra âm thanh","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":237,"translation_vi":"Stereo","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":238,"translation_vi":"Tai nghe","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":239,"translation_vi":"Thiết lập đầu ra âm thanh<br>phù hợp với loa","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":240,"translation_vi":"Thiết lập đầu ra âm thanh<br>phù hợp với tai nghe","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":241,"translation_vi":"Bỏ qua sự kiện","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":242,"translation_vi":"Cảnh báo trúng đòn","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":243,"translation_vi":"Trong sự kiện, <il><ir> để bật/tắt hướng dẫn<br>Khi hướng dẫn hiện, nhấn <it> để bỏ qua","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":244,"translation_vi":"Không dùng chức năng bỏ qua sự kiện","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":245,"translation_vi":"Hiện cảnh báo nếu bị tấn công<br>khi đang mở menu","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":246,"translation_vi":"Không hiện cảnh báo nếu bị tấn công<br>khi đang mở menu","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":247,"translation_vi":"<c3>Đang bị địch tấn công!!","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":248,"translation_vi":"Nhấn START để đóng menu","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":249,"translation_vi":"<c5>Không thể chiến đấu nữa","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":250,"translation_vi":"Âm lượng BGM","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":251,"translation_vi":"Âm lượng SE","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":252,"translation_vi":"Chỉnh âm lượng BGM<br>Mặc định: 3","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":253,"translation_vi":"Chỉnh âm lượng SE<br>Mặc định: 3","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":254,"translation_vi":"Tắt","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":255,"translation_vi":"Nhỏ","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":256,"translation_vi":"Vừa","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":257,"translation_vi":"Lớn","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":258,"translation_vi":"Dùng vật phẩm và gán nút","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":259,"translation_vi":"Đổi các loại trang bị","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":260,"translation_vi":"Học/nâng cấp kỹ năng và gán nút","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":261,"translation_vi":"Tăng chỉ số bằng CP (Character Points)","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":262,"translation_vi":"Xem vị trí hiện tại và bản đồ","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":263,"translation_vi":"Xem tóm tắt cốt truyện và tiến độ nhiệm vụ","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":264,"translation_vi":"Lưu game/cài đặt/thoát game","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":265,"translation_vi":"Dùng vật phẩm và chuyển vào kho","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":266,"translation_vi":"Gán nút vật phẩm dùng trong Pocket","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":267,"translation_vi":"Tăng sức chiến đấu bằng AP (Ability Points)","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":268,"translation_vi":"Gán nút kỹ năng dùng khi chiến đấu","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":269,"translation_vi":"<c2>Đã rút %d tiền","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":270,"translation_vi":"Xem tóm tắt cốt truyện","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":271,"translation_vi":"Xem tiến độ nhiệm vụ","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":272,"translation_vi":"Chọn vật phẩm rồi gán nút","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":273,"translation_vi":"Bạn muốn gán vào nút nào?","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":274,"translation_vi":": ","status":"draft_needs_context","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":275,"translation_vi":" đã được gán","status":"draft_needs_context","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":276,"translation_vi":"Chọn vật phẩm muốn gán","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":277,"translation_vi":": đã bỏ gán vật phẩm","status":"draft_needs_context","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":278,"translation_vi":"Dùng các nút để sử dụng và sắp xếp vật phẩm","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":279,"translation_vi":"Hiệu ứng:","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":280,"translation_vi":"Lên/xuống để chọn chỉ số, trái/phải để tăng giảm CP","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":281,"translation_vi":"Nhấn <ia> để xác nhận phân bổ","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":282,"translation_vi":"Chọn vật phẩm muốn trang bị","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":283,"translation_vi":"Chọn tên cảnh muốn xem","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":284,"translation_vi":"Chọn thuật ngữ muốn xem","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":285,"translation_vi":"Chọn nhiệm vụ muốn xem","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":286,"translation_vi":"<ib> Quay lại danh sách","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":287,"translation_vi":"Nhấn <ia> để chọn kỹ năng muốn thu hồi AP","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":288,"translation_vi":"Muốn thu hồi bao nhiêu điểm?","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":289,"translation_vi":"Không đủ tiền","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":290,"translation_vi":"Nhấn <ia> để chọn kỹ năng và đặt Lv","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":291,"translation_vi":"Kỹ năng không tồn tại","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":292,"translation_vi":": đã đổi Lv","status":"draft_needs_context","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":293,"translation_vi":"Xác nhận trao đổi","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":294,"translation_vi":"Chưa đủ cấp","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":295,"translation_vi":"Không đủ AP","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":296,"translation_vi":"Đã đạt cấp tối đa","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":297,"translation_vi":"Đang ở cấp 0","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":298,"translation_vi":"Đây là kỹ năng tự động,<br>không thể gán","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":299,"translation_vi":"Hãy gán kỹ năng vào các nút","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":300,"translation_vi":"Muốn bỏ gán kỹ năng ở nút nào?","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":301,"translation_vi":": đã bỏ gán kỹ năng","status":"draft_needs_context","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":302,"translation_vi":"Chi tiết","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":303,"translation_vi":"Chọn vật phẩm muốn gửi vào hòm","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":304,"translation_vi":"Chọn vật phẩm muốn lấy ra","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":305,"translation_vi":"Hướng dẫn chiến đấu","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":306,"translation_vi":"Chọn thông tin muốn xem","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":307,"translation_vi":"Lưu ý: với trang bị hiện tại,<br>không thể dùng kỹ năng này","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":308,"translation_vi":"Học kỹ năng","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":309,"translation_vi":"Gán kỹ năng","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":310,"translation_vi":"Xem sự kiện","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":311,"translation_vi":"Lên/xuống để tăng giảm AP (tối đa Lv20)","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":312,"translation_vi":"AP còn lại","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":313,"translation_vi":"Đang hiển thị chỉ số của trang bị hiện tại","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":314,"translation_vi":"Túi đồ","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":315,"translation_vi":"Kho","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":316,"translation_vi":"Hòm","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":317,"translation_vi":"Đang trang bị","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":318,"translation_vi":"Lưu","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":319,"translation_vi":"Về màn hình tiêu đề","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":320,"translation_vi":"Về màn hình tiêu đề sẽ ngắt kết nối","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":321,"translation_vi":"Lưu game/Khi tải lại sẽ bắt đầu từ căn cứ","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":322,"translation_vi":"Thay đổi cài đặt","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":323,"translation_vi":"Thoát game về màn hình tiêu đề","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":324,"translation_vi":"<c3>Nếu chưa lưu game,<br>tiến độ hiện tại sẽ không được lưu.<br>Kết nối khi chơi nhiều người sẽ bị ngắt.","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":325,"translation_vi":"Về màn hình tiêu đề?","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":326,"translation_vi":"Bạn không có<br>vật phẩm nào có thể chọn","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":327,"translation_vi":"Hủy và quay lại từ đầu","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":328,"translation_vi":"Lấy ra","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":329,"translation_vi":"Gửi","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":330,"translation_vi":"Gửi vật phẩm vào hòm của bạn","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":331,"translation_vi":"Lấy vật phẩm từ hòm của bạn","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":332,"translation_vi":"Túi đồ/Kho","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":333,"translation_vi":"Đang trang bị","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":334,"translation_vi":"Trang bị theo thứ tự nhận: 8 món","status":"draft_needs_context","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":335,"translation_vi":"Vật phẩm đang có","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":336,"translation_vi":"Kỹ năng đã học","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":337,"translation_vi":"Danh sách trang bị","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":338,"translation_vi":" đã được sử dụng","status":"draft_needs_context","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":339,"translation_vi":"Hiện không thể dùng vật phẩm này","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":340,"translation_vi":"Khác Class nên không thể trang bị","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":341,"translation_vi":"Chưa đủ Rank<br>nên không thể trang bị","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":342,"translation_vi":"Đây là kỹ năng Rank 2,<br>chưa thể học","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":343,"translation_vi":"Không đủ AP","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":344,"translation_vi":"CP còn lại bằng 0","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":345,"translation_vi":"Cảnh này chưa được mở","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":346,"translation_vi":"Chưa nhận nhiệm vụ này","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":347,"translation_vi":"Thông tin này chưa được mở","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":348,"translation_vi":"Túi đồ và kho đều đầy,<br>không thể lấy ra","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":349,"translation_vi":"<c3>Class đã đạt Rank 2!<br><c1>Có thể học kỹ năng mới","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":350,"translation_vi":"<c3>Class đã đạt Rank 3!<br><c1>Có thể học kỹ năng mới","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":351,"translation_vi":"<c3>Class đã đạt Rank 4!<br><c1>Có thể học kỹ năng mới","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":352,"translation_vi":"Tiền hiện có","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":353,"translation_vi":"Menu đang bị giới hạn chức năng","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":354,"translation_vi":"Số tiền rút","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":355,"translation_vi":"Số tiền gửi","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":356,"translation_vi":"Tiền hiện có　","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":357,"translation_vi":"Hòm","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":358,"translation_vi":"Mục tiêu","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":359,"translation_vi":"Tóm tắt cốt truyện","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":360,"translation_vi":"Chọn sự kiện muốn phát lại","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":361,"translation_vi":"<c3>%s<c1>: vứt <c3>%d<c1> món.<br>Bạn có chắc không?","status":"draft_needs_context","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":362,"translation_vi":"%s<br>đã được bỏ gán nút","status":"draft_needs_context","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":363,"translation_vi":"Bản đồ radar","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":364,"translation_vi":"Nhật ký","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":365,"translation_vi":"Xem địa hình xung quanh bằng radar","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":366,"translation_vi":"Xem toàn bộ khu vực","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":367,"translation_vi":"%s: vật phẩm %s đã gán<br>nay được bỏ gán nút<br><c1>Mỗi loại vật phẩm chỉ được<br>gán một món","status":"draft_needs_context","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/menutxt.dat","index":368,"translation_vi":"Tiếp tục thao tác","status":"translated_draft","origin_overlay":"translations/CP001-menutxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":0,"translation_vi":" ","status":"keep_original","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":1,"translation_vi":"Đổi thành viên","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":2,"translation_vi":"Chiến thuật","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":3,"translation_vi":"Điều trị","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":4,"translation_vi":"Phong cách chiến đấu:","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":5,"translation_vi":"Form:","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":6,"translation_vi":"Đổi nhân vật","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":7,"translation_vi":"Không có thành viên","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":8,"translation_vi":"<d2,1>Danh sách đội","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":9,"translation_vi":"DANH SÁCH NHÂN VẬT","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":10,"translation_vi":"THÀNH VIÊN","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":11,"translation_vi":"Nhấn <ix> để xem kỹ năng","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":12,"translation_vi":"Nhấn <iy> để bỏ thành viên","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":13,"translation_vi":"Nhấn <ix> để ẩn danh sách kỹ năng","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":14,"translation_vi":"Đang chờ","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":15,"translation_vi":"<c2>Phong cách chiến đấu","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":16,"translation_vi":"<c2>Form","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":17,"translation_vi":"<c2>Bộ kỹ năng","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":18,"translation_vi":"Không cần điều trị","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":19,"translation_vi":"Không đủ tiền","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":20,"translation_vi":"Chi phí điều trị:","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":21,"translation_vi":"<c5>Điều kiện sử dụng:<br><c1>Class Rank 2 (Lv10 trở lên)","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":22,"translation_vi":"<c5>Điều kiện sử dụng:<br><c1>Class Rank 3 (Lv20 trở lên)","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":23,"translation_vi":"<c5>Điều kiện sử dụng:<br><c1>Class Rank 4 (Lv30 trở lên)","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":24,"translation_vi":"Địch cứ để tôi lo","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":25,"translation_vi":"Hỗ trợ cứ để tôi lo","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":26,"translation_vi":"Phía sau cứ để tôi lo","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":27,"translation_vi":"Phong cách chiến đấu 04","status":"draft_needs_context","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":28,"translation_vi":"Phong cách chiến đấu<br>chuyên tập trung tiêu diệt địch","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":29,"translation_vi":"Luôn quan sát tình hình để quyết định tấn công hay hỗ trợ.","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":30,"translation_vi":"Chờ ở tuyến sau, quan sát tình hình<br>rồi mới hành động.","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":31,"translation_vi":"Mô tả phong cách chiến đấu 04","status":"draft_needs_context","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":32,"translation_vi":"Standard","status":"draft_needs_context","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":33,"translation_vi":"Attack","status":"draft_needs_context","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":34,"translation_vi":"Support","status":"draft_needs_context","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":35,"translation_vi":"Aggressive","status":"draft_needs_context","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":36,"translation_vi":"Support","status":"draft_needs_context","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":37,"translation_vi":"Balance","status":"draft_needs_context","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":38,"translation_vi":"Earth","status":"draft_needs_context","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":39,"translation_vi":"Ice","status":"draft_needs_context","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":40,"translation_vi":"Standard","status":"draft_needs_context","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":41,"translation_vi":"Lift","status":"draft_needs_context","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":42,"translation_vi":"Attack","status":"draft_needs_context","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":43,"translation_vi":"Aggressive","status":"draft_needs_context","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":44,"translation_vi":"Standard","status":"draft_needs_context","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":45,"translation_vi":"Attack","status":"draft_needs_context","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":46,"translation_vi":"Support","status":"draft_needs_context","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":47,"translation_vi":"Aggressive","status":"draft_needs_context","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":48,"translation_vi":"Standard","status":"draft_needs_context","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":49,"translation_vi":"Poison","status":"draft_needs_context","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":50,"translation_vi":"Weak","status":"draft_needs_context","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":51,"translation_vi":"Aggressive","status":"draft_needs_context","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":52,"translation_vi":"Standard","status":"draft_needs_context","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":53,"translation_vi":"Venom","status":"draft_needs_context","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":54,"translation_vi":"Attack","status":"draft_needs_context","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":55,"translation_vi":"Aggressive","status":"draft_needs_context","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":56,"translation_vi":"Standard","status":"draft_needs_context","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":57,"translation_vi":"Attack","status":"draft_needs_context","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":58,"translation_vi":"Wind","status":"draft_needs_context","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":59,"translation_vi":"Fire","status":"draft_needs_context","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":60,"translation_vi":"Balance","status":"draft_needs_context","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":61,"translation_vi":"Support","status":"draft_needs_context","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":62,"translation_vi":"Power","status":"draft_needs_context","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":63,"translation_vi":"Accel","status":"draft_needs_context","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":64,"translation_vi":"<c5>Tấn công:<c1>Dùng khiên đánh choáng địch,<br>　　　rồi dùng Jump Attack đập xuống.<br><c5>Đặc biệt:<c1>Khiêu khích để thu hút địch.","status":"draft_needs_context","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":65,"translation_vi":"<c5>Tấn công:<c1>Có cả đòn đánh 2 lần và diện rộng,<br>　　　dùng Heavy Attack đập xuống.<br><c5>Đặc biệt:<c1>Uy hiếp, giảm Thủ của địch.","status":"draft_needs_context","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":66,"translation_vi":"<c5>Tấn công:<c1>Dùng khiên đánh choáng địch,<br>　　　rồi tung đòn đẩy lùi.<br><c5>Hỗ trợ:<c1>Tăng HP và SP tối đa của đồng đội.","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":67,"translation_vi":"<c5>Tấn công:<c1>Tung đòn đánh 2 hoặc 3 lần,<br>　　　hất tung địch lên không.<br><c5>Đặc biệt:<c1>Khiêu khích để thu hút địch.","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":68,"translation_vi":"<c5>Tấn công:<c1>Dùng phép nước làm chậm địch,<br>　　　rồi dùng Rock Bolt gây tê liệt.<br><c5>Hỗ trợ:<c1>Hồi HP khi đồng đội gặp nguy.","status":"draft_needs_context","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":69,"translation_vi":"<c5>Tấn công:<c1>Dùng phép nước làm chậm địch,<br>　　　rồi hất tung bằng Earthquake.<br><c5>Hỗ trợ:<c1>Hồi HP khi đồng đội gặp nguy.","status":"draft_needs_context","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":70,"translation_vi":"<c5>Tấn công:<c1>Chủ yếu dùng phép đất<br>　　　gây tê liệt và hóa đá địch.<br><c5>Hỗ trợ:<c1>Khi nguy cấp, hồi HP trong phạm vi.","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":71,"translation_vi":"<c5>Tấn công:<c1>Chủ yếu dùng phép nước,<br>　　　đóng băng, làm chậm và trói chân địch.<br><c5>Hỗ trợ:<c1>Khi nguy cấp, hồi HP trong phạm vi.","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":72,"translation_vi":"<c5>Tấn công:<c1>Tung đòn đánh 2 lần<br>　　　và đòn đẩy lùi mạnh.","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":73,"translation_vi":"<c5>Tấn công:<c1>Đánh 2 lần và tung đòn mạnh<br>　　　để hất địch lên không.","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":74,"translation_vi":"<c5>Tấn công:<c1>Kết hợp đòn hất tung, đập xuống<br>　　　và tung đòn đánh 3 lần.","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":75,"translation_vi":"<c5>Tấn công:<c1>Tung đòn đánh 3 lần mạnh,<br>　　　hất tung địch lên không,<br>　　　rồi tấn công bằng đòn đẩy lùi.","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":76,"translation_vi":"<c5>Tấn công:<c1>Tấn công địch từ xa,<br>　　　đẩy lùi bằng một đòn mạnh.<br>　　　Đồng thời bắn đạn lửa hệ Hỏa.","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":77,"translation_vi":"<c5>Tấn công:<c1>Bắn đạn lửa và đánh đẩy lùi,<br>　　　dùng bom thiêu địch trong phạm vi.<br><c5>Đặc biệt:<c1>Giảm tốc độ di chuyển của địch.","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":78,"translation_vi":"<c5>Đặc biệt:<c1>Đặt bẫy hất tung địch trên mặt đất.<br><c5>Hỗ trợ:<c1>Tăng tốc độ di chuyển đồng đội,<br>　　　đặt bẫy hồi HP khi nguy cấp.","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":79,"translation_vi":"<c5>Tấn công:<c1>Đánh 2 lần và bắn đạn lửa mạnh,<br>　　　đặt bẫy gây choáng địch.<br><c5>Đặc biệt:<c1>Nối chuỗi các đòn đánh của bản thân.","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":80,"translation_vi":"<c5>Tấn công:<c1>Dùng đòn hất tung mạnh<br>　　　và phép bóng tối.<br><c5>Đặc biệt:<c1>Giảm kháng phép của địch.","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":81,"translation_vi":"<c5>Tấn công:<c1>Kết hợp đánh 2 lần, đánh diện rộng<br>　　　và đòn đẩy lùi mạnh.<br><c5>Đặc biệt:<c1>Dùng phép gây độc cho địch.","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":82,"translation_vi":"<c5>Tấn công:<c1>Đánh diện rộng để đẩy lùi địch,<br>　　　rồi hất địch lên không.<br><c5>Đặc biệt:<c1>Gây suy yếu, giảm chỉ số địch.","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":83,"translation_vi":"<c5>Tấn công:<c1>Hất địch bằng đòn đập mạnh,<br>　　　rồi tung đòn đánh 3 lần.<br><c5>Đặc biệt:<c1>Phản lại sát thương nhận vào.","status":"draft_needs_context","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":84,"translation_vi":"<c5>Tấn công:<c1>Tung những đòn có hiệu ứng<br>　　　đập xuống hoặc hất tung.","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":85,"translation_vi":"<c5>Tấn công:<c1>Đánh vòng ra sau gây choáng địch,<br>　　　rồi tung đòn đẩy lùi mạnh.<br><c5>Đặc biệt:<c1>Thêm hiệu ứng độc cho vũ khí.","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":86,"translation_vi":"<c5>Tấn công:<c1>Đánh vòng gây đau đớn cho địch,<br>　　　tung đòn đánh 3 lần và hất tung.","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":87,"translation_vi":"<c5>Tấn công:<c1>Đập địch xuống, đánh 4 lần.<br><c5>Đặc biệt:<c1>Giảm tốc độ di chuyển, ẩn thân<br>　　　rồi tung một đòn cực mạnh.","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":88,"translation_vi":"<c5>Tấn công:<c1>Dùng Fire Bolt hệ Hỏa tấn công,<br>　　　dùng Wind Bolt hệ Phong<br>　　　để đẩy lùi địch.","status":"draft_needs_context","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":89,"translation_vi":"<c5>Tấn công:<c1>Dùng phép lửa phạm vi nhỏ,<br>　　　giáng sét hệ Phong xuống địch,<br>　　　đập địch xuống đất.","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":90,"translation_vi":"<c5>Tấn công:<c1>Chuyên phép gió dễ gây Break,<br>　　　nhắm vào đẩy lùi, hất tung<br>　　　và đập xuống khi Break.","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":91,"translation_vi":"<c5>Tấn công:<c1>Chuyên phép lửa sát thương cao,<br>　　　dùng phép phạm vi rộng<br>　　　quét sạch cả nhóm địch.","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":92,"translation_vi":"<c5>Tấn công:<c1>Dùng đòn hất tung địch lên không,<br>　　　rồi đẩy lùi bằng một đòn mạnh.<br><c5>Hỗ trợ:<c1>Hồi HP khi đồng đội gặp nguy.","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":93,"translation_vi":"<c5>Tấn công:<c1>Đánh 2 lần và dùng phép ánh sáng.<br><c5>Hỗ trợ:<c1>Tăng tốc độ hồi SP cho đồng đội,<br>　　　hồi HP khi gặp nguy.","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":94,"translation_vi":"<c5>Tấn công:<c1>Dùng phép diện rộng giảm kháng phép,<br>　　　đánh 3 lần và đẩy lùi địch.<br><c5>Hỗ trợ:<c1>Tăng Công của đồng đội.","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":95,"translation_vi":"<c5>Tấn công:<c1>Đánh diện rộng 2 lần để đẩy lùi,<br>　　　rồi đánh 3 lần để hất tung.<br><c5>Hỗ trợ:<c1>Tăng tốc độ đánh cho đồng đội.","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":96,"translation_vi":"Class: Battlers","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":97,"translation_vi":"Class: Somas","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":98,"translation_vi":"Class: Kampfs","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":99,"translation_vi":"Class: Gunners","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":100,"translation_vi":"Class: Darks","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":101,"translation_vi":"Class: Kampfs","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":102,"translation_vi":"Class: Somas","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":103,"translation_vi":"Class: Corps","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":104,"translation_vi":"Đội hình","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":105,"translation_vi":"Đổi 2 thành viên đồng hành","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":106,"translation_vi":"Đổi phong cách chiến đấu và Form","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":107,"translation_vi":"Điều trị thành viên bị thương đang chờ","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":108,"translation_vi":"Chọn phong cách chiến đấu (cách hành động)","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":109,"translation_vi":"Chọn Form (bộ kỹ năng)","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":110,"translation_vi":"Chọn thành viên muốn điều trị","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":111,"translation_vi":"Chọn thành viên","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":112,"translation_vi":"Đã điều trị","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":113,"translation_vi":"Đã bỏ thành viên 1","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":114,"translation_vi":"Đã bỏ thành viên 2","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":115,"translation_vi":"<c3>Class đã đạt Rank 2!<br><c1>Có thể chọn Form mới","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":116,"translation_vi":"<c3>Class đã đạt Rank 3!<br><c1>Có thể chọn Form mới","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":117,"translation_vi":"<c3>Class đã đạt Rank 4!<br><c1>Có thể chọn Form mới","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":118,"translation_vi":"Đang chờ","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":119,"translation_vi":"Người chơi điều khiển","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/soltxt.dat","index":120,"translation_vi":"<c3>Đã mở khóa Idea!","status":"translated_draft","origin_overlay":"translations/CP001-soltxt.jsonl"}
+{"resource":"data/menu/systxt.dat","index":0,"translation_vi":" ","status":"keep_original","origin_overlay":"translations/CP001-systxt.jsonl"}
+{"resource":"data/menu/systxt.dat","index":1,"translation_vi":"<c5>【Thưởng phá đảo 1】<br><c3>Có thể chọn Idea<br>khi bắt đầu game mới!","status":"translated_draft","origin_overlay":"translations/CP001-systxt.jsonl"}
+{"resource":"data/menu/systxt.dat","index":2,"translation_vi":"<c5>【Thưởng phá đảo 2】<br><c3>Với dữ liệu đã phá đảo,<br>có thể chọn cốt truyện EX!","status":"translated_draft","origin_overlay":"translations/CP001-systxt.jsonl"}
+{"resource":"data/menu/systxt.dat","index":3,"translation_vi":"<c5>【Thưởng phá đảo 3】<br><c3>Với dữ liệu đã phá đảo,<br>có thể đổi màu nhân vật!","status":"translated_draft","origin_overlay":"translations/CP001-systxt.jsonl"}
+{"resource":"data/menu/systxt.dat","index":4,"translation_vi":"<iw><c3>Đã ngắt kết nối","status":"translated_draft","origin_overlay":"translations/CP001-systxt.jsonl"}
+{"resource":"data/menu/systxt.dat","index":5,"translation_vi":"Lưu dữ liệu đã phá đảo?","status":"translated_draft","origin_overlay":"translations/CP001-systxt.jsonl"}
+{"resource":"data/menu/systxt.dat","index":6,"translation_vi":"Lưu dữ liệu hiện tại?","status":"translated_draft","origin_overlay":"translations/CP001-systxt.jsonl"}
+{"resource":"data/menu/systxt.dat","index":7,"translation_vi":"Đang lưu game","status":"translated_draft","origin_overlay":"translations/CP001-systxt.jsonl"}
+{"resource":"data/menu/systxt.dat","index":8,"translation_vi":"Lưu game thất bại","status":"translated_draft","origin_overlay":"translations/CP001-systxt.jsonl"}
+{"resource":"data/menu/systxt.dat","index":9,"translation_vi":"Bạn chắc chắn không muốn lưu?","status":"translated_draft","origin_overlay":"translations/CP001-systxt.jsonl"}
+{"resource":"data/menu/systxt.dat","index":10,"translation_vi":"Đã lưu game","status":"translated_draft","origin_overlay":"translations/CP001-systxt.jsonl"}
+{"resource":"data/menu/tutotxt.dat","index":0,"translation_vi":" ","status":"keep_original","origin_overlay":"translations/CP001-tutotxt.jsonl"}
+{"resource":"data/menu/tutotxt.dat","index":1,"translation_vi":" <io><c0><d2,1> Xem chỉ số vật phẩm<d0,0><br>　<br><c1>Khi muốn xem hiệu ứng,<br>chỉ số và thông tin vật phẩm,<br>hãy nhấn <ir>.","status":"translated_draft","origin_overlay":"translations/CP001-tutotxt.jsonl"}
+{"resource":"data/menu/tutotxt.dat","index":2,"translation_vi":"　<io><c0><d2,1> Gán vật phẩm vào nút<d0,0><br><br><c1>Chọn vật phẩm ở danh sách bên trái,<br>rồi gán vào từng nút.<br>Có thể gán vào<br>4 nút <ia> <ib> <ix> <iy>.","status":"translated_draft","origin_overlay":"translations/CP001-tutotxt.jsonl"}
+{"resource":"data/menu/tutotxt.dat","index":3,"translation_vi":"<io><c0><d2,1> Cách dùng chế độ Pocket<d0,0><br><br><c1>Khi đóng menu,<br>bạn sẽ trở lại màn hình chơi.<br>Sau đó, nhấn <il> để <c5>chuyển sang<br>[Chế độ Pocket].<c1><br>Nhấn nút đã gán<br>để dùng vật phẩm.","status":"translated_draft","origin_overlay":"translations/CP001-tutotxt.jsonl"}
+{"resource":"data/menu/tutotxt.dat","index":4,"translation_vi":"　<io><c0><d2,1> Tăng chỉ số bằng CP<d0,0><br><br><c1>Giống lúc tạo nhân vật,<br>phân CP vào các chỉ số cơ bản <c5>[Sức mạnh][Ma lực][Thể lực][Khéo léo]<c1><br>để nhân vật mạnh hơn.<br>Đừng quên phát triển<br>Class và kỹ năng<br>song song nhé.","status":"translated_draft","origin_overlay":"translations/CP001-tutotxt.jsonl"}
+{"resource":"data/menu/tutotxt.dat","index":5,"translation_vi":"　　　<io><c0><d2,1> Số bộ kỹ năng<d0,0><br><br><c1>Kỹ năng có thể gán lần lượt vào <ia> <ib> <ix> <iy><br>Mỗi 4 kỹ năng tạo thành<br>1 bộ.<br>Có thể tăng số bộ<br>khi đạt điều kiện nhất định.","status":"translated_draft","origin_overlay":"translations/CP001-tutotxt.jsonl"}
+{"resource":"data/menu/tutotxt.dat","index":6,"translation_vi":"　<io><c0><d2,1> SP (Soma Points)<d0,0><br><br><c1>Mỗi lần dùng kỹ năng,<br>bạn sẽ tiêu hao một lượng SP.<br>Để không cạn SP khi chiến đấu,<br>hãy dùng vật phẩm để hồi nhé.","status":"translated_draft","origin_overlay":"translations/CP001-tutotxt.jsonl"}
+{"resource":"data/menu/tutotxt.dat","index":7,"translation_vi":"　<io><c0><d2,1> 4 nhánh kỹ năng<d0,0><br><br><c1>Kỹ năng được chia thành<br>4 nhánh chính.<br>Tùy vũ khí và cách phát triển,<br>hãy phân AP vào từng kỹ năng<br>để học và nâng cấp.<br>※AP đã phân bổ<br>　vẫn có thể thu hồi.","status":"translated_draft","origin_overlay":"translations/CP001-tutotxt.jsonl"}
+{"resource":"data/menu/tutotxt.dat","index":8,"translation_vi":"　　 <io><c0><d2,1> Class Rank<d0,0><br><br><c1>Mỗi nhân vật có cấp bậc nghề<br>gọi là <c5>[Class Rank]<c1>.<br>Nếu Rank còn thấp, bạn sẽ<br>chưa thể học một số kỹ năng.<br>Hãy tăng Lv nhân vật<br>để nâng Class Rank.","status":"translated_draft","origin_overlay":"translations/CP001-tutotxt.jsonl"}
+{"resource":"data/menu/tutotxt.dat","index":9,"translation_vi":" <io><c0><d2,1> Gán kỹ năng vào nút<d0,0><br><br><c1>Kỹ năng có 2 loại:<br><c5>Loại tự động<c1> có hiệu lực ngay khi học,<br>và loại phải gán vào nút<br>mới dùng được: <c5>loại chủ động<c1>.<br>Sau khi học kỹ năng chủ động,<br>đừng quên gán nút nhé.","status":"translated_draft","origin_overlay":"translations/CP001-tutotxt.jsonl"}
+{"resource":"data/menu/tutotxt.dat","index":10,"translation_vi":"<io><c0><d2,1> Kỹ năng gợi ý cho Battlers<d0,0><br><br><c5>★Vũ khí một tay<br>　<c1>: Heavy Attack<br><c5>★Vũ khí hai tay<br>　<c1>: Air Swing<br><c5>★Song vũ khí<br>　<c1>: Leaping Dual Slash<br><c5>★Fighting Spirit<br>　<c1>: Rage","status":"draft_needs_context","origin_overlay":"translations/CP001-tutotxt.jsonl"}
+{"resource":"data/menu/tutotxt.dat","index":11,"translation_vi":"<io><c0><d2,1> Kỹ năng gợi ý cho Corps<d0,0><br><br><c5>★Vũ khí một tay và khiên<br>　<c1>: Crescent Moon<br><c5>★Giáo<br>　<c1>: Thrust Upper<br><c5>★Phép thánh<br>　<c1>: Holy Bolt<br><c5>★Phép hỗ trợ thánh<br>　<c1>: Heal","status":"draft_needs_context","origin_overlay":"translations/CP001-tutotxt.jsonl"}
+{"resource":"data/menu/tutotxt.dat","index":12,"translation_vi":"<io><c0><d2,1> Kỹ năng gợi ý cho Darks<d0,0><br><br><c5>★Vũ khí hai tay<br>　<c1>: Air Slash<br><c5>★Giáo<br>　<c1>: Upper Spike<br><c5>★Phép bóng tối<br>　<c1>: Dark Bolt<br><c5>★Bí thuật bóng tối<br>　<c1>: Death Chain","status":"draft_needs_context","origin_overlay":"translations/CP001-tutotxt.jsonl"}
+{"resource":"data/menu/tutotxt.dat","index":13,"translation_vi":"<io><c0><d2,1> Kỹ năng gợi ý cho Gunners<d0,0><br><br><c5>★Cung<br>　<c1>: Ice Arrow<br><c5>★Súng<br>　<c1>: Heavy Shot<br><c5>★Bẫy<br>　<c1>: Flame Trap<br><c5>★Survival<br>　<c1>: Bow Mastery hoặc Gun Mastery","status":"draft_needs_context","origin_overlay":"translations/CP001-tutotxt.jsonl"}
+{"resource":"data/menu/tutotxt.dat","index":14,"translation_vi":"<io><c0><d2,1> Kỹ năng gợi ý cho Kampfs<d0,0><br><br><c5>★Võ thuật<br>　<c1>: Low Kick (Combo 1)<br><c5>★Song vũ khí<br>　<c1>: Twin Edge (Combo 1)<br><c5>★Gậy hai tay<br>　<c1>: Double Hit (Combo 1)<br><c5>★Assassination<br>　<c1>: Martial Arts Mastery, Dual Wield Mastery, Staff Mastery...","status":"draft_needs_context","origin_overlay":"translations/CP001-tutotxt.jsonl"}
+{"resource":"data/menu/tutotxt.dat","index":15,"translation_vi":"<io><c0><d2,1> Đặc điểm các hệ phép<d0,0><br><br><c3>★Phép lửa<br>　<c1>: Sát thương cao<br><c3>★Phép nước<br>　<c1>: Hồi HP, giảm tốc độ di chuyển<br><c3>★Phép gió<br>　<c1>: Chuyên gây Break<br><c3>★Phép đất<br>　<c1>: Hiệu ứng bất lợi, gây Break","status":"translated_draft","origin_overlay":"translations/CP001-tutotxt.jsonl"}
+{"resource":"data/menu/tutotxt.dat","index":16,"translation_vi":"　","status":"keep_original","origin_overlay":"translations/CP001-tutotxt.jsonl"}
+{"resource":"data/menu/tutotxt.dat","index":17,"translation_vi":"　　　<io> <c0><d2,1>Trao đổi<d0,0> <br><br><c1>Menu cho phép người chơi<br>trao hoặc nhận vật phẩm<br>và tiền với nhau.","status":"translated_draft","origin_overlay":"translations/CP001-tutotxt.jsonl"}
+{"resource":"data/menu/tutotxt.dat","index":18,"translation_vi":"　<io><c0><d2,1> Cách nhận và trao<d0,0><br><br><c1>Mỗi người chơi có một hòm riêng.<br>Chọn vật phẩm bên trong<br>và lấy ra,<br>thế là nhận xong.<br>Khi muốn trao, hãy gửi vật phẩm<br>vào hòm riêng của mình,<br>rồi nhờ người chơi kia<br>lấy ra nhé.","status":"translated_draft","origin_overlay":"translations/CP001-tutotxt.jsonl"}
+{"resource":"data/menu/tutotxt.dat","index":19,"translation_vi":"　<io><c0><d2,1> Menu đội hình<d0,0><br><br><c1>Có 3 chức năng sau:<br><c5>[Đổi thành viên]<br><c1>Đổi 2 nhân vật cùng chiến đấu.<br><c5>[Chiến thuật]<br><c1>Thiết lập hành động khi chiến đấu.<br><c5>[Điều trị]<br><c1>Điều trị nhân vật có HP về 0,<br>đã rút lui và đang chờ.","status":"translated_draft","origin_overlay":"translations/CP001-tutotxt.jsonl"}

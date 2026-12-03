@@ -1,0 +1,957 @@
+[
+  {
+    "part": "CP001-menutxt",
+    "res": "menu/menutxt.dat",
+    "n": 369,
+    "kh": "447b2126",
+    "th": "f131a473",
+    "sig": "f131a473",
+    "keep": 10,
+    "kept": [
+      [
+        0,
+        "250c8f7f"
+      ],
+      [
+        56,
+        "70eb52e5"
+      ],
+      [
+        57,
+        "67029c76"
+      ],
+      [
+        66,
+        "66d9fa06"
+      ],
+      [
+        67,
+        "3ad53794"
+      ],
+      [
+        84,
+        "40df6274"
+      ],
+      [
+        163,
+        "5ae235e7"
+      ],
+      [
+        165,
+        "7117eedf"
+      ],
+      [
+        220,
+        "340ca71c"
+      ],
+      [
+        221,
+        "370cabd5"
+      ]
+    ],
+    "japanese": [],
+    "token_match": true
+  },
+  {
+    "part": "CP001-soltxt",
+    "res": "menu/soltxt.dat",
+    "n": 121,
+    "kh": "fd45af98",
+    "th": "684685e0",
+    "sig": "684685e0",
+    "keep": 1,
+    "kept": [
+      [
+        0,
+        "250c8f7f"
+      ]
+    ],
+    "japanese": [],
+    "token_match": true
+  },
+  {
+    "part": "CP001-systxt",
+    "res": "menu/systxt.dat",
+    "n": 11,
+    "kh": "aa718d15",
+    "th": "0331f595",
+    "sig": "0331f595",
+    "keep": 1,
+    "kept": [
+      [
+        0,
+        "250c8f7f"
+      ]
+    ],
+    "japanese": [],
+    "token_match": true
+  },
+  {
+    "part": "CP001-tutotxt",
+    "res": "menu/tutotxt.dat",
+    "n": 20,
+    "kh": "ec3b1405",
+    "th": "ba94ba5f",
+    "sig": "ba94ba5f",
+    "keep": 2,
+    "kept": [
+      [
+        0,
+        "250c8f7f"
+      ],
+      [
+        16,
+        "05258d1f"
+      ]
+    ],
+    "japanese": [],
+    "token_match": true
+  },
+  {
+    "part": "CP017-laystr",
+    "res": "layout/jp/laystr.db",
+    "n": 179,
+    "kh": "b431ec33",
+    "th": "5768de4a",
+    "sig": "5768de4a",
+    "keep": 6,
+    "kept": [
+      [
+        2016,
+        "396fde24"
+      ],
+      [
+        2111,
+        "5ae235e7"
+      ],
+      [
+        2659,
+        "40df6274"
+      ],
+      [
+        3564,
+        "610fb36a"
+      ],
+      [
+        3574,
+        "600fb1d7"
+      ],
+      [
+        3594,
+        "5b7a7215"
+      ]
+    ],
+    "japanese": [],
+    "token_match": true
+  },
+  {
+    "part": "CP017-mesys2",
+    "res": "layout/jp/mesys2.db",
+    "n": 4,
+    "kh": "5aa56ad4",
+    "th": "9df9d248",
+    "sig": "9df9d248",
+    "keep": 1,
+    "kept": [
+      [
+        64,
+        "e40c292c"
+      ]
+    ],
+    "japanese": [],
+    "token_match": true
+  },
+  {
+    "part": "CP017-meTutorial",
+    "res": "layout/jp/meTutorial.db",
+    "n": 8,
+    "kh": "2f482b86",
+    "th": "e1ebc7f0",
+    "sig": "e1ebc7f0",
+    "keep": 1,
+    "kept": [
+      [
+        96,
+        "396fde24"
+      ]
+    ],
+    "japanese": [],
+    "token_match": true
+  },
+  {
+    "part": "CP017-sttstr",
+    "res": "layout/jp/sttstr.db",
+    "n": 56,
+    "kh": "5ebfc156",
+    "th": "b5f522da",
+    "sig": "b5f522da",
+    "keep": 1,
+    "kept": [
+      [
+        288,
+        "396fde24"
+      ]
+    ],
+    "japanese": [],
+    "token_match": true
+  },
+  {
+    "part": "CP017-titSinario",
+    "res": "layout/jp/titSinario.db",
+    "n": 143,
+    "kh": "d709f6e2",
+    "th": "fc1b056c",
+    "sig": "fc1b056c",
+    "keep": 143,
+    "kept": [
+      [
+        656,
+        "396fde24"
+      ],
+      [
+        661,
+        "280c9438"
+      ],
+      [
+        663,
+        "29738423"
+      ],
+      [
+        672,
+        "2a7385b6"
+      ],
+      [
+        681,
+        "2b738749"
+      ],
+      [
+        690,
+        "2c7388dc"
+      ],
+      [
+        699,
+        "4d37c57a"
+      ],
+      [
+        708,
+        "4c37c3e7"
+      ],
+      [
+        717,
+        "4b37c254"
+      ],
+      [
+        726,
+        "4a37c0c1"
+      ],
+      [
+        735,
+        "4937bf2e"
+      ],
+      [
+        744,
+        "4837bd9b"
+      ],
+      [
+        753,
+        "4737bc08"
+      ],
+      [
+        762,
+        "4637ba75"
+      ],
+      [
+        771,
+        "4537b8e2"
+      ],
+      [
+        780,
+        "48357f04"
+      ],
+      [
+        789,
+        "49358097"
+      ],
+      [
+        798,
+        "4a35822a"
+      ],
+      [
+        807,
+        "4b3583bd"
+      ],
+      [
+        816,
+        "443578b8"
+      ],
+      [
+        825,
+        "45357a4b"
+      ],
+      [
+        834,
+        "46357bde"
+      ],
+      [
+        843,
+        "47357d71"
+      ],
+      [
+        852,
+        "4035726c"
+      ],
+      [
+        861,
+        "413573ff"
+      ],
+      [
+        870,
+        "ba3cee3f"
+      ],
+      [
+        879,
+        "b93cecac"
+      ],
+      [
+        888,
+        "bc3cf165"
+      ],
+      [
+        897,
+        "bb3cefd2"
+      ],
+      [
+        906,
+        "5220c271"
+      ],
+      [
+        915,
+        "4f20bdb8"
+      ],
+      [
+        924,
+        "5020bf4b"
+      ],
+      [
+        933,
+        "5520c72a"
+      ],
+      [
+        942,
+        "5620c8bd"
+      ],
+      [
+        951,
+        "5320c404"
+      ],
+      [
+        960,
+        "5420c597"
+      ],
+      [
+        969,
+        "4920b446"
+      ],
+      [
+        978,
+        "4a20b5d9"
+      ],
+      [
+        987,
+        "572308e7"
+      ],
+      [
+        996,
+        "56230754"
+      ],
+      [
+        1005,
+        "59230c0d"
+      ],
+      [
+        1014,
+        "58230a7a"
+      ],
+      [
+        1023,
+        "5323029b"
+      ],
+      [
+        1032,
+        "52230108"
+      ],
+      [
+        1041,
+        "552305c1"
+      ],
+      [
+        1050,
+        "5423042e"
+      ],
+      [
+        1059,
+        "5dc1b470"
+      ],
+      [
+        1068,
+        "60c1b929"
+      ],
+      [
+        1077,
+        "5fc1b796"
+      ],
+      [
+        1086,
+        "62c1bc4f"
+      ],
+      [
+        1095,
+        "61c1babc"
+      ],
+      [
+        1104,
+        "64c1bf75"
+      ],
+      [
+        1113,
+        "63c1bde2"
+      ],
+      [
+        1122,
+        "66c1c29b"
+      ],
+      [
+        1131,
+        "65c1c108"
+      ],
+      [
+        1140,
+        "78bfa05a"
+      ],
+      [
+        1149,
+        "79bfa1ed"
+      ],
+      [
+        1158,
+        "76bf9d34"
+      ],
+      [
+        1167,
+        "77bf9ec7"
+      ],
+      [
+        1176,
+        "74bf9a0e"
+      ],
+      [
+        1185,
+        "0f018c67"
+      ],
+      [
+        1194,
+        "10018dfa"
+      ],
+      [
+        1203,
+        "11018f8d"
+      ],
+      [
+        1212,
+        "0a018488"
+      ],
+      [
+        1221,
+        "0b01861b"
+      ],
+      [
+        1230,
+        "0c0187ae"
+      ],
+      [
+        1239,
+        "0d018941"
+      ],
+      [
+        1248,
+        "06017e3c"
+      ],
+      [
+        1257,
+        "07017fcf"
+      ],
+      [
+        1266,
+        "1403d2dd"
+      ],
+      [
+        1275,
+        "1303d14a"
+      ],
+      [
+        1284,
+        "1203cfb7"
+      ],
+      [
+        1293,
+        "1103ce24"
+      ],
+      [
+        1302,
+        "1003cc91"
+      ],
+      [
+        1311,
+        "0f03cafe"
+      ],
+      [
+        1320,
+        "0e03c96b"
+      ],
+      [
+        1329,
+        "0d03c7d8"
+      ],
+      [
+        1338,
+        "0c03c645"
+      ],
+      [
+        1347,
+        "0b03c4b2"
+      ],
+      [
+        1356,
+        "7a06b206"
+      ],
+      [
+        1365,
+        "7b06b399"
+      ],
+      [
+        1374,
+        "7806aee0"
+      ],
+      [
+        1383,
+        "7906b073"
+      ],
+      [
+        1392,
+        "aefdcf3e"
+      ],
+      [
+        1401,
+        "adfdcdab"
+      ],
+      [
+        1410,
+        "acfdcc18"
+      ],
+      [
+        1419,
+        "b3fdd71d"
+      ],
+      [
+        1428,
+        "b2fdd58a"
+      ],
+      [
+        1437,
+        "b1fdd3f7"
+      ],
+      [
+        1446,
+        "b0fdd264"
+      ],
+      [
+        1455,
+        "a7fdc439"
+      ],
+      [
+        1464,
+        "a6fdc2a6"
+      ],
+      [
+        1473,
+        "a9fb88c8"
+      ],
+      [
+        1482,
+        "aafb8a5b"
+      ],
+      [
+        1491,
+        "abfb8bee"
+      ],
+      [
+        1500,
+        "acfb8d81"
+      ],
+      [
+        1509,
+        "adfb8f14"
+      ],
+      [
+        1518,
+        "aefb90a7"
+      ],
+      [
+        1527,
+        "affb923a"
+      ],
+      [
+        1536,
+        "b0fb93cd"
+      ],
+      [
+        1545,
+        "a1fb7c30"
+      ],
+      [
+        1554,
+        "79eb1115"
+      ],
+      [
+        1563,
+        "76eb0c5c"
+      ],
+      [
+        1572,
+        "77eb0def"
+      ],
+      [
+        1581,
+        "74eb0936"
+      ],
+      [
+        1590,
+        "75eb0ac9"
+      ],
+      [
+        1599,
+        "72eb0610"
+      ],
+      [
+        1608,
+        "73eb07a3"
+      ],
+      [
+        1617,
+        "80eb1c1a"
+      ],
+      [
+        1626,
+        "81eb1dad"
+      ],
+      [
+        1635,
+        "7eed578b"
+      ],
+      [
+        1644,
+        "7ded55f8"
+      ],
+      [
+        1653,
+        "80ed5ab1"
+      ],
+      [
+        1662,
+        "7fed591e"
+      ],
+      [
+        1671,
+        "82ed5dd7"
+      ],
+      [
+        1680,
+        "81ed5c44"
+      ],
+      [
+        1689,
+        "84ed60fd"
+      ],
+      [
+        1698,
+        "83ed5f6a"
+      ],
+      [
+        1707,
+        "76ed4af3"
+      ],
+      [
+        1716,
+        "75ed4960"
+      ],
+      [
+        1725,
+        "ece5b5f0"
+      ],
+      [
+        1734,
+        "ede5b783"
+      ],
+      [
+        1743,
+        "eee5b916"
+      ],
+      [
+        1752,
+        "efe5baa9"
+      ],
+      [
+        1761,
+        "06b44bc2"
+      ],
+      [
+        1767,
+        "b6bd1faf"
+      ],
+      [
+        1775,
+        "b7bd2142"
+      ],
+      [
+        1783,
+        "b8bd22d5"
+      ],
+      [
+        1791,
+        "b1bd17d0"
+      ],
+      [
+        1799,
+        "b2bd1963"
+      ],
+      [
+        1807,
+        "b3bd1af6"
+      ],
+      [
+        1815,
+        "f6258d9c"
+      ],
+      [
+        1823,
+        "f9259255"
+      ],
+      [
+        1831,
+        "f82590c2"
+      ],
+      [
+        1839,
+        "f32588e3"
+      ],
+      [
+        1847,
+        "f2258750"
+      ],
+      [
+        1855,
+        "f5258c09"
+      ],
+      [
+        1863,
+        "6a83d21d"
+      ],
+      [
+        1871,
+        "6783cd64"
+      ],
+      [
+        1879,
+        "6883cef7"
+      ],
+      [
+        1887,
+        "6583ca3e"
+      ],
+      [
+        1895,
+        "6683cbd1"
+      ],
+      [
+        1903,
+        "6383c718"
+      ]
+    ],
+    "japanese": [],
+    "token_match": true
+  },
+  {
+    "part": "CP017-titstr",
+    "res": "layout/jp/titstr.db",
+    "n": 178,
+    "kh": "4167a34c",
+    "th": "3d7a8c92",
+    "sig": "3d7a8c92",
+    "keep": 15,
+    "kept": [
+      [
+        1856,
+        "396fde24"
+      ],
+      [
+        2102,
+        "634e6b00"
+      ],
+      [
+        2169,
+        "70eb52e5"
+      ],
+      [
+        2172,
+        "67029c76"
+      ],
+      [
+        2197,
+        "c980ea00"
+      ],
+      [
+        2365,
+        "16450160"
+      ],
+      [
+        2533,
+        "aa604dae"
+      ],
+      [
+        2610,
+        "a36b311a"
+      ],
+      [
+        3655,
+        "af5d2853"
+      ],
+      [
+        3676,
+        "a208a958"
+      ],
+      [
+        3924,
+        "2acc2408"
+      ],
+      [
+        4786,
+        "3beb5ca4"
+      ],
+      [
+        4879,
+        "c9998587"
+      ],
+      [
+        4883,
+        "33ff723c"
+      ],
+      [
+        7010,
+        "40df6274"
+      ]
+    ],
+    "japanese": [
+      [
+        4094,
+        "<c3>【Sức mạnh】<c1>\nTăng sát thương\ncận chiến bằng vũ khí\nnhư kiếm và rìu.\n<c5>Class cần Sức mạnh<c1>\n・Battlers・Darks\n・Corps・Kampfs"
+      ],
+      [
+        4235,
+        "<c3>【Ma lực】<c1>\nTăng sát thương\ncủa đòn phép\nvà SP tối đa.\n<c5>Class cần Ma lực<c1>\n・Corps・Darks\n・Gunners・Somas"
+      ],
+      [
+        4368,
+        "<c3>【Thể lực】<c1>\nTăng HP tối đa\nvà Thủ, giúp\nkhó bị Break hơn.\n<c5>Class cần Thể lực<c1>\n・Battlers・Corps\n・Darks・Kampfs"
+      ],
+      [
+        4507,
+        "<c3>【Khéo léo】<c1>\nTăng sát thương tầm xa\ncủa cung, súng, cùng\nChính xác và Né tránh.\n<c5>Class cần Khéo léo<c1>\n・Gunners"
+      ],
+      [
+        7017,
+        "<c3>【Battlers】\n<c5>Đặc điểm Class:<c1>\n・HP cao nhất,\n　giỏi cận chiến,\n　là Class đa năng.\n・Học kỹ năng\n　tăng cường bản thân."
+      ],
+      [
+        7146,
+        "<c3>【Corps】\n<c5>Đặc điểm Class:<c1>\n・Dùng được kỹ năng khiên,\n　cân bằng giữa\n　tấn công và phòng thủ.\n・Dùng phép ánh sáng\n　hỗ trợ đồng đội."
+      ],
+      [
+        7287,
+        "<c3>【Darks】\n<c5>Đặc điểm Class:<c1>\n・Dùng phép bóng tối\n　để tấn công, làm yếu địch.\n・Tiêu hao HP bản thân\n　để tung đòn uy lực,\n　đồng thời có thể hồi phục."
+      ],
+      [
+        7428,
+        "<c3>【Gunners】\n<c5>Đặc điểm Class:<c1>\n・Giỏi tấn công từ xa.\n・Học cách đặt bẫy\n　và gây trạng thái bất lợi.\n・Đảm nhiệm linh hoạt\n　tấn công và hỗ trợ."
+      ],
+      [
+        7563,
+        "<c3>【Kampfs】\n<c5>Đặc điểm Class:<c1>\n・Tấn công cận chiến\n　với sức sát thương cao.\n・Dùng Combo đặc trưng\n　của Class để tạo ra\n　nhiều đòn đánh uy lực."
+      ],
+      [
+        7700,
+        "<c3>【Somas】\n<c5>Đặc điểm Class:<c1>\n・Bậc thầy phép thuật.\n　Điều khiển phép 4 hệ.\n・Tấn công diện rộng\n　để quét sạch địch."
+      ],
+      [
+        7825,
+        "<c3>【Vũ khí một tay】<c1>\n<c5>Loại vũ khí:<c1>\n3 loại: kiếm, rìu, chùy\n<c5>Đặc điểm:<c1>\n・Trang bị cùng khiên,\n　cân bằng công thủ,\n　chiến đấu ổn định."
+      ],
+      [
+        7965,
+        "<c3>【Vũ khí hai tay】<c1>\n<c5>Loại vũ khí:<c1>\n3 loại: đại kiếm, đại rìu, đại búa\n<c5>Đặc điểm:<c1>\n・Tốc đánh chậm nhưng\n　mỗi đòn rất mạnh.\n・Phạm vi đánh rộng."
+      ],
+      [
+        8105,
+        "<c3>【Giáo】<c1>\n<c5>Loại vũ khí:<c1>\n2 loại: Lance, Spear\n<c5>Đặc điểm:<c1>\n・So với vũ khí khác,\n　tầm đánh xa hơn.\n・Phạm vi đánh rộng."
+      ],
+      [
+        8229,
+        "<c3>【Gậy hai tay】<c1>\n<c5>Đặc điểm:<c1>\n・Tầm đánh xa,\n　Công khá cao.\n・Vũ khí dạng đánh\n　cân bằng nhiều mặt."
+      ],
+      [
+        8337,
+        "<c3>【Trượng】<c1>\n<c5>Đặc điểm:<c1>\n・Thường có hiệu ứng\n　tăng khả năng phép thuật\n　và tăng kháng\n　thuộc tính."
+      ],
+      [
+        8441,
+        "<c3>【Song vũ khí】<c1>\n<c5>Loại vũ khí:<c1>\n2 loại: kiếm, rìu\n<c5>Đặc điểm:<c1>\n・Công thấp nhưng\n　ra đòn rất nhanh.\n・Trang bị riêng từng tay."
+      ],
+      [
+        8571,
+        "<c3>【Võ thuật】<c1>\n<c5>Loại vũ khí:<c1>\nKnuckle, Katar,\nBaghnakh (3 loại)\n<c5>Đặc điểm:<c1>\n・Tầm ngắn nhưng mạnh.\n・Trang bị riêng từng tay."
+      ],
+      [
+        8703,
+        "<c3>【Cung】<c1>\n<c5>Đặc điểm:<c1>\n・Tấn công từ xa.\n・Công thấp.\n・Dùng được nhiều loại\n　mũi tên thuộc tính."
+      ],
+      [
+        8813,
+        "<c3>【Súng】<c1>\n<c5>Đặc điểm:<c1>\n・Tấn công từ xa.\n・Mạnh hơn cung.\n・Dùng được kỹ năng\n　gây trạng thái bất lợi\n　cho kẻ địch."
+      ],
+      [
+        8942,
+        "<c3>【Vũ khí sở trường】<c1>\n・Vũ khí một tay・hai tay\n・Song vũ khí\n<c5>Đặc điểm vũ khí:<c1>\nHọc được 3 nhóm kỹ năng\nvũ khí, có thể chiến đấu\ntheo nhiều phong cách."
+      ],
+      [
+        9072,
+        "<c3>【Vũ khí sở trường】<c1>\n・Vũ khí một tay\n・Giáo\n<c5>Đặc điểm vũ khí:<c1>\nKhác các Class khác,\nvũ khí một tay có thể học\nkỹ năng chủ yếu dùng khiên."
+      ],
+      [
+        9181,
+        "<c3>【Vũ khí sở trường】<c1>\n・Vũ khí hai tay\n・Giáo\n<c5>Đặc điểm vũ khí:<c1>\nHọc nhiều kỹ năng\nthiên về tấn công,\ntiêu hao cả HP bản thân."
+      ],
+      [
+        9282,
+        "<c3>【Vũ khí sở trường】<c1>\n・Cung\n・Súng\n<c5>Đặc điểm vũ khí:<c1>\nDù cùng là vũ khí tầm xa,\ntác dụng của kỹ năng\nhọc được hoàn toàn khác."
+      ],
+      [
+        9385,
+        "<c3>【Vũ khí sở trường】<c1>\n・Song vũ khí・Võ thuật\n・Gậy hai tay\n<c5>Đặc điểm vũ khí:<c1>\nCombo có thể kích hoạt\nsẽ thay đổi tùy theo\nvũ khí sở trường đang dùng."
+      ],
+      [
+        9506,
+        "<c3>【Vũ khí sở trường】<c1>\n・Trượng\n<c5>Đặc điểm vũ khí:<c1>\nVẫn có thể dùng phép\nkhi trang bị vũ khí khác,\nnhưng trượng mang lại\nlợi ích cho phép thuật."
+      ]
+    ],
+    "token_match": true
+  }
+]
