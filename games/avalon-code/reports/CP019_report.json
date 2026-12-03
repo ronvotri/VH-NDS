@@ -1,0 +1,423 @@
+{
+  "source_sha256": "7921aec2a8c4b2851a81ce1defb0826c4870cd181441550c0f38621392b5826b",
+  "prior_overlay_sha256": "56069898b61c0850e0795331d14d3be074f2562fbfa1f6565a788236e64f46e0",
+  "new": 255,
+  "distinct_new_source": 221,
+  "source_segments_examined": 319,
+  "retained_not_translated": 64,
+  "retained_by_reason": {
+    "speaker_label": 56,
+    "punctuation": 2,
+    "blank": 6
+  },
+  "deferred": 0,
+  "same_id_source_translation_in_prior": 84,
+  "explicit_reviewed_pairs": 25,
+  "old_revised": 0,
+  "total_draft_translated": 13841,
+  "total_segments": 31208,
+  "by_resource": {
+    "fm19_00_00.msd": {
+      "source_segments": 70,
+      "new": 54,
+      "retained": 16
+    },
+    "fm19_13_00.msd": {
+      "source_segments": 38,
+      "new": 25,
+      "retained": 13
+    },
+    "fm19_22_00.msd": {
+      "source_segments": 2,
+      "new": 2,
+      "retained": 0
+    },
+    "fm19_24_00.msd": {
+      "source_segments": 43,
+      "new": 28,
+      "retained": 15
+    },
+    "fm19_25_00.msd": {
+      "source_segments": 38,
+      "new": 25,
+      "retained": 13
+    },
+    "fm20_00_00.msd": {
+      "source_segments": 5,
+      "new": 3,
+      "retained": 2
+    },
+    "fm21_00_00.msd": {
+      "source_segments": 4,
+      "new": 4,
+      "retained": 0
+    },
+    "fm21_01_00.msd": {
+      "source_segments": 20,
+      "new": 15,
+      "retained": 5
+    },
+    "fm21_02_00.msd": {
+      "source_segments": 5,
+      "new": 5,
+      "retained": 0
+    },
+    "fm22_00_00.msd": {
+      "source_segments": 3,
+      "new": 3,
+      "retained": 0
+    },
+    "fm22_01_00.msd": {
+      "source_segments": 4,
+      "new": 4,
+      "retained": 0
+    },
+    "fm22_02_00.msd": {
+      "source_segments": 3,
+      "new": 3,
+      "retained": 0
+    },
+    "fm23_00_00.msd": {
+      "source_segments": 3,
+      "new": 3,
+      "retained": 0
+    },
+    "fm23_01_00.msd": {
+      "source_segments": 3,
+      "new": 3,
+      "retained": 0
+    },
+    "fm23_02_00.msd": {
+      "source_segments": 3,
+      "new": 3,
+      "retained": 0
+    },
+    "fm23_03_00.msd": {
+      "source_segments": 3,
+      "new": 3,
+      "retained": 0
+    },
+    "fm23_04_00.msd": {
+      "source_segments": 3,
+      "new": 3,
+      "retained": 0
+    },
+    "fm23_05_00.msd": {
+      "source_segments": 3,
+      "new": 3,
+      "retained": 0
+    },
+    "fm23_06_00.msd": {
+      "source_segments": 3,
+      "new": 3,
+      "retained": 0
+    },
+    "fm23_07_00.msd": {
+      "source_segments": 5,
+      "new": 5,
+      "retained": 0
+    },
+    "fm23_08_00.msd": {
+      "source_segments": 3,
+      "new": 3,
+      "retained": 0
+    },
+    "fm23_09_00.msd": {
+      "source_segments": 5,
+      "new": 5,
+      "retained": 0
+    },
+    "fm23_10_00.msd": {
+      "source_segments": 3,
+      "new": 3,
+      "retained": 0
+    },
+    "fm23_11_00.msd": {
+      "source_segments": 3,
+      "new": 3,
+      "retained": 0
+    },
+    "fm23_12_00.msd": {
+      "source_segments": 5,
+      "new": 5,
+      "retained": 0
+    },
+    "fm23_13_00.msd": {
+      "source_segments": 3,
+      "new": 3,
+      "retained": 0
+    },
+    "fm23_14_00.msd": {
+      "source_segments": 3,
+      "new": 3,
+      "retained": 0
+    },
+    "fm23_15_00.msd": {
+      "source_segments": 4,
+      "new": 4,
+      "retained": 0
+    },
+    "fm23_16_00.msd": {
+      "source_segments": 3,
+      "new": 3,
+      "retained": 0
+    },
+    "fm23_17_00.msd": {
+      "source_segments": 4,
+      "new": 4,
+      "retained": 0
+    },
+    "fm23_18_00.msd": {
+      "source_segments": 5,
+      "new": 5,
+      "retained": 0
+    },
+    "fm23_19_00.msd": {
+      "source_segments": 3,
+      "new": 3,
+      "retained": 0
+    },
+    "fm23_20_00.msd": {
+      "source_segments": 3,
+      "new": 3,
+      "retained": 0
+    },
+    "fm24_00_00.msd": {
+      "source_segments": 3,
+      "new": 3,
+      "retained": 0
+    },
+    "fm24_01_00.msd": {
+      "source_segments": 4,
+      "new": 4,
+      "retained": 0
+    },
+    "fm24_02_00.msd": {
+      "source_segments": 4,
+      "new": 4,
+      "retained": 0
+    }
+  },
+  "checks": [
+    "source/prior SHA-256",
+    "compound key uniqueness",
+    "no overlap with CP001-018",
+    "metadata and source unchanged",
+    "NFC",
+    "known tokens, numbers, LF/CR, parentheses, per-line trailing spaces, Japanese punctuation",
+    "exact source and label comparison of two Olly replay resources",
+    "prior entries unchanged"
+  ],
+  "runtime_tested": false,
+  "context_limits": [
+    "All 36 nonempty fm19-fm24 resources read; explicit per-ordinal translation.",
+    "Rempo speaker ambiguity recorded; two new entries use source label, older entry unchanged.",
+    "35 prior Japanese deferred rows, 1922 map/gimmick entries and 15 hints still pending context; no ROM/font/importer tests."
+  ],
+  "needs_runtime": [
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm19_00_00.msd",
+      "ordinal": 18,
+      "note": "Confirm loss branch and subsequent deception."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm19_00_00.msd",
+      "ordinal": 22,
+      "note": "Preserve original trailing space."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm19_00_00.msd",
+      "ordinal": 35,
+      "note": "Check meaning of real value in final scene."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm19_00_00.msd",
+      "ordinal": 44,
+      "note": "Verify Book recovery notification."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm19_00_00.msd",
+      "ordinal": 45,
+      "note": "Verify Map Warp unlock."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm19_00_00.msd",
+      "ordinal": 46,
+      "note": "Verify MP cost and touch input."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm19_00_00.msd",
+      "ordinal": 47,
+      "note": "Verify missing map restriction."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm19_00_00.msd",
+      "ordinal": 55,
+      "note": "Preserve possible resurrection, not guarantee."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm19_13_00.msd",
+      "ordinal": 18,
+      "note": "Source speaker label is Rempo; rendered ba/toi rather than prior ta/nguoi. Verify actual speaker and revisit CP012 ordinal 18 if needed."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm19_13_00.msd",
+      "ordinal": 21,
+      "note": "Preserve Desert's Curse spelling."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm19_13_00.msd",
+      "ordinal": 34,
+      "note": "Verify Spirit water vulnerability."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm19_24_00.msd",
+      "ordinal": 5,
+      "note": "Ur refers to blindness and sensing; verify branch."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm19_24_00.msd",
+      "ordinal": 6,
+      "note": "Keep Chosen One established translation."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm19_24_00.msd",
+      "ordinal": 12,
+      "note": "Keep Site of Cyril and Ancients names."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm19_24_00.msd",
+      "ordinal": 31,
+      "note": "Confirm Great Spear scene."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm19_24_00.msd",
+      "ordinal": 42,
+      "note": "Preserve Lightning Spirit label."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm19_25_00.msd",
+      "ordinal": 18,
+      "note": "Source speaker label is Rempo; rendered ba/toi rather than prior ta/nguoi. Verify actual speaker."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm19_25_00.msd",
+      "ordinal": 21,
+      "note": "Preserve Desert's Curse spelling."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm19_25_00.msd",
+      "ordinal": 34,
+      "note": "Verify Spirit water vulnerability."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm21_00_00.msd",
+      "ordinal": 0,
+      "note": "Preserve triangle clue."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm21_00_00.msd",
+      "ordinal": 1,
+      "note": "Preserve center clue."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm21_00_00.msd",
+      "ordinal": 2,
+      "note": "Preserve incomplete look-into clue."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm21_01_00.msd",
+      "ordinal": 14,
+      "note": "Verify minigame exit condition."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm21_01_00.msd",
+      "ordinal": 17,
+      "note": "Verify Ice Bolt Metalize requirement."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm21_01_00.msd",
+      "ordinal": 18,
+      "note": "Verify upgraded Ice Bolt inscription."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm21_01_00.msd",
+      "ordinal": 19,
+      "note": "Verify current mechanic."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm22_01_00.msd",
+      "ordinal": 2,
+      "note": "Verify Iron Beak Metalize requirement."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm23_06_00.msd",
+      "ordinal": 0,
+      "note": "Preserve Southeast and 2 brothers."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm23_06_00.msd",
+      "ordinal": 1,
+      "note": "Preserve Northwest."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm23_06_00.msd",
+      "ordinal": 2,
+      "note": "Preserve desert brothers riddle."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm23_08_00.msd",
+      "ordinal": 0,
+      "note": "Preserve local belief, not confirmed dragon identity."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm23_16_00.msd",
+      "ordinal": 0,
+      "note": "Duke of Cactus kept as source title; verify displayed label."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm23_16_00.msd",
+      "ordinal": 1,
+      "note": "Duke of Cactus kept as source title."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm23_16_00.msd",
+      "ordinal": 2,
+      "note": "Cactus Noble kept as source title."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm23_17_00.msd",
+      "ordinal": 0,
+      "note": "Keep Throwing Star and eastern origin; verify exact item label."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm23_17_00.msd",
+      "ordinal": 1,
+      "note": "Verify upgrade inscription."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm23_18_00.msd",
+      "ordinal": 0,
+      "note": "Sand-squirrel treated as descriptive animal name, verify official terminology."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm24_01_00.msd",
+      "ordinal": 0,
+      "note": "Verify Aegis Metalize requirement."
+    },
+    {
+      "resource": "MESSAGE/scenario_message_N.mass::fm24_01_00.msd",
+      "ordinal": 1,
+      "note": "Verify Aegis upgrade inscription."
+    }
+  ],
+  "sha256": {
+    "CP019_combined_overlay.jsonl": "63c7e5e99a71faad1004b3d8418d3b6136d52d4677756ee5dcc0e1106280f2b4",
+    "CP019_deferred.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "CP019_new.jsonl": "e957d1476f8457788a3bf2b9e26d4bb4c606534128dd916b2693b2b02a71d9d9",
+    "CP019_patch.jsonl": "a17ccc5a5b42061c6070b1224e81cb277e6bd49f18abf62aaae75ff5d58d0432",
+    "CP019_patch.jsonl.xz.b64": "6d79a562f85c7143eba2003b1521c7d3f3e7a0aba6eec11bb1db65b46882c728",
+    "CP019_retained.jsonl": "e8976c769c3f3683b4e51de0017728dedc4b17c58a36b1bd289399ca28474c3d",
+    "CP019_review_ledger.jsonl": "fd472e818b5dbc9e578d3cd25706992bf6ebdcf298c5d0c0d04bd1951797d984"
+  }
+}
