@@ -1,0 +1,32 @@
+[
+  {
+    "name": "menu/evtview.dat",
+    "n": 142,
+    "kh": "bc86c9e4",
+    "th": "1bc858ca"
+  },
+  {
+    "name": "menu/locamap.dat",
+    "n": 53,
+    "kh": "5b6b99b2",
+    "th": "e5c1f63a"
+  },
+  {
+    "name": "menu/questlog.dat",
+    "n": 237,
+    "kh": "8fb964f3",
+    "th": "e96eee07"
+  },
+  {
+    "name": "menu/subquest.dat",
+    "n": 60,
+    "kh": "bd4265e2",
+    "th": "26304cc6"
+  },
+  {
+    "name": "menu/tuto/tuto.dat",
+    "n": 57,
+    "kh": "89da1aad",
+    "th": "2e9bed8d"
+  }
+]
