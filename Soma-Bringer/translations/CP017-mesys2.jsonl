@@ -1,0 +1,4 @@
+{"resource":"data/layout/jp/mesys2.db","group":"db_text_pool","pool_index":0,"offset":64,"translation_vi":"a","status":"keep_original"}
+{"resource":"data/layout/jp/mesys2.db","group":"db_text_pool","pool_index":1,"offset":66,"translation_vi":"Có\nKhông","status":"draft_needs_context"}
+{"resource":"data/layout/jp/mesys2.db","group":"db_text_pool","pool_index":2,"offset":78,"translation_vi":"Quay lại tầng trước?","status":"draft_needs_context"}
+{"resource":"data/layout/jp/mesys2.db","group":"db_text_pool","pool_index":3,"offset":101,"translation_vi":"Đi tiếp đến tầng sau?","status":"draft_needs_context"}
