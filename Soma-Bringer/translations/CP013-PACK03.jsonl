@@ -1,0 +1,173 @@
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":5104,"translation_vi":"Fire Bolt","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":5119,"translation_vi":"Bắn quả cầu lửa.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":5136,"translation_vi":"Flame Burst","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":5153,"translation_vi":"Bắn đạn lửa phát nổ khi chạm đất, gây sát thương\r\ncho địch xung quanh.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":5214,"translation_vi":"Fire Wall","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":5231,"translation_vi":"Tạo các cột lửa trong vùng chỉ định,\r\ngây sát thương liên tục lên địch chạm phải.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":5302,"translation_vi":"Magma Quake","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":5317,"translation_vi":"Tạo khe nứt lao về phía địch,\r\nphun lửa dọc đường đi.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":5376,"translation_vi":"Meteor Rain","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":5389,"translation_vi":"Gọi mưa thiên thạch xuống vùng chỉ định.\r\nHồi chiêu 10 giây","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":5434,"translation_vi":"Mulciber","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":5445,"translation_vi":"Phép cổ đại tạo một vụ nổ lớn rung chuyển mặt đất\r\ntrong vùng chỉ định.\r\nHồi chiêu 2 phút　Không thể dùng đồng thời các phép cổ đại","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":5541,"translation_vi":"Fire Breath","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":5556,"translation_vi":"Phun lửa về phía trước.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":5577,"translation_vi":"Ice Bolt","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":5590,"translation_vi":"Bắn quả cầu băng, gây sát thương và hiệu ứng Snare\r\nlàm giảm tốc di chuyển.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":5655,"translation_vi":"Water Laser","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":5672,"translation_vi":"Bắn tia nước xuyên qua địch, gây sát thương.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":5711,"translation_vi":"Bubble Bomb","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":5722,"translation_vi":"Bắn đạn nước phát nổ khi chạm đất, gây sát thương và hiệu ứng Snare làm giảm tốc di chuyển của địch xung quanh.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":5811,"translation_vi":"Ice Crush","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":5828,"translation_vi":"Tạo khối băng tại vị trí địch, gây sát thương và đóng băng.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":5887,"translation_vi":"Frost Nova","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":5902,"translation_vi":"Phóng sóng xung kích lạnh từ bản thân, gây sát thương và hiệu ứng Slow làm giảm tốc đánh của địch xung quanh.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":5991,"translation_vi":"Poseidon","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":6002,"translation_vi":"Tạo cột băng khổng lồ trong vùng chỉ định,\r\ngây sát thương và đóng băng. Đây là phép cổ đại.\r\nHồi chiêu 2 phút　Không thể dùng đồng thời các phép cổ đại","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":6114,"translation_vi":"Ice Breath","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":6127,"translation_vi":"Phun luồng khí lạnh về phía trước, gây sát thương và hiệu ứng Snare làm giảm tốc di chuyển.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":6198,"translation_vi":"Wind Bolt","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":6213,"translation_vi":"Bắn luồng gió xoáy.\r\nKhi Break: đẩy lùi nhẹ","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":6258,"translation_vi":"Lightning","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":6271,"translation_vi":"Gọi sét đánh xuống vị trí địch.\r\nKhi Break: đập xuống nhẹ","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":6318,"translation_vi":"Tornado","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":6329,"translation_vi":"Tạo lốc xoáy.\r\nKhi Break: hất tung mạnh","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":6368,"translation_vi":"Aero Spiral","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":6385,"translation_vi":"Tạo xoáy gió trong vùng chỉ định,\r\nkéo địch chạm phải về tâm xoáy.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":6456,"translation_vi":"Thunder Storm","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":6473,"translation_vi":"Gọi sét đánh liên tiếp xuống vùng chỉ định.\r\nKhi Break: đập xuống nhẹ　Hồi chiêu 10 giây","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":6544,"translation_vi":"Valkyrie","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":6557,"translation_vi":"Phép cổ đại phóng điện từ bản thân và gọi sét đánh xuống.\r\nKhi Break: hất văng mạnh　\r\nHồi chiêu 2 phút　Không thể dùng đồng thời các phép cổ đại","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":6659,"translation_vi":"Wind Breath","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":6674,"translation_vi":"Tạo luồng gió mạnh về phía trước.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":6693,"translation_vi":"Rock Bolt","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":6706,"translation_vi":"Bắn khối đá, gây sát thương và tê liệt, làm tăng khoảng cách thời gian giữa các đòn đánh của địch.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":6771,"translation_vi":"Earthquake","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":6786,"translation_vi":"Tạo khe nứt lao về phía địch.\r\nKhi Break: hất tung nhẹ","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":6847,"translation_vi":"Sand Magnet","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":6864,"translation_vi":"Tạo khối đá tại vị trí địch, gây sát thương và hiệu ứng từ hóa làm giảm kháng gió và đất.\r\n(Các đối tượng bị từ hóa sẽ hút nhau.)","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":6973,"translation_vi":"Iron Rock","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":6988,"translation_vi":"Tạo quả cầu sắt tại chỗ. Nếu mục tiêu chỉ định\r\nđang bị từ hóa, quả cầu sẽ đuổi theo và gây sát thương.\r\nKhi Break: đẩy lùi nhẹ","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":7093,"translation_vi":"Basilisk","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":7104,"translation_vi":"Phóng sóng xung kích bụi cát từ bản thân,\r\ngây sát thương và hóa đá địch xung quanh.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":7183,"translation_vi":"End of Babel","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":7200,"translation_vi":"Phép cổ đại tạo động đất lớn quanh bản thân, gây sát thương và hóa đá.\r\nHồi chiêu 2 phút　Không thể dùng đồng thời các phép cổ đại","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":7300,"translation_vi":"Earth Breath","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":7313,"translation_vi":"Phun bụi cát về phía trước.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":7334,"translation_vi":"Holy Bolt","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":7349,"translation_vi":"Bắn quả cầu ánh sáng, gây sát thương.\r\nThuộc tính ánh sáng rất hiệu quả với Undead.\r\nĐồng đội chạm vào sẽ được hồi HP.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":7442,"translation_vi":"Holy Laser","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":7459,"translation_vi":"Bắn tia sáng xuyên qua địch, gây sát thương.\r\nĐồng đội chạm vào sẽ được hồi HP.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":7526,"translation_vi":"Will-o'-the-Wisp","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":7543,"translation_vi":"Gọi quả cầu ánh sáng tự đuổi theo mục tiêu,\r\ngây sát thương và choáng.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":7608,"translation_vi":"Holy Circle","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":7625,"translation_vi":"Phát ra sóng ánh sáng từ bản thân,\r\ngây sát thương và giảm kháng của địch xung quanh.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":7706,"translation_vi":"Sanctuary","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":7721,"translation_vi":"Phép cổ đại gây sát thương liên tục\r\nvà choáng lên địch trong vùng chỉ định.\r\nHồi chiêu 14 giây　Không thể dùng đồng thời các phép cổ đại","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":7828,"translation_vi":"Apocalypse","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":7841,"translation_vi":"Phép cổ đại gây sát thương cho địch trong phạm vi rộng, xóa hiệu ứng hỗ trợ; hồi HP và giải hiệu ứng bất lợi cho bản thân và đồng đội.　Hồi chiêu 3 phút　Không thể dùng đồng thời các phép cổ đại","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":7959,"translation_vi":"Holy Breath","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":7974,"translation_vi":"Phun ánh sáng về phía trước, gây sát thương.\r\nĐồng đội chạm vào sẽ được hồi HP.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":8035,"translation_vi":"Dark Bolt","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":8048,"translation_vi":"Bắn quả cầu bóng tối.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":8065,"translation_vi":"Poison Gas","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":8078,"translation_vi":"Tạo khe nứt lao về phía địch, phun khí độc dọc đường đi,\r\ngây sát thương và trúng độc.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":8161,"translation_vi":"Black Hole","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":8176,"translation_vi":"Tạo hố đen trong vùng chỉ định, gây sát thương và kéo địch về trung tâm.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":8253,"translation_vi":"Nightmare","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":8264,"translation_vi":"Phát ra sóng xung kích sương mù từ bản thân,\r\ngây sát thương và suy yếu địch xung quanh, giảm Công, Thủ, Chính xác và Né tránh.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":8377,"translation_vi":"Labyrinth","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":8390,"translation_vi":"Phép cổ đại tạo gương ma thuật trong vùng chỉ định, gây sát thương và hiệu ứng Mirror đẩy địch sang chiều không gian khác.　Hồi chiêu 1 phút　Không thể dùng đồng thời các phép cổ đại","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":8508,"translation_vi":"Bandersnatch","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":8525,"translation_vi":"Phép cổ đại cấm kỵ chỉ lưu truyền trong tộc Luze đã thất lạc thuộc 12 bộ tộc bóng tối.　Dừng thời gian của mọi thứ trừ bản thân.\r\nHồi chiêu 4 phút　Không thể dùng đồng thời các phép cổ đại","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":8641,"translation_vi":"Dark Breath","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":8654,"translation_vi":"Phun khí bóng tối về phía trước.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":8679,"translation_vi":"Intimidation","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":8684,"translation_vi":"Gây hiệu ứng mệt mỏi, giảm Thủ của địch xung quanh bản thân.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":8737,"translation_vi":"Provoke","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":8742,"translation_vi":"Thu hút sự chú ý của địch xung quanh về phía mình.\r\nHồi chiêu 2 giây","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":8790,"translation_vi":"Fighting Spirit","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":8801,"translation_vi":"Tăng HP tối đa và\r\nSP tối đa của bản thân và đồng đội xung quanh.\r\nHồi chiêu 20 giây","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":8884,"translation_vi":"Rage","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":8891,"translation_vi":"Mỗi lần tấn công trúng địch sẽ tích Charge,\r\ntăng sức mạnh đòn kế tiếp.\r\nTối đa 5 Charge　Hiệu lực 15 giây　Hồi chiêu 2 phút","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":9000,"translation_vi":"Holy Aura","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":9015,"translation_vi":"Khi dùng Shield Guard, trở nên vô địch trước\r\nmọi đòn tấn công từ phía trước.　Trong lúc\r\ngiữ nút, liên tục tiêu hao SP.　Hồi chiêu 2 phút","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":9139,"translation_vi":"Taunt","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":9148,"translation_vi":"Thu hút sự chú ý của địch trong vùng chỉ định về phía mình.\r\nHồi chiêu 2 giây","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":9204,"translation_vi":"Heal","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":9211,"translation_vi":"Hồi HP cho bản thân hoặc một đồng đội.\r\nHồi chiêu 12 giây","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":9252,"translation_vi":"Holy Armor","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":9269,"translation_vi":"Tăng Thủ của bản thân và\r\nđồng đội trong vùng chỉ định.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":9332,"translation_vi":"Quick","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":9341,"translation_vi":"Tăng Né tránh của bản thân và đồng đội trong vùng chỉ định.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":9400,"translation_vi":"Blessed Power","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":9415,"translation_vi":"Tăng Công và Công phép của bản thân và đồng đội trong vùng chỉ định.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":9488,"translation_vi":"Healing","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":9499,"translation_vi":"Hồi HP dần cho bản thân và đồng đội trong vùng chỉ định.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":9560,"translation_vi":"Meditation","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":9577,"translation_vi":"Tăng lượng SP hồi phục của bản thân và đồng đội trong vùng chỉ định.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":9640,"translation_vi":"God Bless","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":9653,"translation_vi":"Tiêu hao toàn bộ SP còn lại để hồi HP cho bản thân hoặc một đồng đội.\r\nHồi chiêu 30 giây","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":9720,"translation_vi":"Divine Magic","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":9737,"translation_vi":"Tăng kháng lửa, nước, gió, đất, ánh sáng và bóng tối của bản thân và đồng đội trong vùng chỉ định.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":9820,"translation_vi":"Resurrection","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":9835,"translation_vi":"Hồi sinh một đồng đội đã gục với 50% HP,\r\nđồng thời lấy lại EXP đã mất.\r\nHồi chiêu 5 giây　※Chỉ có tác dụng khi chơi nhiều người　","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":9940,"translation_vi":"Accel","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":9949,"translation_vi":"Tăng tốc đánh và tốc thi triển phép của bản thân và đồng đội trong vùng chỉ định.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":10018,"translation_vi":"Dark Heal","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":10031,"translation_vi":"Chia HP của bản thân cho một đồng đội.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":10062,"translation_vi":"Blood Soul","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":10077,"translation_vi":"Chuyển sát thương gây ra bằng đòn vật lý thành SP,\r\nhấp thu để hồi SP cho bản thân.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":10150,"translation_vi":"False Fog","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":10159,"translation_vi":"Gây hiệu ứng mù, giảm Chính xác và Né tránh của địch trong vùng chỉ định.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":10216,"translation_vi":"Reaper's Whisper","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":10231,"translation_vi":"Giảm kháng của địch trong vùng chỉ định.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":10282,"translation_vi":"Power Evaporation","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":10291,"translation_vi":"Gây hiệu ứng kiệt sức, giảm Công và Công phép của địch trong vùng chỉ định.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":10356,"translation_vi":"Iron Maiden","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":10373,"translation_vi":"Nhận hiệu ứng phản lại sát thương vật lý cận chiến\r\nmà địch gây ra.\r\nHồi chiêu 1 phút","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":10435,"translation_vi":"Death Chain","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":10448,"translation_vi":"Khi hạ địch trúng lời nguyền này, gây sát thương bằng 10 lần sát thương đòn kết liễu cho địch xung quanh.\r\nHồi chiêu 8 giây","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":10538,"translation_vi":"Re-dark","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":10547,"translation_vi":"Mỗi lần chịu sát thương sẽ tích Charge,\r\nHP còn lại càng thấp thì đòn kế tiếp càng mạnh.　Tối đa 5 Charge　Hồi chiêu 1 phút 30 giây","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":10664,"translation_vi":"Wizard's Scream","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":10675,"translation_vi":"Tạo hào quang gây hiệu ứng đau đớn làm giảm kháng vật lý của địch tiến lại gần.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":10740,"translation_vi":"Wizard's Footprints","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":10751,"translation_vi":"Tạo hào quang khiến địch tiến lại gần bị trúng độc.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":10798,"translation_vi":"Flame Trap","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":10815,"translation_vi":"Đặt bẫy gây sát thương lửa liên tục lên địch chạm phải\r\ntại vị trí chỉ định.\r\nHồi chiêu 7 giây","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":10901,"translation_vi":"Ice Trap","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":10916,"translation_vi":"Đặt bẫy tại vị trí chỉ định, liên tục gây sát thương nước và hiệu ứng Slow giảm tốc đánh lên địch chạm phải.　Hồi chiêu 7 giây","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":11028,"translation_vi":"Shuttle Trap","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":11045,"translation_vi":"Đặt bẫy tại vị trí chỉ định, gây sát thương gió\r\nliên tục lên địch chạm phải.\r\nKhi Break: hất tung mạnh　Hồi chiêu 7 giây","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":11153,"translation_vi":"Earth Trap","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":11168,"translation_vi":"Đặt bẫy tại vị trí chỉ định, liên tục gây sát thương đất và hiệu ứng từ hóa giảm kháng gió và đất lên địch chạm phải.　Hồi chiêu 7 giây","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":11282,"translation_vi":"Stun Trap","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":11297,"translation_vi":"Đặt bẫy tại vị trí chỉ định, liên tục gây sát thương ánh sáng\r\nvà choáng lên địch chạm phải.　Hồi chiêu 8 giây","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":11393,"translation_vi":"Poison Trap","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":11410,"translation_vi":"Đặt bẫy tại vị trí chỉ định, liên tục gây sát thương bóng tối và trúng độc lên địch chạm phải.\r\nHồi chiêu 8 giây","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":11502,"translation_vi":"Suction Trap","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":11515,"translation_vi":"Đặt một chiếc bẫy thu hút địch xung quanh\r\ntại vị trí chỉ định.\r\nHồi chiêu 10 giây","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":11582,"translation_vi":"Heal Trap","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":11597,"translation_vi":"Đặt bẫy tại vị trí chỉ định, liên tục hồi HP cho bản thân hoặc đồng đội chạm vào.\r\nHồi chiêu 12 giây","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":11680,"translation_vi":"Paralyze Weapon","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":11697,"translation_vi":"Đòn tấn công gây tê liệt, làm tăng khoảng cách thời gian giữa các đòn đánh của địch.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":11742,"translation_vi":"Speed","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":11751,"translation_vi":"Tăng tốc di chuyển của\r\nbản thân và đồng đội trong vùng chỉ định.\r\nHồi chiêu 1 phút","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":11831,"translation_vi":"Chain Shot","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":11840,"translation_vi":"Khi tên hoặc đạn trúng địch, có xác suất lan sang địch lân cận.\r\nHồi chiêu 1 phút","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":11916,"translation_vi":"Pull","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":11925,"translation_vi":"Kéo địch về phía bản thân.\r\nHồi chiêu 3 giây","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":11957,"translation_vi":"Hide","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":11964,"translation_vi":"Biến mất khỏi tầm nhìn của địch, vào trạng thái Hide,\r\ntăng sát thương đòn cận chiến kế tiếp đúng 1 lần.\r\nTrong lúc Hide, tốc di chuyển giảm.　Hồi chiêu 30 giây","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":12082,"translation_vi":"Venom Weapon","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":12099,"translation_vi":"Đòn tấn công gây trúng độc.","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":12128,"translation_vi":"Fire Weapon","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":12145,"translation_vi":"Ban cho bản thân hoặc một đồng đội hiệu ứng thêm sát thương lửa khi tấn công địch.\r\nHồi chiêu 5 giây","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":12229,"translation_vi":"Water Heal","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":12244,"translation_vi":"Hồi HP cho bản thân hoặc một đồng đội.\r\nHồi chiêu 15 giây","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":12285,"translation_vi":"Heal Rain","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":12298,"translation_vi":"Hồi HP cho bản thân và đồng đội trong vùng chỉ định.\r\nHồi chiêu 20 giây","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":12357,"translation_vi":"Revive","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":12366,"translation_vi":"Earth Shield","status":"draft_needs_context"}
+{"resource":"data/db/database.dad::PACK[3]","group":"database_unresolved","offset":12381,"translation_vi":"Nhận hiệu ứng tăng Thủ của bản thân.","status":"draft_needs_context"}
