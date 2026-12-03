@@ -1,0 +1,402 @@
+{
+  "source_sha256": "7921aec2a8c4b2851a81ce1defb0826c4870cd181441550c0f38621392b5826b",
+  "prior_overlay_sha256": "d7f53ed719987b8e5fd93ed404a5f720c73d22ea6335d529237a4e04e8e423d9",
+  "new": 195,
+  "distinct_new_source": 195,
+  "source_segments_examined": 345,
+  "source_characters": 38303,
+  "translated_characters": 38373,
+  "retained_not_translated": 150,
+  "deferred": 0,
+  "old_revised": 0,
+  "total_draft_translated": 14629,
+  "total_segments": 31208,
+  "by_resource": {
+    "mg04_book_weapon00_N.msd": {
+      "source_segments": 13,
+      "new": 13,
+      "retained": 0,
+      "deferred": 0
+    },
+    "mg04_book_weapon01_N.msd": {
+      "source_segments": 19,
+      "new": 19,
+      "retained": 0,
+      "deferred": 0
+    },
+    "mg04_book_weapon02_N.msd": {
+      "source_segments": 10,
+      "new": 10,
+      "retained": 0,
+      "deferred": 0
+    },
+    "mg04_book_weapon03_N.msd": {
+      "source_segments": 8,
+      "new": 8,
+      "retained": 0,
+      "deferred": 0
+    },
+    "mg04_book_weapon04_N.msd": {
+      "source_segments": 10,
+      "new": 10,
+      "retained": 0,
+      "deferred": 0
+    },
+    "mg04_book_weapon05_N.msd": {
+      "source_segments": 5,
+      "new": 5,
+      "retained": 0,
+      "deferred": 0
+    },
+    "mg04_book_monster00_N.msd": {
+      "source_segments": 13,
+      "new": 13,
+      "retained": 0,
+      "deferred": 0
+    },
+    "mg04_book_monster01_N.msd": {
+      "source_segments": 11,
+      "new": 11,
+      "retained": 0,
+      "deferred": 0
+    },
+    "mg04_book_monster02_N.msd": {
+      "source_segments": 2,
+      "new": 2,
+      "retained": 0,
+      "deferred": 0
+    },
+    "mg04_book_monster03_N.msd": {
+      "source_segments": 2,
+      "new": 2,
+      "retained": 0,
+      "deferred": 0
+    },
+    "mg04_book_monster04_N.msd": {
+      "source_segments": 10,
+      "new": 10,
+      "retained": 0,
+      "deferred": 0
+    },
+    "mg04_book_monster05_N.msd": {
+      "source_segments": 5,
+      "new": 5,
+      "retained": 0,
+      "deferred": 0
+    },
+    "mg04_book_monster06_N.msd": {
+      "source_segments": 18,
+      "new": 18,
+      "retained": 0,
+      "deferred": 0
+    },
+    "mg04_book_monster07_N.msd": {
+      "source_segments": 4,
+      "new": 4,
+      "retained": 0,
+      "deferred": 0
+    },
+    "mg04_book_monster08_N.msd": {
+      "source_segments": 13,
+      "new": 13,
+      "retained": 0,
+      "deferred": 0
+    },
+    "mg04_book_recipe_name_N.msd": {
+      "source_segments": 104,
+      "new": 52,
+      "retained": 52,
+      "deferred": 0
+    },
+    "mg04_book_recipe_weapon_N.msd": {
+      "source_segments": 52,
+      "new": 0,
+      "retained": 52,
+      "deferred": 0
+    },
+    "mg04_book_recipe_acce_item_N.msd": {
+      "source_segments": 46,
+      "new": 0,
+      "retained": 46,
+      "deferred": 0
+    }
+  },
+  "checks": [
+    "source/prior SHA-256",
+    "compound key uniqueness",
+    "no overlap with CP001-021",
+    "metadata and source unchanged",
+    "NFC",
+    "known tokens, LF/CR, line padding, Japanese punctuation",
+    "Code sequence including FIR",
+    "exact first-line names and recipe titles",
+    "all 150 Code-only formulas preserved",
+    "prior entries unchanged"
+  ],
+  "runtime_tested": false,
+  "context_limits": [
+    "65 weapon descriptions, 78 monster descriptions, 52 recipe instructions, 150 Code-only formulas. Fixed translation rules only for identical stat fields and recipe instructions; all prose written individually. Reflow preserves line count and exact per-line structural tokens, not pixel width.",
+    "39 prior Japanese deferred, 1922 map/gimmick and 15 hint records remain pending. No ROM/font/importer test."
+  ],
+  "needs_runtime": [
+    {
+      "resource": "MESSAGE/mg04_book_weapon00_N.msd",
+      "ordinal": 1,
+      "note": "Unknown extra effects and rusted Battle Sword wording preserved."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_weapon00_N.msd",
+      "ordinal": 4,
+      "note": "SHDW and ATK+ unchanged."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_weapon00_N.msd",
+      "ordinal": 6,
+      "note": "Spirit Codes effect retained; verify UI."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_weapon00_N.msd",
+      "ordinal": 8,
+      "note": "Life-sapping legend vs MP recovery per hit kept distinct."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_weapon00_N.msd",
+      "ordinal": 12,
+      "note": "Genesis title and Judgment Link toss-up height effect kept."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_weapon01_N.msd",
+      "ordinal": 4,
+      "note": "Both hands required for mantis moves."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_weapon01_N.msd",
+      "ordinal": 5,
+      "note": "Six-generation master and Eastern Sword School retained."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_weapon01_N.msd",
+      "ordinal": 13,
+      "note": "Source split Judgment Link phrase, reflowed across same two lines."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_weapon01_N.msd",
+      "ordinal": 16,
+      "note": "Preserve 4 kingdoms and Amorphes lore."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_weapon01_N.msd",
+      "ordinal": 17,
+      "note": "Anwar is weapon name here, not NPC."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_weapon02_N.msd",
+      "ordinal": 1,
+      "note": "Original Effect@: marker retained; verify display."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_weapon02_N.msd",
+      "ordinal": 3,
+      "note": "Judgment Link toss-up height effect."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_weapon02_N.msd",
+      "ordinal": 9,
+      "note": "100-headed giant retained."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_weapon03_N.msd",
+      "ordinal": 3,
+      "note": "Blasting Water fantasy term and Western Bomb School kept."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_weapon03_N.msd",
+      "ordinal": 6,
+      "note": "Special Move ATK+ distinct from flavor text."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_weapon04_N.msd",
+      "ordinal": 0,
+      "note": "100 feet kept in original unit."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_weapon04_N.msd",
+      "ordinal": 3,
+      "note": "Crystal blade flavor text not interpreted as a status effect."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_weapon04_N.msd",
+      "ordinal": 8,
+      "note": "Null DEF effect preserved."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_weapon05_N.msd",
+      "ordinal": 0,
+      "note": "Part of shield ATK added to opposite hand; no formula inferred."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_weapon05_N.msd",
+      "ordinal": 1,
+      "note": "Shield ATK transfer preserved."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_weapon05_N.msd",
+      "ordinal": 2,
+      "note": "Shield ATK transfer preserved."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_weapon05_N.msd",
+      "ordinal": 3,
+      "note": "Shield ATK transfer preserved."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_weapon05_N.msd",
+      "ordinal": 4,
+      "note": "500 years and Georg/Rhoan lore, shield ATK transfer retained."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_monster00_N.msd",
+      "ordinal": 1,
+      "note": "LGHT surround requirement."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_monster00_N.msd",
+      "ordinal": 6,
+      "note": "Source Nightmare retained, despite Knight Mare heading."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_monster00_N.msd",
+      "ordinal": 8,
+      "note": "ILL surround condition."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_monster00_N.msd",
+      "ordinal": 9,
+      "note": "No weakness; resistance exception Sword and hand."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_monster00_N.msd",
+      "ordinal": 10,
+      "note": "DOG surround condition; source says canines."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_monster01_N.msd",
+      "ordinal": 3,
+      "note": "Hammer or Bomb for shell."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_monster01_N.msd",
+      "ordinal": 4,
+      "note": "Shell condition and Dragoon mount lore."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_monster01_N.msd",
+      "ordinal": 8,
+      "note": "Homing spikes."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_monster03_N.msd",
+      "ordinal": 0,
+      "note": "Malformed source heading [Blob】 preserved."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_monster03_N.msd",
+      "ordinal": 1,
+      "note": "6 COPR is hypothetical, not guaranteed."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_monster04_N.msd",
+      "ordinal": 1,
+      "note": "Mad Dance skill name kept."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_monster04_N.msd",
+      "ordinal": 4,
+      "note": "10 meters kept."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_monster05_N.msd",
+      "ordinal": 3,
+      "note": "6 GOLD is possible conversion, Avanium retained."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_monster06_N.msd",
+      "ordinal": 1,
+      "note": "FIR source spelling kept; not silently corrected to FIRE."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_monster06_N.msd",
+      "ordinal": 4,
+      "note": "Mad Squid is arctic variant, separate description from monster04."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_monster06_N.msd",
+      "ordinal": 16,
+      "note": "Embedded U+3000 preserved."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_monster07_N.msd",
+      "ordinal": 1,
+      "note": "Flare / 6 LGHT conditional."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_monster07_N.msd",
+      "ordinal": 3,
+      "note": "6 SHDW or deeper Shady retained; verify requirement."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_monster08_N.msd",
+      "ordinal": 2,
+      "note": "Chimera lion rush opening vs goat magic."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_monster08_N.msd",
+      "ordinal": 3,
+      "note": "Amorphes sword mechanic."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_monster08_N.msd",
+      "ordinal": 4,
+      "note": "Torsol core and push mechanic."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_monster08_N.msd",
+      "ordinal": 5,
+      "note": "Tuoni fist vulnerability despite Weakness None/Resist All."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_monster08_N.msd",
+      "ordinal": 6,
+      "note": "Untamo mouth opening."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_monster08_N.msd",
+      "ordinal": 7,
+      "note": "Forest Dragon resistance exception Sword despite no weakness."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_monster08_N.msd",
+      "ordinal": 9,
+      "note": "Perkele bomb weakness only during rush."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_monster08_N.msd",
+      "ordinal": 12,
+      "note": "Kullervo source chronology retained."
+    },
+    {
+      "resource": "MESSAGE/mg04_book_recipe_name_N.msd",
+      "ordinal": 22,
+      "note": "Source title case differs from heading; kept verbatim."
+    }
+  ],
+  "sha256": {
+    "CP022_combined_overlay.jsonl": "c18681de80439519869dcc6557b6ae1518ffa0bc2926e5009a5edf93f531b770",
+    "CP022_deferred.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "CP022_new.jsonl": "96efe70b0e86d1354929b34e7ab493cd554f08015ac7f605ba73f8b1e54f494d",
+    "CP022_patch.jsonl": "259dd89875f4ab2db9bd1d760b1e88ae59729e5a9aa1ba49563fc13e2abb181c",
+    "CP022_patch.jsonl.xz.b64": "689dae6cc0bdc69781556922df70a5b1f2419ef8566d3edb7bf862f755d6da9f",
+    "CP022_retained.jsonl": "df6f7e4cad044e7ba38959f7f58909ecb24b539b50c38e13e97e53f475685eee",
+    "CP022_review_ledger.jsonl": "428682804c5476970b166a148435c60f80f3371ec02ed16aec6669396e3e113b"
+  }
+}
