@@ -1,0 +1,179 @@
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":0,"offset":2016,"translation_vi":"NULL","status":"keep_original"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":1,"offset":2021,"translation_vi":"Xác nhận","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":2,"offset":2026,"translation_vi":"Quay lại","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":3,"offset":2031,"translation_vi":"Nhập","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":4,"offset":2036,"translation_vi":"Xóa","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":5,"offset":2041,"translation_vi":"Kho","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":6,"offset":2046,"translation_vi":"Xem chỉ số","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":7,"offset":2055,"translation_vi":"Túi đồ","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":8,"offset":2062,"translation_vi":"Có\nKhông","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":9,"offset":2074,"translation_vi":"Gold","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":10,"offset":2083,"translation_vi":"<c5>Giá","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":11,"offset":2092,"translation_vi":"<c5>Giá bán","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":12,"offset":2101,"translation_vi":"Xác nhận\nQuay lại","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":13,"offset":2111,"translation_vi":"Lv","status":"keep_original"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":14,"offset":2114,"translation_vi":"Chi tiết","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":15,"offset":2119,"translation_vi":"Tháo","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":16,"offset":2124,"translation_vi":"Camera","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":17,"offset":2131,"translation_vi":"<e8>THÔNG TIN","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":18,"offset":2147,"translation_vi":"<e8>CHỌN","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":19,"offset":2158,"translation_vi":"Chế độ chiến đấu","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":20,"offset":2171,"translation_vi":"Chế độ Pocket","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":21,"offset":2186,"translation_vi":"Nói chuyện/Kiểm tra","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":22,"offset":2199,"translation_vi":"Hãy chọn vật phẩm muốn lấy","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":23,"offset":2232,"translation_vi":"<c2>Túi đồ không còn ô trống","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":24,"offset":2261,"translation_vi":"<c2>Kho đã đầy, không thể chuyển","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":25,"offset":2296,"translation_vi":"Đã chuyển vật phẩm vào kho","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":26,"offset":2325,"translation_vi":"<c2>Kho đã đầy","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":27,"offset":2356,"translation_vi":"<c2>Túi đồ đã đầy, không thể lấy","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":28,"offset":2393,"translation_vi":"Đã nhận vật phẩm","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":29,"offset":2416,"translation_vi":"<c2>Túi đồ đã đầy","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":30,"offset":2449,"translation_vi":"<e8>PHÍ %03d","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":31,"offset":2463,"translation_vi":"<e8>GIỜ %d:%02d","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":32,"offset":2480,"translation_vi":"Menu","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":33,"offset":2489,"translation_vi":"Chuyển\nLấy tất cả\nLấy\nQuay lại","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":34,"offset":2511,"translation_vi":"<c6>Chuyển<c1>\nLấy tất cả\nLấy\nQuay lại","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":35,"offset":2541,"translation_vi":"Nhận vật phẩm","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":36,"offset":2554,"translation_vi":"Công","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":37,"offset":2561,"translation_vi":"Thủ","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":38,"offset":2568,"translation_vi":"Tỉ lệ chặn đòn","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":39,"offset":2579,"translation_vi":"Công <c3>%d\n","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":40,"offset":2594,"translation_vi":"Thủ <c3>%d\n","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":41,"offset":2609,"translation_vi":"<e8>CLASS TRANG BỊ","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":42,"offset":2625,"translation_vi":"Hiệu ứng:","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":43,"offset":2632,"translation_vi":"Chế độ hội thoại","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":44,"offset":2643,"translation_vi":"Chế độ chọn","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":45,"offset":2654,"translation_vi":"Trang bị","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":46,"offset":2659,"translation_vi":"？？？","status":"keep_original"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":47,"offset":2666,"translation_vi":"Chưa đăng ký","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":48,"offset":2673,"translation_vi":"Class Rank lên %d\nrồi!","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":49,"offset":2705,"translation_vi":"Đồng đội đã\nbắt đầu sự kiện","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":50,"offset":2745,"translation_vi":"Đồng đội đang\nchờ sự kiện","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":51,"offset":2781,"translation_vi":"<c8>Trạng thái bất lợi<c0>:%s","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":52,"offset":2801,"translation_vi":"<c9>Hiệu ứng hỗ trợ<c0>:%s","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":53,"offset":2821,"translation_vi":"Chuyển","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":54,"offset":2826,"translation_vi":"<d0,0><c6>Chuyển","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":55,"offset":2841,"translation_vi":"<c2>Không thể chuyển tiền vào kho","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":56,"offset":2872,"translation_vi":"<c2>[Chuyển] đang bị giới hạn","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":57,"offset":2899,"translation_vi":"Gán","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":58,"offset":2906,"translation_vi":"<d0,0><c6>Gán","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":59,"offset":2923,"translation_vi":"Hồi phục","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":60,"offset":2928,"translation_vi":"Đội hình","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":61,"offset":2937,"translation_vi":"Trao đổi","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":62,"offset":2946,"translation_vi":"Hủy","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":63,"offset":2957,"translation_vi":"Menu này đang bị giới hạn.","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":64,"offset":2984,"translation_vi":"Không thể dùng khi chơi nhiều người.\nMenu chỉ dành cho chơi một người.","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":65,"offset":3052,"translation_vi":"<d2,7>Thông tin","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":66,"offset":3077,"translation_vi":"Menu Orb","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":67,"offset":3092,"translation_vi":"Hợp thành Orb","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":68,"offset":3103,"translation_vi":"Gắn Orb","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":69,"offset":3114,"translation_vi":"Tháo Orb","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":70,"offset":3125,"translation_vi":"Hợp thành\nGắn\nTháo\nQuay lại","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":71,"offset":3145,"translation_vi":"Sẽ tạo ra Orb Lv%d\nTiến hành hợp thành?","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":72,"offset":3189,"translation_vi":"Hãy chọn Orb thứ 1 [A]","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":73,"offset":3222,"translation_vi":"Hãy chọn Orb thứ 2 [B]","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":74,"offset":3255,"translation_vi":"Hợp thành Orb [A] và [B]","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":75,"offset":3282,"translation_vi":"Hãy chọn trang bị làm nền","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":76,"offset":3317,"translation_vi":"Hãy chọn Orb muốn gắn","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":77,"offset":3348,"translation_vi":"Gắn Orb vào trang bị","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":78,"offset":3375,"translation_vi":"Hãy chọn trang bị muốn tháo Orb","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":79,"offset":3414,"translation_vi":"Hãy chọn Orb dùng để tháo","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":80,"offset":3451,"translation_vi":"Tiến hành tháo Orb","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":81,"offset":3474,"translation_vi":"Đã tạo thành <c3>%s<c1>","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":82,"offset":3499,"translation_vi":"Đã gắn vào <c3>%s<c1>","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":83,"offset":3524,"translation_vi":"Tháo Orb thành công!","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":84,"offset":3545,"translation_vi":"Tháo Orb thất bại","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":85,"offset":3564,"translation_vi":"<e8>ORB A","status":"keep_original"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":86,"offset":3574,"translation_vi":"<e8>ORB B","status":"keep_original"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":87,"offset":3584,"translation_vi":"<e8>TRANG BỊ","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":88,"offset":3594,"translation_vi":"<e8>ORB","status":"keep_original"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":89,"offset":3602,"translation_vi":"Hợp thành các Orb với nhau","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":90,"offset":3625,"translation_vi":"Gắn Orb vào trang bị","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":91,"offset":3652,"translation_vi":"Tháo Orb khỏi trang bị","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":92,"offset":3681,"translation_vi":"Về màn hình trước","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":93,"offset":3700,"translation_vi":"Khi hợp thành Orb cùng loại,\nLv của 2 Orb được cộng lại\nđể tạo ra Orb mới","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":94,"offset":3768,"translation_vi":"Khi hợp thành Orb khác loại,\nLv Orb sẽ được đặt lại\nvà tạo ra Orb loại khác hẳn","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":95,"offset":3845,"translation_vi":"Bạn không có <c5>Orb<c3>\nnên không thể hợp thành","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":96,"offset":3903,"translation_vi":"Bạn không có <c5>Orb có thể gắn<c3>\nnên không thể gắn Orb","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":97,"offset":3971,"translation_vi":"Bạn không có <c5>Separation Orb<c3>\nnên không thể tháo Orb","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":98,"offset":4033,"translation_vi":"Orb này chỉ nâng tối đa <c5>Lv%d<c3>\nBạn vẫn muốn hợp thành?","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":99,"offset":4101,"translation_vi":"Orb này tối đa <c5>Lv%d<c3>\nĐã đạt cấp tối đa, không thể hợp thành","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":100,"offset":4169,"translation_vi":"Act.1　Ancient City Amati","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":101,"offset":4192,"translation_vi":"Act.2　Thành phố di động Audital","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":102,"offset":4223,"translation_vi":"Act.3　Giáo quốc Maran Atha","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":103,"offset":4250,"translation_vi":"Act.4　Núi tuyết Zorya","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":104,"offset":4273,"translation_vi":"Act.5　Ginas Lava Belt","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":105,"offset":4293,"translation_vi":"Act.6　Thành phố trên không Cremona","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":106,"offset":4318,"translation_vi":"Hầm ngục EX　Benes Cocoon","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":107,"offset":4343,"translation_vi":"Đang chờ xuất phát","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":108,"offset":4358,"translation_vi":"Trưởng nhóm (host)\nđang chọn điểm đến","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":109,"offset":4398,"translation_vi":"Muốn đến “Hầm ngục EX Benes Cocoon”,\nphải hoàn thành Act.4 trước","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":110,"offset":4460,"translation_vi":"“Hầm ngục EX Benes Cocoon”\nhiện chưa thể đến","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":111,"offset":4513,"translation_vi":"Gửi bao nhiêu vào kho?","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":112,"offset":4538,"translation_vi":"Lấy bao nhiêu từ kho?","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":113,"offset":4569,"translation_vi":"Đã lấy <c2>%s<c0> từ kho","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":114,"offset":4604,"translation_vi":"<c3>Túi đồ đã đầy, không thể lấy ra","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":115,"offset":4641,"translation_vi":"<c3>Kho đã đầy, không thể gửi","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":116,"offset":4676,"translation_vi":"Sắp xếp","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":117,"offset":4685,"translation_vi":"Bán bao nhiêu?","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":118,"offset":4706,"translation_vi":"Gửi","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":119,"offset":4713,"translation_vi":"Lấy ra","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":120,"offset":4722,"translation_vi":"Hãy chọn vật phẩm gửi vào kho","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":121,"offset":4759,"translation_vi":"Hãy chọn vật phẩm lấy từ kho","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":122,"offset":4800,"translation_vi":":Thứ tự nhận","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":123,"offset":4808,"translation_vi":":Theo loại","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":124,"offset":4816,"translation_vi":":Theo giá","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":125,"offset":4824,"translation_vi":"Gửi vật phẩm từ túi đồ vào kho","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":126,"offset":4859,"translation_vi":"Lấy vật phẩm từ kho ra túi đồ","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":127,"offset":4898,"translation_vi":"Bán\nGửi\nQuay lại","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":128,"offset":4915,"translation_vi":"Bán\nLấy ra\nQuay lại","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":129,"offset":4934,"translation_vi":"Gửi\nLấy ra\nQuay lại","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":130,"offset":4955,"translation_vi":"Ô trống túi đồ","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":131,"offset":4966,"translation_vi":"Ô trống kho","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":132,"offset":4975,"translation_vi":"Đã gửi <c2>%s<c0> vào kho","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":133,"offset":5004,"translation_vi":"Không đủ tiền","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":134,"offset":5023,"translation_vi":"Túi đồ đã đầy","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":135,"offset":5048,"translation_vi":"Mua bao nhiêu?","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":136,"offset":5069,"translation_vi":"Mua\nBán\nQuay lại","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":137,"offset":5084,"translation_vi":"Hãy chọn vật phẩm muốn mua","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":138,"offset":5117,"translation_vi":"Hãy chọn vật phẩm muốn bán","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":139,"offset":5150,"translation_vi":"Mua\nQuay lại","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":140,"offset":5160,"translation_vi":"Bán\nQuay lại","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":141,"offset":5170,"translation_vi":"<c5>Số lượng có<c1>","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":142,"offset":5185,"translation_vi":"Đang hiển thị trang bị của người chơi","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":143,"offset":5218,"translation_vi":"Danh sách hàng","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":144,"offset":5227,"translation_vi":"Đang trang bị","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":145,"offset":5234,"translation_vi":"Mẫu","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":146,"offset":5241,"translation_vi":"Cửa hàng","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":147,"offset":5250,"translation_vi":"Mua","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":148,"offset":5255,"translation_vi":"Trang bị hiện tại","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":149,"offset":5266,"translation_vi":"Bán: Túi đồ","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":150,"offset":5278,"translation_vi":"Bán: Kho","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":151,"offset":5288,"translation_vi":"Mua vật phẩm","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":152,"offset":5309,"translation_vi":"Bán vật phẩm","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":153,"offset":5330,"translation_vi":"<c3>%s<c1> x<c3>%d<c1>\nBạn muốn mua?","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":154,"offset":5370,"translation_vi":"<c3>%s<c1> x<c3>%d<c1>\nBạn muốn bán?","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":155,"offset":5410,"translation_vi":"Không phải vũ khí sở trường,\nkhông thể dùng kỹ năng vũ khí","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":156,"offset":5470,"translation_vi":"Rank hiện tại không đủ để trang bị","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":157,"offset":5501,"translation_vi":"Khác Class nên không thể trang bị","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":158,"offset":5532,"translation_vi":"Đã mua <c2>%s<c0>","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":159,"offset":5557,"translation_vi":"Đã bán <c2>%s<c0>","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":160,"offset":5582,"translation_vi":"Hòm báu vật","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":161,"offset":5587,"translation_vi":"Khiên","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":162,"offset":5590,"translation_vi":"Đầu","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":163,"offset":5593,"translation_vi":"Thân","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":164,"offset":5596,"translation_vi":"Tay","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":165,"offset":5599,"translation_vi":"Chân","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":166,"offset":5602,"translation_vi":"Phụ kiện","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":167,"offset":5607,"translation_vi":"Vật phẩm","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":168,"offset":5616,"translation_vi":"Orb","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":169,"offset":5623,"translation_vi":"Tiền","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":170,"offset":5626,"translation_vi":"Vũ khí một tay","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":171,"offset":5635,"translation_vi":"Vũ khí hai tay","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":172,"offset":5644,"translation_vi":"Giáo","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":173,"offset":5647,"translation_vi":"Gậy hai tay","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":174,"offset":5656,"translation_vi":"Trượng","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":175,"offset":5659,"translation_vi":"Song vũ khí","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":176,"offset":5668,"translation_vi":"Võ thuật","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":177,"offset":5673,"translation_vi":"Cung","status":"draft_needs_context"}
+{"resource":"data/layout/jp/laystr.db","group":"db_text_pool","pool_index":178,"offset":5676,"translation_vi":"Súng","status":"draft_needs_context"}
