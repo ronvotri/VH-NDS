@@ -1,19 +1,17 @@
-# CP027 — Avalon Code USA — New World (03/12/2026)
+# CP028 — Avalon Code USA — Final Polish 01 (03/12/2026)
 
-CP026 đã đồng bộ commit 174dc553cc9d510c7497ff8154fb09641461350f. Xác minh SHA-256 nguồn, overlay và retained index trước khi dịch.
+CP027 đã đồng bộ commit 7bea20c058c2b34d07ff0f876b56240543b40206. Xác minh nguồn, overlay và retained index trước khi làm.
 
-- Rà toàn bộ 414 mục New World. 375 ID dịch mới (374 chuỗi nguồn khác nhau), 38 giữ nguyên, 1 deferred mới; không ghi đè 16.584 khóa cũ. Tổng 16.959/31.208 đoạn có bản dịch (54,34%). 141 nhóm thoại đời thường, 56 nhóm lời kết, 3 UI và 36 nhãn.
-- Đối chiếu giọng từng nhân vật với hồ sơ và nội dung; các thoại đời thường không có mapping speaker trực tiếp dùng ngôi xưng trung tính. Hoãn ID 650 segment 0 vì sister chưa rõ chị/em gái. Giữ ^character1^, tên riêng, Book of Prophecy, Code, ngoặc độc thoại và cấu trúc xuống dòng. Xem docs/CP027_LANGUAGE_NOTES.md và reports/CP027_report.json.
-- Index giữ nguyên tích lũy 14.177 mục; còn 72 mục chưa phân loại/chờ xử lý. Tỷ lệ tạm điều chỉnh 16.959/17.031 (99,58%). Không phải tỷ lệ hoàn thành bản chơi được.
-- Kiểm định khóa ghép, metadata, NFC, token, Code, LF/CR, số, khoảng trắng; merge_cp027.py tái tạo khớp từng byte, --full xuất đủ 31.208 đoạn. 22 ghi chú runtime. Chưa test ROM/font/importer/rebuild.
-- Backlog: 39 đoạn Nhật, 28 nhãn trang bị, 3 ký hiệu gimmick, một gợi ý Mieli và một câu sister (72 mục trong CP027_remaining_pending.jsonl); 1.922 map/gimmick CP002 và 15 hint CP003 đã có bản dịch nhưng cần QA. CP028 ưu tiên xử lý 72 mục pending theo ngữ cảnh, sau đó rà QA cũ. Không dịch lại 16.959 khóa cũ nếu không có lý do cụ thể.
+- Rà 72 mục pending, dịch 23 đoạn Nhật, giữ 3 ký hiệu gimmick, còn 46 mục cần xác minh. Rà 1.922 bản dịch map/gimmick CP002 và 15 hint CP003, sửa 340 ID, giữ 1.597 ID đã có bản dịch. Rà theo từng nhóm chức năng và khóa, không thay toàn cục theo source. Tổng 16.982 đoạn có bản dịch/31.208; 14.180 giữ nguyên, 46 pending. Tỷ lệ điều chỉnh 99,73% (16.982/17.028), không phải tỷ lệ hoàn thành bản chơi được.
+- 46 pending: 28 nhãn trang bị, 12 chuỗi debug Nhật chưa chứng minh không dùng, 4 câu ヒョウ, 1 gợi ý Mieli, 1 câu sister. Xem CP028_remaining_pending.jsonl (trong ZIP) và CP028_LANGUAGE_NOTES.md. 550 dòng QA map/gimmick/hint có ghi chú runtime theo 5 nhóm. Không tự sửa cơ chế hoặc gán người nói thiếu căn cứ.
+- Kiểm định khóa ghép, SHA-256, metadata/source, NFC, token, Code, số, dấu, LF/CR, khoảng trắng, bản dịch trước sửa; merge_cp028.py tái tạo khớp byte, --full xuất đủ 31.208 đoạn. Chưa kiểm thử font, importer/rebuild, ROM. CP029 rà toàn bộ markup, ký tự và nội dung EN/JP còn sót, gom ghi chú runtime và bàn giao kỹ thuật.
 
 ## Tái tạo
 
-Template gốc SHA-256 7921aec2a8c4b2851a81ce1defb0826c4870cd181441550c0f38621392b5826b; CP026 overlay SHA-256 63208aa8b0de70ff2db8bb5262953d09dc598d487ba568341ec2b2f9c1b923eb.
+Template gốc SHA-256 7921aec2a8c4b2851a81ce1defb0826c4870cd181441550c0f38621392b5826b; CP027 overlay SHA-256 fa8416291052ad6a5b87d818b049a56e37b3b8621b2dfa7cfba9071dbf7c34f9.
 
 ```sh
-python merge_cp027.py SOURCE CP026_combined_overlay.jsonl CP027_patch.jsonl.xz.b64 out/CP027_combined_overlay.jsonl
+python merge_cp028.py SOURCE CP027_combined_overlay.jsonl CP028_patch.jsonl.xz.b64 out/CP028_combined_overlay.jsonl
 ```
 
-Patch explicit 375 hàng [basename, ordinal, record_index, message_id, segment_index, translation_vi], SHA-256 raw c568d795d55bf25eef4360532adefd9673cc7bb4563db0fee31887fecad33c7b. Overlay 16.959 hàng SHA-256 fa8416291052ad6a5b87d818b049a56e37b3b8621b2dfa7cfba9071dbf7c34f9. Thêm --full để xuất template đầy đủ. ZIP gồm overlay, patch, ledger, index, danh sách pending, ghi chú, report, TSV và công cụ. build_cp027.py nhận ba đối số nguồn, overlay CP026, retained index CP026. Không chứa ROM.
+Patch 363 hàng [basename, ordinal, record_index, message_id, segment_index, previous_translation_vi_or_null, translation_vi], SHA-256 raw a7e84866df9637b5c47dd97d02cd1f22bea48c2458e8493aa4b7888f88960879. Overlay 16.982 hàng SHA-256 b8f7106de92132b4520bdeeee1da41a3ff5dd7888d7eb2082c1230d74a21ea18. Thêm --full để xuất template đầy đủ. ZIP gồm overlay, patch, corrections, ledger, retained index, danh sách pending, report, TSV, rule QA và công cụ. build_cp028.py nhận bốn đối số nguồn, overlay CP027, retained index CP027, CP002_translations.jsonl. Không chứa ROM.

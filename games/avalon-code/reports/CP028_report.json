@@ -1,0 +1,58 @@
+{
+  "source_sha256": "7921aec2a8c4b2851a81ce1defb0826c4870cd181441550c0f38621392b5826b",
+  "prior_overlay_sha256": "fa8416291052ad6a5b87d818b049a56e37b3b8621b2dfa7cfba9071dbf7c34f9",
+  "pending_examined": 72,
+  "new": 23,
+  "distinct_new_source": 23,
+  "retained_new": 3,
+  "deferred": 46,
+  "deferred_by_reason": {
+    "equipment_bracket_label_mapping_unverified": 28,
+    "speaker_and_sister_age_unconfirmed": 1,
+    "spin_attack_source_ambiguous": 1,
+    "probable_debug_not_proven_unreachable": 12,
+    "hyou_referent_unconfirmed": 4
+  },
+  "old_reviewed": 1937,
+  "map_reviewed": 1850,
+  "gimmick_reviewed": 72,
+  "hint_reviewed": 15,
+  "old_revised": 340,
+  "old_unchanged": 1597,
+  "runtime_flag_rows": {
+    "map_trigger_or_label": 244,
+    "enemy_material_condition": 105,
+    "weapon_material_condition": 180,
+    "gimmick_trigger_or_unit": 6,
+    "hint_context": 15
+  },
+  "distinct_map_gimmick_source_target_pairs": 138,
+  "distinct_scoped_map_gimmick_groups": 199,
+  "total_draft_translated": 16982,
+  "total_segments": 31208,
+  "cumulative_confirmed_retained": 14180,
+  "remaining_unclassified_or_pending": 46,
+  "audited_adjusted_denominator": 17028,
+  "runtime_tested": false,
+  "checks": [
+    "exact SHA-256 source/prior/retained",
+    "compound key identity",
+    "CP002 original source and translation comparison",
+    "scoped mission/result IDs with explicit expected source and before value",
+    "NFC, tokens, Code, LF/CR, punctuation, padding",
+    "no unexpected change to old rows",
+    "complete partition of all 31208 source keys"
+  ],
+  "sha256": {
+    "CP028_combined_overlay.jsonl": "b8f7106de92132b4520bdeeee1da41a3ff5dd7888d7eb2082c1230d74a21ea18",
+    "CP028_confirmed_retained_index.jsonl": "7b3dc4dd18fa8d714adbda65b5ae3e31d502e5d28d92ee3ee3d9a7e247ff4fe4",
+    "CP028_corrections.jsonl": "e974928ab92c7c03836a8d6966a08657e24089e065d28f889da67add99b38a23",
+    "CP028_new.jsonl": "18e445a1fb5b1408a7ff6a17733311c0b15692fe16fdbd5158b8117148fb78f2",
+    "CP028_patch.jsonl": "a7e84866df9637b5c47dd97d02cd1f22bea48c2458e8493aa4b7888f88960879",
+    "CP028_pending_review_ledger.jsonl": "c996f1d26105274b53da01cdc357e3ce30e6e8c2c58773dc32356e1d8ed6f450",
+    "CP028_qa_ledger.jsonl": "d615b0944710ab324f60287aea4348f81e8e42bf5ac5889346669ad534e1f3be",
+    "CP028_remaining_pending.jsonl": "db68003201ad456c3831a9f3fb4117a5f686792faf1afa08bf6271964d01f67f",
+    "CP028_retained.jsonl": "57999d49a4813014dfe9120b6dcc96b370e6437f9e9ac631dcf690bb24893b14",
+    "CP028_patch.jsonl.xz.b64": "341ed508205abdc7351f6adfb5319f6fa95045411b8da34997975d6fb5cc0335"
+  }
+}
